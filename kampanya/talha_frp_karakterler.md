@@ -113,3 +113,11 @@ Goliath, kaslı ve kurt kanlı, Jökulgard yarllık adayı. Greatsword kullanıy
 - **Kan Kokusu:** Yaralı yaratıkları görünmez olsalar bile bulur.
 - **Steinring Yemini:** 0 HP'de bir kez 1 HP'de kalır ve saldırır.
 - **2. faz (Kanlı Ay, 125 HP altında):** Yarı kurt biçimi. Charmed, Frightened ve Paralyzed durumlarından kurtulur ve bunlara bağışık olur. 30 geçici HP kazanır, hızı 50 ft olur, ısırık saldırısı ekler.
+
+## Seans: Jökulgard baskını ve sonrası
+
+- Goblin baskını sırasında **Hvitsek öldürüldü** (Antony'nin oyuncusu öldürdü). Aldous'un istediği gerçekleşti, Berg'in önü açıldı.
+- **Antony, Keyleth ve Teraxes** batıya kaçtı.
+- **Hedef:** Antony'nin batıda bir adada bıraktığı gnome büyücü **Seraphine**'i (Tiamat'ın gnome seçilmişi) almak.
+- **Aldous:** Ne yapacağı belli değil, gruba katılıp katılmayacağı bilinmiyor. Geceleri onların **rüyalarına girebiliyor**.
+- **Teraxes'in kabilesi:** Saldırının tek amacı Hvitsek'i öldürmekti, neredeyse hiç yağma yapılmadı. Bu yüzden kabilenin Teraxes'e olan güveni sarsıldı.
