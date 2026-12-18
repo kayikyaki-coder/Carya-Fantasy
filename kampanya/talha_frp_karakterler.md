@@ -58,13 +58,13 @@ Kaynak: Canva tasarımı "Talha ile FRP". Boş bırakılanlar önemsiz sayıldı
 ## Tiamat'ın 7 seçilmişi (bilinenler)
 
 - **İnsan: Antony (Antonie Visconty).**
-- **Elf: Claude.** Bir bard. Antony'nin yanına katıldı.
+- **Elf: Keyleth.** Bard (College of Lore). Antony'nin yanına katıldı.
 - **Gnome: Seraphine.** Kötü bir büyücüydü. Antony ile yolları çakıştı ve Antony onun dilini kesti. Sonradan onun da Tiamat'ın seçilmişi olduğu anlaşıldı.
 - **Lider: Drax (Aldous),** ejderdoğan.
 
 ## Şu anki durum (son seans sonu)
 
-- **Ekip:** Antony, Claude ve Ivar. Seraphine şu an ekipte değil.
+- **Ekip:** Antony, Keyleth ve Ivar. Seraphine şu an ekipte değil.
 - **Konum:** Jökulgard.
 - **Son olay:** Antony, Aldous'un sırrını öğrenen kurt adamı öldürdü. Karşılığında Aldous, kuzeyde herkesin aradığı ejderdoğanın kendisi olduğunu Antony'ye açıkladı.
 - **Yaklaşan olay:** Dolunayda Hvitsek ile Berg arasındaki yarllık düellosu.
@@ -75,3 +75,20 @@ Bu evrende beş renk var: kırmızı, yeşil, mavi, siyah, beyaz (Tiamat'ın be�
 
 - **Antony:** Kırmızı. Kolunda gizlediği kırmızı pullar var.
 - **Drax (Aldous):** Beş rengin hepsi. Tiamat'ın son gücüyle doğurduğu doğrudan çocuğu. Sakinken pulları koyu ve belirsiz durur, güç kullandığında beş renk dalgalanır. Diğer seçilmişler tek renk taşırken onun hepsini taşıması liderliğinin işaretidir.
+
+## Keyleth (karakter kağıdı)
+
+Elf, Bard (College of Lore) 7, Neutral. Tiamat'ın elf seçilmişi.
+
+- **AC** 15 (Mage Armor ve pelerinle 17), **HP** 52, **hız** 30 ft, **Init** +4, **PB** +3, **Spell DC** 16, **Spell Atk** +8.
+- **Statlar:** STR -1, DEX +3 (save +6), CON +2, INT +1, WIS +2, CHA +5 (save +8).
+- **Öne çıkan yetenekler:** Performance +11, History +7 (expertise), Deception/Intimidation/Persuasion +8, Insight/Perception +5.
+- **Saldırı:** Rapier +1 (Ateş Kemanı'nın arşesi), +9, 1d8+6 piercing. Multiattack: 2 saldırı, biri cantrip ile değiştirilebilir. İsabette Bardic Inspiration harcayarak +1d8.
+- **Özellikler:** Bardic Inspiration d8 (5/rest), Cutting Words, Countercharm, Font of Inspiration, Shadowmoor Lineage (Heroism ve Gentle Repose günde 1 kez bedava), Darkvision 120 ft, Fey Ancestry, Trance.
+- **Büyü slotları:** 4 / 4 / 3 / 1.
+- **Eşyalar:** Ateş Kemanı (very rare), Zırh Pelerini (AC +1), Ring of Mind Shielding (zihni okunamaz, hizalaması saptanamaz), Yolcunun Pusulası, Çiy Matarası, iletişim taşı.
+
+### Son durum
+- HP 39/52.
+- Bardic Inspiration: 2 harcandı, 3 kaldı.
+- 1. seviye slot: 1 harcandı, 3 kaldı. Diğer slotlar dolu.
