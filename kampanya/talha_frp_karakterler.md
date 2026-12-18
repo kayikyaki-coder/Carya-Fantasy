@@ -57,9 +57,9 @@ Kaynak: Canva tasarımı "Talha ile FRP". Boş bırakılanlar önemsiz sayıldı
 
 ## Tiamat'ın 7 seçilmişi (bilinenler)
 
-- **İnsan: Antony (Antonie Visconty).**
+- **İnsan: Antony (Antonie Visconty).** Seviye 8: Rogue 6 / Paladin 2 (Tiamat paladini, grupta paladinliğe ulaşan tek kişi). Eşyaları çok güçlü, 9–10. seviye gücünde sayılır.
 - **Elf: Keyleth.** Bard (College of Lore). Antony'nin yanına katıldı.
-- **Yeşilderili (goblin): Teraxes.** Goblinlerin seçilmişi, bir goblin ordusu var.
+- **Yeşilderili (goblin): Teraxes.** Goblinlerin seçilmişi. Uzun süredir kuzeyde Aldous ile çalışıyor ve güçlü bir goblin ordusu topladı. Ordusu onun Tiamat için çalıştığını bilmiyor, Gork ve Morg'a hizmet ettiğini sanıyor.
 - **Gnome: Seraphine.** Kötü bir büyücüydü. Antony ile yolları çakıştı ve Antony onun dilini kesti. Sonradan onun da Tiamat'ın seçilmişi olduğu anlaşıldı.
 - **Lider: Drax (Aldous),** ejderdoğan.
 
@@ -103,3 +103,13 @@ Goblin, Fighter (Battle Master) 7, Chaotic Neutral. Tiamat'ın yeşilderililerde
 - **Statlar:** STR 8, DEX 20, CON 16, INT 10, WIS 12, CHA 10.
 - **Dövüş:** İki elde kılıç (DEX), Attack aksiyonunda 3 vuruş (+9, 1d6+6). Action Surge ile 6 vuruş.
 - **Eşyalar:** Gork'un Dişi ve Morg'un Dişi (ikiz +1 kılıçlar, very rare), Dikenli Kabuk (+1 dikenli zırh, rare), Kafatası Kemeri (uncommon), Kemik Düdük, kısa yay, iletişim taşı.
+
+## Hvitsek (boss)
+
+İnsan, kurt kanlı (Ulvarr soyu), Jökulgard yarllık adayı. Aldous, goblin saldırısında Hvitsek'in öldürülmesini istiyor. Planlanan dövüş: Hvitsek'e karşı Antony, Keyleth ve Teraxes. Tam blok: `karakterler/dovus_ekrani.html` (Hvitsek sekmesi).
+
+- **AC** 18, **HP** 250, **hız** 40 ft, Efsanevi Direnç 3/gün, tur başına 3 efsanevi aksiyon.
+- **Multiattack:** 3 × Buzdiş (+10, 1d12+6 slashing + 1d6 cold). Kurt Uluması (Recharge 5–6, Wis DC 16, Frightened).
+- **Kan Kokusu:** Yaralı yaratıkları görünmez olsalar bile bulur.
+- **Steinring Yemini:** 0 HP'de bir kez 1 HP'de kalır ve saldırır.
+- **2. faz (Kanlı Ay, 125 HP altında):** Yarı kurt biçimi. Charmed, Frightened ve Paralyzed durumlarından kurtulur ve bunlara bağışık olur. 30 geçici HP kazanır, hızı 50 ft olur, ısırık saldırısı ekler.

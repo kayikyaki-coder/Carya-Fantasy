@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dövüş Ekranı – Teraxes ve Hvitsek</title>
+<style>
+  :root { --ink:#1d1d1d; --dark:#232323; --mute:#555; --line:#d2d2d2; --soft:#f3f3f3; --accent:#7a1f1f; --green:#3d5a1e; --cold:#24506e; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; height:100%; }
+  body { font-family: "Inter","DejaVu Sans",system-ui,sans-serif; color:var(--ink); background:#e9e9e9; font-size: clamp(11px, 0.92vw, 15px); line-height:1.32; }
+  .wrap { height:100vh; display:flex; flex-direction:column; padding:.7em; gap:.6em; }
+  .tabs { display:flex; gap:.4em; }
+  .tab { border:0; padding:.45em 1.2em; font:inherit; font-weight:800; letter-spacing:.3px; background:#cfcfcf; color:#333; cursor:pointer; border-radius:.35em .35em 0 0; }
+  .tab.on { background:var(--dark); color:#fff; }
+  .sheet { display:none; flex:1; min-height:0; background:#fff; flex-direction:column; box-shadow:0 1px 3px rgba(0,0,0,.15); }
+  .sheet.on { display:flex; }
+
+  .head { background:var(--dark); color:#fff; padding:.6em 1.1em; display:flex; justify-content:space-between; align-items:center; gap:1em; }
+  .head h1 { margin:0; font-size:2.1em; font-weight:800; line-height:1; }
+  .head .sub { color:#cfcfcf; margin-top:.25em; }
+  .nums { display:flex; gap:1.3em; }
+  .num { text-align:center; white-space:nowrap; }
+  .num .k { font-size:.72em; color:#bdbdbd; letter-spacing:.5px; }
+  .num .v { font-size:1.45em; font-weight:800; }
+  .stats { display:flex; gap:.35em; }
+  .st { background:#3a3a3a; text-align:center; padding:.2em .55em; border-radius:.25em; min-width:3.4em; }
+  .st .k { font-size:.7em; color:#bbb; }
+  .st .v { font-weight:800; }
+  .st .s { font-size:.68em; color:#ddd; }
+  .st.p { outline:1.5px solid #fff; }
+
+  .grid { flex:1; min-height:0; display:grid; grid-template-columns: 1fr 1.15fr 1fr; gap:1em; padding:.8em 1.1em; overflow:auto; }
+  h2 { font-size:.9em; font-weight:800; letter-spacing:.5px; margin:.7em 0 .35em; padding-bottom:.2em; border-bottom:1.5px solid var(--dark); display:flex; justify-content:space-between; }
+  h2 small { font-weight:500; letter-spacing:0; color:var(--mute); }
+  .col > h2:first-child { margin-top:0; }
+  .e { margin-bottom:.45em; }
+  .e b.t { font-weight:800; }
+  .e .d { color:#333; font-size:.93em; }
+  .tag { display:inline-block; background:var(--dark); color:#fff; font-size:.7em; font-weight:700; padding:0 .35em; border-radius:.2em; margin-left:.25em; vertical-align:1px; }
+  .atk { background:var(--soft); padding:.4em .6em; margin-bottom:.4em; border-left:3px solid var(--dark); }
+  .atk .l { font-weight:800; }
+  .atk .l span { font-weight:500; color:#333; margin-left:.3em; }
+  .big { background:#fff6e8; border-left-color:#b36b00; }
+  .phase { background:#fbeaea; border:1px solid #e3b5b5; border-left:4px solid var(--accent); padding:.5em .7em; margin:.3em 0 .5em; }
+  .phase .t { font-weight:800; color:var(--accent); }
+  .skills { display:grid; grid-template-columns:1fr auto 1fr auto; column-gap:.6em; row-gap:.1em; font-size:.93em; }
+  .skills .v { font-weight:800; text-align:right; }
+
+  /* takip */
+  .track { background:var(--soft); border:1px solid var(--line); border-radius:.4em; padding:.6em .7em; }
+  .hp { display:flex; align-items:center; gap:.4em; flex-wrap:wrap; margin-bottom:.4em; }
+  .hp .cur { font-size:1.9em; font-weight:800; min-width:2.2em; text-align:center; }
+  .hp .max { color:var(--mute); }
+  .bar { height:.55em; background:#ddd; border-radius:1em; overflow:hidden; margin:.2em 0 .5em; }
+  .bar > i { display:block; height:100%; background:#3a7d2c; width:100%; transition:width .2s; }
+  .bar.temp > i { background:#5b7fa6; }
+  button.s { font:inherit; font-weight:700; border:1px solid #999; background:#fff; border-radius:.3em; padding:.15em .55em; cursor:pointer; }
+  button.s:hover { background:#eee; }
+  input.n { font:inherit; width:3.6em; padding:.1em .3em; border:1px solid #999; border-radius:.3em; }
+  .row { display:flex; align-items:center; gap:.35em; margin:.3em 0; flex-wrap:wrap; }
+  .row .lab { font-weight:700; min-width:8.5em; }
+  .cb { width:1.15em; height:1.15em; accent-color: var(--dark); margin:0 .25em 0 0; cursor:pointer; }
+  .reset { margin-top:.4em; font-size:.85em; }
+  .note { font-size:.82em; color:var(--mute); }
+  .quote { font-style:italic; color:#444; border-left:2px solid #999; padding-left:.6em; margin-top:.5em; }
+  @media (max-height: 800px) { body { font-size: clamp(10px, 0.82vw, 14px); } .atk .d, .e .d { line-height:1.25; } }
+  .legend { font-size:.8em; color:var(--mute); padding:.3em 1.1em .5em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="tabs">
+    <button class="tab on" data-t="teraxes">TERAXES</button>
+    <button class="tab" data-t="hvitsek">HVİTSEK (boss)</button>
+  </div>
+
+  <!-- ===================== TERAXES ===================== -->
+  <section class="sheet on" id="teraxes">
+    <div class="head">
+      <div>
+        <h1>TERAXES</h1>
+        <div class="sub">Goblin · Fighter (Battle Master) 7 · Tiamat'ın yeşilderili seçilmişi</div>
+      </div>
+      <div class="stats">
+        <div class="st p"><div class="k">STR</div><div class="v">-1</div><div class="s">save +2</div></div>
+        <div class="st"><div class="k">DEX</div><div class="v">+5</div><div class="s">save +5</div></div>
+        <div class="st p"><div class="k">CON</div><div class="v">+3</div><div class="s">save +6</div></div>
+        <div class="st"><div class="k">INT</div><div class="v">+0</div><div class="s">save +0</div></div>
+        <div class="st"><div class="k">WIS</div><div class="v">+1</div><div class="s">save +1</div></div>
+        <div class="st"><div class="k">CHA</div><div class="v">+0</div><div class="s">save +0</div></div>
+      </div>
+      <div class="nums">
+        <div class="num"><div class="k">AC</div><div class="v">18</div></div>
+        <div class="num"><div class="k">HP</div><div class="v">67</div></div>
+        <div class="num"><div class="k">HIZ</div><div class="v">30 ft</div></div>
+        <div class="num"><div class="k">INIT</div><div class="v">+5</div></div>
+        <div class="num"><div class="k">DC</div><div class="v">16</div></div>
+      </div>
+    </div>
+
+    <div class="grid">
+      <!-- sol: saldırılar -->
+      <div class="col">
+        <h2>SALDIRI AKSİYONU = 3 VURUŞ</h2>
+        <div class="atk"><div class="l">Gork'un Dişi <span>+9 · 1d6+6 piercing · Vex</span></div>
+          <div class="d">Vex: isabette aynı hedefe sıradaki saldırın ADV.<br>Tur başına 1: hedef bu turda henüz hareket etmediyse ya da seni göremiyorsa <b>+2d6</b>.</div></div>
+        <div class="atk"><div class="l">Morg'un Dişi <span>+9 · 1d6+6 slashing · Nick</span></div>
+          <div class="d">Nick: ek saldırı Attack aksiyonunun parçası, bonus aksiyon harcamaz.<br>Bir yaratığı 0 HP'ye indirince 1 üstünlük zarı geri gelir (tur başına 1).</div></div>
+        <div class="atk"><div class="l">Kısa yay <span>+8 · 1d6+5 piercing · 80/320 ft · Vex</span></div></div>
+        <div class="atk big"><div class="l">İkiz Diş</div>
+          <div class="d">Aynı turda iki kılıçla da aynı hedefe isabet edersen, hedef senin sıradaki turunun başına kadar <b>reaksiyon kullanamaz</b>.</div></div>
+        <div class="atk big"><div class="l">Action Surge <span>short rest başına 1</span></div>
+          <div class="d">Ek bir aksiyon, yani 3 vuruş daha. Bu turda ortalama ~60 hasar.</div></div>
+        <div class="e"><b class="t">Küçüklerin Öfkesi</b><div class="d">Senden büyük yaratığa hasar verince tur başına 1 kez +3 hasar. Long rest başına 3.</div></div>
+        <div class="e"><b class="t">Two-Weapon Fighting</b><div class="d">Ek saldırıya da DEX modunu eklersin.</div></div>
+
+        <h2>BONUS AKSİYON</h2>
+        <div class="e"><b class="t">Nimble Escape</b><div class="d">Disengage ya da Hide.</div></div>
+        <div class="e"><b class="t">Second Wind</b><div class="d">1d10+7 HP iyileş, ardından yarı hızınla fırsat saldırısı almadan hareket et (Tactical Shift).</div></div>
+        <div class="e"><b class="t">Feinting Attack</b> <span class="tag">1 zar</span><div class="d">5 ft'teki hedefe sıradaki saldırın ADV, isabette + d8.</div></div>
+        <div class="e"><b class="t">Know Your Enemy</b><div class="d">30 ft'teki yaratığın bağışıklık, direnç ve zayıflıklarını öğren. Long rest'te 1 bedava, sonrası 1 zar.</div></div>
+        <div class="e"><b class="t">Kafatası Kemeri</b><div class="d">15 ft'teki seçtiğin yaratıklar Wis DC 15 ya da sıradaki turunun sonuna dek Frightened. Long rest başına 1.</div></div>
+      </div>
+
+      <!-- orta: manevralar, reaksiyon, özellikler -->
+      <div class="col">
+        <h2>MANEVRALAR <small>5 × d8 · DC 16</small></h2>
+        <div class="e"><b class="t">Precision Attack</b><div class="d">Saldırı zarına + d8. Zarı attıktan sonra, sonuç açıklanmadan.</div></div>
+        <div class="e"><b class="t">Trip Attack</b><div class="d">İsabette + d8 hasar. Hedef (Large ya da daha küçük) Str DC 16, başarısızsa Prone.</div></div>
+        <div class="e"><b class="t">Menacing Attack</b><div class="d">İsabette + d8 hasar. Hedef Wis DC 16, başarısızsa sıradaki turunun sonuna dek Frightened.</div></div>
+        <div class="e"><b class="t">Feinting Attack</b> <span class="tag">BA</span><div class="d">Sıradaki saldırın ADV, isabette + d8.</div></div>
+        <div class="e"><b class="t">Riposte</b> <span class="tag">RE</span><div class="d">Sana yakın dövüş saldırısı ıskalarsa saldırana bir saldırı yap, hasara + d8.</div></div>
+
+        <h2>REAKSİYON VE PASİF</h2>
+        <div class="e"><b class="t">Riposte</b><div class="d">Yukarıda, 1 zar harcar.</div></div>
+        <div class="e"><b class="t">Dikenli Kabuk</b> <span class="tag">pasif</span><div class="d">5 ft'ten sana yakın dövüşle isabet eden yaratık <b>1d6 piercing</b> alır. Seni grapple eden her turunun başında 1d6 alır.</div></div>
+
+        <h2>ÖZELLİKLER</h2>
+        <div class="e"><b class="t">Tactical Mind</b><div class="d">Başarısız bir yetenek testine Second Wind harcayarak +1d10 ekle. Yine başarısızsa hak gitmez.</div></div>
+        <div class="e"><b class="t">Darkvision 60 ft · Fey Ancestry</b><div class="d">Charmed save'lerinde ADV.</div></div>
+
+        <h2>YETENEKLER <small>pasif Perception 14</small></h2>
+        <div class="skills">
+          <span>Acrobatics</span><span class="v">+8</span><span>Perception</span><span class="v">+4</span>
+          <span>Stealth</span><span class="v">+8</span><span>Survival</span><span class="v">+4</span>
+          <span>Intimidation</span><span class="v">+3*</span><span>Athletics</span><span class="v">+2</span>
+        </div>
+        <div class="note">* Kafatası Kemeri taşırken Intimidation'da ADV.</div>
+
+        <h2>EŞYALAR <small>attunement 3/3</small></h2>
+        <div class="e"><b class="t">Gork'un Dişi ve Morg'un Dişi</b> <span class="note">very rare</span><div class="d">İkiz +1 kılıçlar, tek attunement.</div></div>
+        <div class="e"><b class="t">Dikenli Kabuk</b> <span class="note">rare</span><div class="d">+1 dikenli çivili deri zırh, AC 18.</div></div>
+        <div class="e"><b class="t">Kafatası Kemeri</b> <span class="note">uncommon</span> · <b class="t">Kemik Düdük</b> <span class="note">common</span><div class="d">Düdük ordusunu 1 mil öteden çağırır. Ayrıca kısa yay ve 20 ok, iletişim taşı.</div></div>
+      </div>
+
+      <!-- sağ: takip -->
+      <div class="col">
+        <h2>TAKİP <small>sayfa kapansa da kaydedilir</small></h2>
+        <div class="track" data-char="teraxes">
+          <div class="hp">
+            <button class="s" data-hp="-10">−10</button><button class="s" data-hp="-1">−1</button>
+            <span class="cur" data-cur>67</span><span class="max">/ 67</span>
+            <button class="s" data-hp="1">+1</button><button class="s" data-hp="10">+10</button>
+          </div>
+          <div class="bar"><i data-bar></i></div>
+          <div class="row"><span class="lab">Hasar / iyileşme</span><input class="n" type="number" data-amt placeholder="0"><button class="s" data-apply="-1">Hasar</button><button class="s" data-apply="1">İyileş</button></div>
+          <div class="row"><span class="lab">Geçici HP</span><input class="n" type="number" data-temp value="0" min="0"></div>
+          <div class="row"><span class="lab">Üstünlük zarı d8</span><span data-boxes="zar" data-n="5"></span></div>
+          <div class="row"><span class="lab">Second Wind</span><span data-boxes="sw" data-n="3"></span></div>
+          <div class="row"><span class="lab">Action Surge</span><span data-boxes="as" data-n="1"></span></div>
+          <div class="row"><span class="lab">Küçüklerin Öfkesi</span><span data-boxes="fury" data-n="3"></span></div>
+          <div class="row"><span class="lab">Kafatası Kemeri</span><span data-boxes="kemer" data-n="1"></span></div>
+          <div class="row"><span class="lab">Know Your Enemy</span><span data-boxes="kye" data-n="1"></span></div>
+          <div class="row"><span class="lab">Durumlar</span><input class="n" style="width:100%" type="text" data-cond placeholder="ör. Prone, Frightened"></div>
+          <button class="s reset" data-reset>Long rest (hepsini sıfırla)</button>
+        </div>
+
+        <h2>TAKTİK</h2>
+        <div class="e"><div class="d">
+          • <b>Açılış:</b> Gizlen, henüz hareket etmemiş hedefe 3 vuruş, Gork'un +2d6'sı ve Öfke'nin +3'ü.<br>
+          • <b>İkiz Diş:</b> Hedefin reaksiyonunu kilitle, sonra fırsat saldırısı yemeden çekil.<br>
+          • <b>Dikenli Kabuk + Riposte:</b> Ona yakın dövüşle saldırmak her durumda cezalı.<br>
+          • <b>Kaçış:</b> Second Wind + Tactical Shift ya da Nimble Escape.
+        </div></div>
+        <div class="quote">"Bekleyenin sabrını güçsüzlük sanma."</div>
+      </div>
+    </div>
+    <div class="legend">ADV avantaj · BA bonus aksiyon · RE reaksiyon</div>
+  </section>
+
+  <!-- ===================== HVITSEK ===================== -->
+  <section class="sheet" id="hvitsek">
+    <div class="head">
+      <div>
+        <h1>HVİTSEK <span style="font-size:.5em;font-weight:500;color:#ccc">"Beyaz Diş"</span></h1>
+        <div class="sub">İnsan, kurt kanlı (Ulvarr soyu) · Jökulgard yarllık adayı · Solo boss, 3 oyuncuya karşı</div>
+      </div>
+      <div class="stats">
+        <div class="st p"><div class="k">STR</div><div class="v">+6</div><div class="s">save +10</div></div>
+        <div class="st"><div class="k">DEX</div><div class="v">+2</div><div class="s">save +2</div></div>
+        <div class="st p"><div class="k">CON</div><div class="v">+5</div><div class="s">save +9</div></div>
+        <div class="st"><div class="k">INT</div><div class="v">+0</div><div class="s">save +0</div></div>
+        <div class="st p"><div class="k">WIS</div><div class="v">+2</div><div class="s">save +6</div></div>
+        <div class="st"><div class="k">CHA</div><div class="v">+2</div><div class="s">save +2</div></div>
+      </div>
+      <div class="nums">
+        <div class="num"><div class="k">AC</div><div class="v">18</div></div>
+        <div class="num"><div class="k">HP</div><div class="v">250</div></div>
+        <div class="num"><div class="k">HIZ</div><div class="v">40 ft</div></div>
+        <div class="num"><div class="k">INIT</div><div class="v">+2</div></div>
+        <div class="num"><div class="k">PB</div><div class="v">+4</div></div>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="col">
+        <h2>AKSİYONLAR</h2>
+        <div class="atk"><div class="l">Multiattack <span>3 × Buzdiş</span></div>
+          <div class="d">2. fazda bir saldırının yerine Isırık kullanabilir.</div></div>
+        <div class="atk"><div class="l">Buzdiş (çift el balta) <span>+10 · 1d12+6 slashing + 1d6 cold</span></div>
+          <div class="d">Ortalama 16 hasar. Tek turda en fazla ~50.</div></div>
+        <div class="atk"><div class="l">Isırık <span>sadece 2. faz · +10 · 2d8+6 piercing</span></div>
+          <div class="d">Hedef Con DC 17. Başarısızsa Likan Laneti bulaşabilir (hikâye kararı sende).</div></div>
+        <div class="atk big"><div class="l">Kurt Uluması <span>Recharge 5–6</span></div>
+          <div class="d">30 ft'te seçtiği yaratıklar Wis DC 16, başarısızsa 1 dakika Frightened (her turun sonunda save tekrarı). Goblinler kaçışır.</div></div>
+
+        <h2>BONUS AKSİYON</h2>
+        <div class="e"><b class="t">Kurt Atılışı</b><div class="d">Bir düşmana doğru yarı hızıyla (20 ft) hareket eder, fırsat saldırısı yemez.</div></div>
+
+        <h2>REAKSİYON</h2>
+        <div class="e"><b class="t">Av İçgüdüsü</b><div class="d">15 ft içindeki bir yaratık ondan uzaklaşırsa (Disengage ve Misty Step dahil) yarı hızıyla peşinden gider ve bir Buzdiş saldırısı yapar.</div></div>
+      </div>
+
+      <div class="col">
+        <h2>EFSANEVİ AKSİYONLAR <small>tur başına 3 · başka birinin turunun sonunda</small></h2>
+        <div class="e"><b class="t">Saldırı</b> <span class="tag">1</span><div class="d">Bir Buzdiş saldırısı.</div></div>
+        <div class="e"><b class="t">Avcı Adımı</b> <span class="tag">1</span><div class="d">Yarı hızıyla hareket, fırsat saldırısı yemez.</div></div>
+        <div class="e"><b class="t">Parçala</b> <span class="tag">2</span><div class="d">Bir Buzdiş saldırısı. İsabette hedef Str DC 18 ya da Prone, ve bu hasarın konsantrasyon save'ini <b>dezavantajla</b> atar.</div></div>
+
+        <h2>ÖZELLİKLER</h2>
+        <div class="e"><b class="t">Efsanevi Direnç (3/gün)</b><div class="d">Başarısız bir save'i başarılı sayar. Hold Person ve Hypnotic Pattern'e karşı bunları harcayacaktır.</div></div>
+        <div class="e"><b class="t">Kan Kokusu</b><div class="d">30 ft içinde HP'si tam olmayan her yaratığın yerini, görünmez ya da gizli olsa bile bilir. Onlara saldırırken görünmezlikten dezavantaj almaz. Keyleth'in Greater Invisibility'sine ve Teraxes'in saklanmasına karşı kozu.</div></div>
+        <div class="e"><b class="t">Steinring Yemini</b><div class="d">Ölümüne düelloya yemin etmiştir. HP'si 0'a indiğinde bir kez 1 HP'de kalır ve hemen bir Buzdiş saldırısı yapar (reaksiyon gerektirmez).</div></div>
+
+        <div class="phase"><div class="t">2. FAZ: KANLI AY (ilk kez 125 HP'nin altına inince)</div>
+          <div class="d">Yarı kurt biçimine döner. Hemen:<br>
+          • Üzerindeki Charmed, Frightened ve Paralyzed durumları kalkar, savaşın sonuna dek bunlara <b>bağışık</b> olur.<br>
+          • 30 geçici HP kazanır, hızı 50 ft olur.<br>
+          • Multiattack'te Isırık kullanabilir.<br>
+          • Kurt Uluması'nın recharge'ı otomatik dolar.</div></div>
+
+        <h2>YETENEKLER VE DUYULAR</h2>
+        <div class="skills">
+          <span>Athletics</span><span class="v">+10</span><span>Perception</span><span class="v">+6</span>
+          <span>Intimidation</span><span class="v">+6</span><span>Survival</span><span class="v">+6</span>
+        </div>
+        <div class="note">Darkvision 60 ft · koku ile Perception'da ADV · pasif Perception 16</div>
+      </div>
+
+      <div class="col">
+        <h2>TAKİP</h2>
+        <div class="track" data-char="hvitsek" data-max="250">
+          <div class="hp">
+            <button class="s" data-hp="-10">−10</button><button class="s" data-hp="-1">−1</button>
+            <span class="cur" data-cur>250</span><span class="max">/ 250</span>
+            <button class="s" data-hp="1">+1</button><button class="s" data-hp="10">+10</button>
+          </div>
+          <div class="bar"><i data-bar></i></div>
+          <div class="row"><span class="lab">Hasar / iyileşme</span><input class="n" type="number" data-amt placeholder="0"><button class="s" data-apply="-1">Hasar</button><button class="s" data-apply="1">İyileş</button></div>
+          <div class="row"><span class="lab">Geçici HP</span><input class="n" type="number" data-temp value="0" min="0"></div>
+          <div class="row"><span class="lab">Efsanevi Direnç</span><span data-boxes="lr" data-n="3"></span></div>
+          <div class="row"><span class="lab">Efsanevi aksiyon</span><span data-boxes="la" data-n="3"></span><span class="note">her turunun başında boşalt</span></div>
+          <div class="row"><span class="lab">Kurt Uluması kullanıldı</span><span data-boxes="howl" data-n="1"></span></div>
+          <div class="row"><span class="lab">2. faz başladı</span><span data-boxes="phase" data-n="1"></span></div>
+          <div class="row"><span class="lab">Steinring Yemini</span><span data-boxes="oath" data-n="1"></span></div>
+          <div class="row"><span class="lab">Durumlar</span><input class="n" style="width:100%" type="text" data-cond placeholder="ör. Prone"></div>
+          <button class="s reset" data-reset>Dövüşü sıfırla</button>
+        </div>
+
+        <h2>DM NOTLARI</h2>
+        <div class="e"><div class="d">
+          • <b>Zorluk:</b> Grubun turda ~70–90 hasar verdiği varsayımıyla 4–5 tur sürer. Keyleth'i 2 turda düşürebilir.<br>
+          • <b>İlk hedef:</b> Keyleth (düşük HP, konsantrasyon). Parçala ile konsantrasyonunu kırmaya çalışır.<br>
+          • <b>Antony:</b> Paladin smite'larına dikkat, Hvitsek'in en çok yiyeceği hasar ondan gelir. Av İçgüdüsü kaçan rogue'u cezalandırır.<br>
+          • <b>Teraxes:</b> Dikenli Kabuk yüzünden Hvitsek ona vurdukça kendi de hasar yer.<br>
+          • <b>Ortam (goblin baskını):</b> Her tur başında d6 at. 1 çıkarsa bir goblin rastgele birine saldırır (+4, 1d6+2).<br>
+          • Daha kolay olsun istersen HP'yi 200'e indir ya da Efsanevi Direnci 2 yap.
+        </div></div>
+      </div>
+    </div>
+    <div class="legend">Kurt kanı: Jökulgard'da her on iki kişiden birinde var, dolunay yaklaştıkça güçlenir.</div>
+  </section>
+</div>
+
+<script>
+document.querySelectorAll('.tab').forEach(b => b.onclick = () => {
+  document.querySelectorAll('.tab').forEach(x => x.classList.toggle('on', x === b));
+  document.querySelectorAll('.sheet').forEach(s => s.classList.toggle('on', s.id === b.dataset.t));
+});
+
+document.querySelectorAll('.track').forEach(tr => {
+  const ch = tr.dataset.char, max = +(tr.dataset.max || 67), key = 'dovus_' + ch;
+  let st = {}; try { st = JSON.parse(localStorage.getItem(key)) || {}; } catch (e) {}
+  if (st.hp == null) st.hp = max; st.boxes = st.boxes || {};
+  const cur = tr.querySelector('[data-cur]'), bar = tr.querySelector('[data-bar]'), temp = tr.querySelector('[data-temp]'), cond = tr.querySelector('[data-cond]');
+  const save = () => localStorage.setItem(key, JSON.stringify(st));
+  const draw = () => {
+    cur.textContent = st.hp; bar.style.width = Math.max(0, st.hp / max * 100) + '%';
+    bar.style.background = st.hp <= max / 2 ? '#b43a2a' : '#3a7d2c';
+    temp.value = st.temp || 0; cond.value = st.cond || '';
+  };
+  const change = d => {
+    if (d < 0) { let t = st.temp || 0; const a = Math.min(t, -d); st.temp = t - a; d += a; }
+    st.hp = Math.max(0, Math.min(max, st.hp + d)); save(); draw();
+  };
+  tr.querySelectorAll('[data-hp]').forEach(b => b.onclick = () => change(+b.dataset.hp));
+  tr.querySelectorAll('[data-apply]').forEach(b => b.onclick = () => {
+    const inp = tr.querySelector('[data-amt]'), v = Math.abs(parseInt(inp.value) || 0);
+    change(v * +b.dataset.apply); inp.value = '';
+  });
+  temp.oninput = () => { st.temp = Math.max(0, parseInt(temp.value) || 0); save(); };
+  cond.oninput = () => { st.cond = cond.value; save(); };
+  tr.querySelectorAll('[data-boxes]').forEach(span => {
+    const id = span.dataset.boxes, n = +span.dataset.n;
+    st.boxes[id] = st.boxes[id] || Array(n).fill(false);
+    for (let i = 0; i < n; i++) {
+      const c = document.createElement('input'); c.type = 'checkbox'; c.className = 'cb'; c.checked = st.boxes[id][i];
+      c.onchange = () => { st.boxes[id][i] = c.checked; save(); };
+      span.appendChild(c);
+    }
+  });
+  tr.querySelector('[data-reset]').onclick = () => { localStorage.removeItem(key); location.reload(); };
+  draw();
+});
+</script>
+</body>
+</html>
