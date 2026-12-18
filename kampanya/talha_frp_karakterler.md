@@ -106,10 +106,10 @@ Goblin, Fighter (Battle Master) 7, Chaotic Neutral. Tiamat'ın yeşilderililerde
 
 ## Hvitsek (boss)
 
-İnsan, kurt kanlı (Ulvarr soyu), Jökulgard yarllık adayı. Aldous, goblin saldırısında Hvitsek'in öldürülmesini istiyor. Planlanan dövüş: Hvitsek'e karşı Antony, Keyleth ve Teraxes. Tam blok: `karakterler/dovus_ekrani.html` (Hvitsek sekmesi).
+Goliath, kaslı ve kurt kanlı, Jökulgard yarllık adayı. Greatsword kullanıyor. Aldous, goblin saldırısında Hvitsek'in öldürülmesini istiyor. Planlanan dövüş: Hvitsek'e karşı Antony, Keyleth ve Teraxes. Tam blok: `karakterler/dovus_ekrani.html` (Hvitsek sekmesi).
 
 - **AC** 18, **HP** 250, **hız** 40 ft, Efsanevi Direnç 3/gün, tur başına 3 efsanevi aksiyon.
-- **Multiattack:** 3 × Buzdiş (+10, 1d12+6 slashing + 1d6 cold). Kurt Uluması (Recharge 5–6, Wis DC 16, Frightened).
+- **Multiattack:** 3 × Buzdiş, greatsword (+10, 2d6+6 slashing + 1d6 cold). Taş Dayanıklılığı (2/dövüş, reaksiyon: hasarı 1d12+5 azaltır). Kurt Uluması (Recharge 5–6, Wis DC 16, Frightened).
 - **Kan Kokusu:** Yaralı yaratıkları görünmez olsalar bile bulur.
 - **Steinring Yemini:** 0 HP'de bir kez 1 HP'de kalır ve saldırır.
 - **2. faz (Kanlı Ay, 125 HP altında):** Yarı kurt biçimi. Charmed, Frightened ve Paralyzed durumlarından kurtulur ve bunlara bağışık olur. 30 geçici HP kazanır, hızı 50 ft olur, ısırık saldırısı ekler.
