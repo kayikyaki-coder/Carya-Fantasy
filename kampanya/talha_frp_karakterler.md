@@ -59,6 +59,7 @@ Kaynak: Canva tasarımı "Talha ile FRP". Boş bırakılanlar önemsiz sayıldı
 
 - **İnsan: Antony (Antonie Visconty).**
 - **Elf: Keyleth.** Bard (College of Lore). Antony'nin yanına katıldı.
+- **Yeşilderili (goblin): Teraxes.** Goblinlerin seçilmişi, bir goblin ordusu var.
 - **Gnome: Seraphine.** Kötü bir büyücüydü. Antony ile yolları çakıştı ve Antony onun dilini kesti. Sonradan onun da Tiamat'ın seçilmişi olduğu anlaşıldı.
 - **Lider: Drax (Aldous),** ejderdoğan.
 
@@ -67,6 +68,7 @@ Kaynak: Canva tasarımı "Talha ile FRP". Boş bırakılanlar önemsiz sayıldı
 - **Ekip:** Antony, Keyleth ve Ivar. Seraphine şu an ekipte değil.
 - **Konum:** Jökulgard.
 - **Son olay:** Antony, Aldous'un sırrını öğrenen kurt adamı öldürdü. Karşılığında Aldous, kuzeyde herkesin aradığı ejderdoğanın kendisi olduğunu Antony'ye açıkladı.
+- **Bu gece:** Aldous, Teraxes'in goblin ordusuyla Jökulgard'a saldırmasını istiyor.
 - **Yaklaşan olay:** Dolunayda Hvitsek ile Berg arasındaki yarllık düellosu.
 
 ## Ejder renkleri
