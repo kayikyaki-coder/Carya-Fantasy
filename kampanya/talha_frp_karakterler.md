@@ -97,12 +97,12 @@ Elf, Bard (College of Lore) 7, Neutral. Tiamat'ın elf seçilmişi.
 
 ## Teraxes (karakter kağıdı)
 
-Goblin, Fighter (Battle Master) 7, Chaotic Neutral. Tiamat'ın yeşilderililerden seçilmişi. Kâğıdın tamamı: `karakterler/teraxes.pdf` (kaynak: `karakterler/teraxes.html`).
+Goblin, Fighter (Champion) 7, Chaotic Neutral. Tiamat'ın yeşilderililerden seçilmişi. Kâğıdın tamamı: `karakterler/teraxes.pdf` (kaynak: `karakterler/teraxes.html`).
 
-- **AC** 18, **HP** 67, **hız** 30 ft, **Init** +5, **PB** +3, **manevra DC** 16.
+- **AC** 19 (Defense ile), **HP** 67, **hız** 30 ft, **Init** +5 (ADV), **PB** +3, **kritik** 19–20.
 - **Statlar:** STR 8, DEX 20, CON 16, INT 10, WIS 12, CHA 10.
 - **Dövüş:** İki elde kılıç (DEX), Attack aksiyonunda 3 vuruş (+9, 1d6+6). Action Surge ile 6 vuruş.
-- **Eşyalar:** Gork'un Dişi ve Morg'un Dişi (ikiz +1 kılıçlar, very rare), Dikenli Kabuk (+1 dikenli zırh, rare), Kafatası Kemeri (uncommon), Kemik Düdük, kısa yay, iletişim taşı.
+- **Eşyalar:** Gork'un Dişi ve Morg'un Dişi (ikiz +1 kılıçlar, very rare; Morg'unki kritikte +2d6, ikisi aynı hedefe isabet ederse hedef reaksiyon kullanamaz), Dikenli Kabuk (+1 dikenli zırh, rare), Kafatası Kemeri (uncommon), Kemik Düdük, kısa yay, iletişim taşı.
 
 ## Hvitsek (boss)
 

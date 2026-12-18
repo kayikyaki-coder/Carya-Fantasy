@@ -80,7 +80,7 @@
     <div class="head">
       <div>
         <h1>TERAXES</h1>
-        <div class="sub">Goblin · Fighter (Battle Master) 7 · Tiamat'ın yeşilderili seçilmişi</div>
+        <div class="sub">Goblin · Fighter (Champion) 7 · Tiamat'ın yeşilderili seçilmişi</div>
       </div>
       <div class="stats">
         <div class="st p"><div class="k">STR</div><div class="v">-1</div><div class="s">save +2</div></div>
@@ -91,11 +91,11 @@
         <div class="st"><div class="k">CHA</div><div class="v">+0</div><div class="s">save +0</div></div>
       </div>
       <div class="nums">
-        <div class="num"><div class="k">AC</div><div class="v">18</div></div>
+        <div class="num"><div class="k">AC</div><div class="v">19</div></div>
         <div class="num"><div class="k">HP</div><div class="v">67</div></div>
         <div class="num"><div class="k">HIZ</div><div class="v">30 ft</div></div>
-        <div class="num"><div class="k">INIT</div><div class="v">+5</div></div>
-        <div class="num"><div class="k">DC</div><div class="v">16</div></div>
+        <div class="num"><div class="k">INIT</div><div class="v">+5 ADV</div></div>
+        <div class="num"><div class="k">KRİTİK</div><div class="v">19–20</div></div>
       </div>
     </div>
 
@@ -106,7 +106,7 @@
         <div class="atk"><div class="l">Gork'un Dişi <span>+9 · 1d6+6 piercing · Vex</span></div>
           <div class="d">Vex: isabette aynı hedefe sıradaki saldırın ADV.<br>Tur başına 1: hedef bu turda henüz hareket etmediyse ya da seni göremiyorsa <b>+2d6</b>.</div></div>
         <div class="atk"><div class="l">Morg'un Dişi <span>+9 · 1d6+6 slashing · Nick</span></div>
-          <div class="d">Nick: ek saldırı Attack aksiyonunun parçası, bonus aksiyon harcamaz.<br>Bir yaratığı 0 HP'ye indirince 1 üstünlük zarı geri gelir (tur başına 1).</div></div>
+          <div class="d">Nick: ek saldırı Attack aksiyonunun parçası, bonus aksiyon harcamaz.<br>Kritik vuruşta ek <b>2d6</b> slashing.</div></div>
         <div class="atk"><div class="l">Kısa yay <span>+8 · 1d6+5 piercing · 80/320 ft · Vex</span></div></div>
         <div class="atk big"><div class="l">İkiz Diş</div>
           <div class="d">Aynı turda iki kılıçla da aynı hedefe isabet edersen, hedef senin sıradaki turunun başına kadar <b>reaksiyon kullanamaz</b>.</div></div>
@@ -118,23 +118,18 @@
         <h2>BONUS AKSİYON</h2>
         <div class="e"><b class="t">Nimble Escape</b><div class="d">Disengage ya da Hide.</div></div>
         <div class="e"><b class="t">Second Wind</b><div class="d">1d10+7 HP iyileş, ardından yarı hızınla fırsat saldırısı almadan hareket et (Tactical Shift).</div></div>
-        <div class="e"><b class="t">Feinting Attack</b> <span class="tag">1 zar</span><div class="d">5 ft'teki hedefe sıradaki saldırın ADV, isabette + d8.</div></div>
-        <div class="e"><b class="t">Know Your Enemy</b><div class="d">30 ft'teki yaratığın bağışıklık, direnç ve zayıflıklarını öğren. Long rest'te 1 bedava, sonrası 1 zar.</div></div>
         <div class="e"><b class="t">Kafatası Kemeri</b><div class="d">15 ft'teki seçtiğin yaratıklar Wis DC 15 ya da sıradaki turunun sonuna dek Frightened. Long rest başına 1.</div></div>
       </div>
 
-      <!-- orta: manevralar, reaksiyon, özellikler -->
+      <!-- orta: champion, pasif, özellikler -->
       <div class="col">
-        <h2>MANEVRALAR <small>5 × d8 · DC 16</small></h2>
-        <div class="e"><b class="t">Precision Attack</b><div class="d">Saldırı zarına + d8. Zarı attıktan sonra, sonuç açıklanmadan.</div></div>
-        <div class="e"><b class="t">Trip Attack</b><div class="d">İsabette + d8 hasar. Hedef (Large ya da daha küçük) Str DC 16, başarısızsa Prone.</div></div>
-        <div class="e"><b class="t">Menacing Attack</b><div class="d">İsabette + d8 hasar. Hedef Wis DC 16, başarısızsa sıradaki turunun sonuna dek Frightened.</div></div>
-        <div class="e"><b class="t">Feinting Attack</b> <span class="tag">BA</span><div class="d">Sıradaki saldırın ADV, isabette + d8.</div></div>
-        <div class="e"><b class="t">Riposte</b> <span class="tag">RE</span><div class="d">Sana yakın dövüş saldırısı ıskalarsa saldırana bir saldırı yap, hasara + d8.</div></div>
+        <h2>CHAMPION</h2>
+        <div class="e"><b class="t">Improved Critical</b><div class="d">Saldırı zarında <b>19 ya da 20</b> kritik vuruştur. 3 vuruşla her turda kritik şansı ~%27.</div></div>
+        <div class="e"><b class="t">Remarkable Athlete</b><div class="d">Inisiyatif ve Athletics testlerinde ADV. Kritik vurduktan sonra yarı hızınla fırsat saldırısı almadan hareket edebilirsin.</div></div>
+        <div class="e"><b class="t">Defense</b><div class="d">Zırh giyerken AC +1 (ikinci dövüş stili). AC 19.</div></div>
 
-        <h2>REAKSİYON VE PASİF</h2>
-        <div class="e"><b class="t">Riposte</b><div class="d">Yukarıda, 1 zar harcar.</div></div>
-        <div class="e"><b class="t">Dikenli Kabuk</b> <span class="tag">pasif</span><div class="d">5 ft'ten sana yakın dövüşle isabet eden yaratık <b>1d6 piercing</b> alır. Seni grapple eden her turunun başında 1d6 alır.</div></div>
+        <h2>PASİF</h2>
+        <div class="e"><b class="t">Dikenli Kabuk</b><div class="d">5 ft'ten sana yakın dövüşle isabet eden yaratık <b>1d6 piercing</b> alır. Seni grapple eden her turunun başında 1d6 alır.</div></div>
 
         <h2>ÖZELLİKLER</h2>
         <div class="e"><b class="t">Tactical Mind</b><div class="d">Başarısız bir yetenek testine Second Wind harcayarak +1d10 ekle. Yine başarısızsa hak gitmez.</div></div>
@@ -144,13 +139,13 @@
         <div class="skills">
           <span>Acrobatics</span><span class="v">+8</span><span>Perception</span><span class="v">+4</span>
           <span>Stealth</span><span class="v">+8</span><span>Survival</span><span class="v">+4</span>
-          <span>Intimidation</span><span class="v">+3*</span><span>Athletics</span><span class="v">+2</span>
+          <span>Intimidation</span><span class="v">+3*</span><span>Athletics</span><span class="v">+2 ADV</span>
         </div>
         <div class="note">* Kafatası Kemeri taşırken Intimidation'da ADV.</div>
 
         <h2>EŞYALAR <small>attunement 3/3</small></h2>
         <div class="e"><b class="t">Gork'un Dişi ve Morg'un Dişi</b> <span class="note">very rare</span><div class="d">İkiz +1 kılıçlar, tek attunement.</div></div>
-        <div class="e"><b class="t">Dikenli Kabuk</b> <span class="note">rare</span><div class="d">+1 dikenli çivili deri zırh, AC 18.</div></div>
+        <div class="e"><b class="t">Dikenli Kabuk</b> <span class="note">rare</span><div class="d">+1 dikenli çivili deri zırh, Defense ile AC 19.</div></div>
         <div class="e"><b class="t">Kafatası Kemeri</b> <span class="note">uncommon</span> · <b class="t">Kemik Düdük</b> <span class="note">common</span><div class="d">Düdük ordusunu 1 mil öteden çağırır. Ayrıca kısa yay ve 20 ok, iletişim taşı.</div></div>
       </div>
 
@@ -166,12 +161,10 @@
           <div class="bar"><i data-bar></i></div>
           <div class="row"><span class="lab">Hasar / iyileşme</span><input class="n" type="number" data-amt placeholder="0"><button class="s" data-apply="-1">Hasar</button><button class="s" data-apply="1">İyileş</button></div>
           <div class="row"><span class="lab">Geçici HP</span><input class="n" type="number" data-temp value="0" min="0"></div>
-          <div class="row"><span class="lab">Üstünlük zarı d8</span><span data-boxes="zar" data-n="5"></span></div>
-          <div class="row"><span class="lab">Second Wind</span><span data-boxes="sw" data-n="3"></span></div>
+                    <div class="row"><span class="lab">Second Wind</span><span data-boxes="sw" data-n="3"></span></div>
           <div class="row"><span class="lab">Action Surge</span><span data-boxes="as" data-n="1"></span></div>
           <div class="row"><span class="lab">Küçüklerin Öfkesi</span><span data-boxes="fury" data-n="3"></span></div>
           <div class="row"><span class="lab">Kafatası Kemeri</span><span data-boxes="kemer" data-n="1"></span></div>
-          <div class="row"><span class="lab">Know Your Enemy</span><span data-boxes="kye" data-n="1"></span></div>
           <div class="row"><span class="lab">Durumlar</span><input class="n" style="width:100%" type="text" data-cond placeholder="ör. Prone, Frightened"></div>
           <button class="s reset" data-reset>Long rest (hepsini sıfırla)</button>
         </div>
@@ -180,7 +173,8 @@
         <div class="e"><div class="d">
           • <b>Açılış:</b> Gizlen, henüz hareket etmemiş hedefe 3 vuruş, Gork'un +2d6'sı ve Öfke'nin +3'ü.<br>
           • <b>İkiz Diş:</b> Hedefin reaksiyonunu kilitle, sonra fırsat saldırısı yemeden çekil.<br>
-          • <b>Dikenli Kabuk + Riposte:</b> Ona yakın dövüşle saldırmak her durumda cezalı.<br>
+          • <b>Kritik:</b> 19–20'de kritik. Morg'un Dişi kritikte +2d6, ardından Remarkable Athlete ile fırsat saldırısı yemeden çekil.<br>
+          • <b>Dikenli Kabuk:</b> Ona yakın dövüşle vurmak cezalı.<br>
           • <b>Kaçış:</b> Second Wind + Tactical Shift ya da Nimble Escape.
         </div></div>
         <div class="quote">"Bekleyenin sabrını güçsüzlük sanma."</div>
