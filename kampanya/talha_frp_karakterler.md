@@ -46,7 +46,7 @@ Kaynak: Canva tasarımı "Talha ile FRP". Boş bırakılanlar önemsiz sayıldı
 
 - **Aldous / Drax Dragonborn:** Tiamat'ın doğurduğu ejderdoğan. Saklanmak için insan kılığında, Aldous adıyla dolaşıyor ve kuzey kralının konseyinde oturuyor. Kuzeyde herkes ejderdoğanı arıyor, oysa o en göz önündeki kişi. Bilinen hikâyesi Karga'nın geçmişinin kopyası: imparatorluktan sürülmüş eski bir komutan, kuzeye gelmiş, kılıcı ve aklıyla yükselip kralın danışmanı olmuş. Antony'yi Jökulgard'a götürdü. Kraldan aldığı talimat Berg'in düelloyu kaybetmemesini sağlamak. Kendi asıl amacı başka: Jökulgard'da bulacağı başka şeyler var.
 - **Cadı Eva (Madam Eva):** Odile şu an onun yanında eğitim görüyor.
-- **Yarl Morrim:** Sakat bir cüce, Frostreach'in eski yarlı. Manevi kızı Isabelle düelloda ölünce komaya girdi ve öldü.
+- **Yarl Morrim:** Sakat bir cüce, Frostreach'in eski yarlı. Otuz yıl önce yarllığı düelloyla kazandı, sakatlığı o düellodan kaldı. Manevi kızı Isabelle düelloda ölünce komaya girdi ve öldü.
 - **Isabelle:** Yarl Morrim'in manevi kızı. Frostreach yarllığı için Songesand ile dövüştü ve öldü.
 - **Silahtar Bueno:** Sancho ile birlikte cüce diyarına gitti, ona silah eğitimi verecek.
 
