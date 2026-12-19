@@ -1,0 +1,108 @@
+# Kampanya Notları: Antony'nin Hikâyesi
+
+Talha'nın oynadığı Carya kampanyasının ana belgesi. Sahne, NPC, karşılaşma ya da diyalog yazmadan önce önce burası okunur. Karakterlerin tek tek dökümü `talha_frp_karakterler.md` dosyasında, oyun içi kağıtlar `karakterler/` klasöründe.
+
+Bu belge DM içindir, oyuncuya gösterilmez: sırlar ve gizli planlar burada yazılıdır.
+
+---
+
+## 1. Ana fikir
+
+Tiamat, zincirli hâlinde son gücüyle kuzeyde bir **ejderdoğan (Drax)** doğurdu ve yedi ırktan birer **seçilmiş** belirledi. Amacı bu ejderdoğan ve seçilmişler aracılığıyla yeniden dirilmek.
+
+Ama oyunun içinde bir oyun daha var: **Zinch'in rahibi Crest** bu doğumu gizlice destekliyor. Amacı, Tiamat yeniden doğduğu anda, henüz güçsüzken onu yere sermek. Böylece Kaos tanrıları Carya'ya bir "kurtarıcı" olarak sunulacak ve Rahsan'ın boş tahtına giden yol açılacak.
+
+Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini biliyor.
+
+## 2. Oyuncu karakteri: Antony (Antonie Visconty)
+
+- **Sınıf:** Seviye 8, Rogue 6 / Paladin 2. Paladinliği Tiamat'a bağlı, grupta bu farkındalığa ulaşan tek kişi. Eşyaları çok güçlü, 9–10. seviye gücünde sayılır.
+- **Köken:** Visconty ailesinin en küçük piç oğlu. Florentina'nın arka sokaklarında büyüdü. Soyluluğun avantajını hiç yaşamadı, ama sorumluluğunu taşıdı.
+- **Kuşlar:** İmparatorluk istihbaratı (halk arasında *Saray Kuşları*) onu bünyesine aldı ve Venture'a gönderdi.
+- **Venture:** Şehirdeki soyluların ihanetini ifşa etti. Olay çok büyüyünce istihbarat hafızasını silmeye karar verdi.
+- **Hafıza:** Kuşlardan **Severard** düzenin değişmesini istediği için silme işini yapacak rahiple anlaştı. Antony'nin hafızası silinmedi. Severard dışında istihbarattaki herkes silindiğini sanıyor.
+- **Patlama:** Severard karşılığını istedi: Venture'daki büyük ziyafette, bütün önemli soylular oradayken salonu havaya uçurmak. Antony bombayı patlattı. Salondakilerin çoğu geri dönemedi, bazıları dirildi. Antony de öldü.
+- **Diriliş:** Ruhlar âleminde geri dönerken bir seçim yaptı ve Tiamat'ın sesini takip etti. Tiamat'ın seçilmişi olarak geri döndü. Kolunda gizlediği **kırmızı ejder pulları** var.
+- **Ailesinin çöküşü:** Visconty ailesi ihanetle damgalandı. Babası Reynard başkentte tutuklandı, belki öldürüldü. Abisi Geogre, ailenin geleceği olarak günahı temizlemek için Antony'nin peşine düştü. Karşılaştıklarında Antony ona gerçeği anlattı. Geogre imparatorluğa olan inancını kaybetti ve kendi yolunu bulmak için uzaklara gitti.
+
+## 3. Grup
+
+- **Şu an birlikte:** Antony, Keyleth, Teraxes.
+- **Keyleth:** Elf bard (College of Lore 7), Tiamat'ın elf seçilmişi. Kağıdı notlarda.
+- **Teraxes:** Goblin fighter (Champion 7), Tiamat'ın yeşilderili seçilmişi. Kağıdı `karakterler/`.
+- **Ivar:** Antony'nin dostu, ekibin bir parçası. Karga'yı Antony ile birlikte öldürdü.
+- **Uzakta olanlar:** Odile (kuzeyde Cadı Eva'nın yanında eğitimde), Arnold (Antony'nin gönderdiği bir eğitimde), Sancho (Silahtar Bueno ile cüce diyarında tabanca eğitiminde).
+
+## 4. Tiamat'ın seçilmişleri
+
+| Irk | Seçilmiş | Durum |
+|---|---|---|
+| — | **Drax / Aldous** (ejderdoğan, lider) | Kuzey kralının konseyinde, insan kılığında |
+| İnsan | **Antony** | Grupta. Kırmızı pullar |
+| Elf | **Keyleth** | Grupta |
+| Yeşilderili | **Teraxes** | Grupta |
+| Gnome | **Seraphine** | Batıda bir adada |
+| ? | — | Bilinmiyor |
+| ? | — | Bilinmiyor |
+
+**Ejder renkleri:** Bu evrende beş renk var: kırmızı, yeşil, mavi, siyah, beyaz (Tiamat'ın beş başı). Antony kırmızı. Drax beşinin hepsini taşıyor: sakinken pulları koyu ve belirsiz, güç kullanırken beş renk dalgalanıyor. Liderliğinin işareti bu.
+
+## 5. Kilit NPC'ler
+
+- **Aldous / Drax:** Tiamat'ın doğurduğu ejderdoğan. Kuzeyde herkes ejderdoğanı arıyor, oysa o en göz önündeki kişi: Kral Olek'in danışmanı. Herkesin bildiği geçmişi aslında **Karga'nın geçmişi**: imparatorluktan sürülmüş eski bir komutan, kuzeye gelmiş, kılıcı ve aklıyla yükselmiş. Geceleri seçilmişlerin **rüyalarına girebiliyor**.
+- **Rahip Crest (Zinch rahibi):** Kral Olek'in konseyinde. Karga kuzeye sığındığında ona akıl hocalığı yaptı ve güneye dönüp isyan başlatmaya ikna etti. Drax'ın kim olduğunu biliyor, Drax ise Crest'in bunu bildiğini bilmiyor. Ana kötü karakter, ama oyuncu bunu henüz bilmiyor.
+- **Severard:** Saray Kuşlarından. Antony'yi kurtaran ve patlamayı isteyen ajan. Borç ödendi. Crest ile bağlantısı henüz belirlenmedi.
+- **Karga:** Eski imparatorluk komutanı. İsyan edip kuzeye kaçtı, Crest'in etkisiyle geri dönüp devrimci bir isyan başlattı ve Venture'ı kuşattı. Antony ve Ivar onu öldürdü. İsyanı imparatorlukta gizli bir ateş yaktı, iradesi geride kalanlara miras kaldı.
+- **Kral Olek:** Kuzey Krallığı'nın kralı. Jökulgard yarllığında Berg'in kazanmasını istiyordu.
+- **Isaac Von Zarovich:** Patlamada vampir olduğu ortaya çıktı ve sürüldü. Antony'nin müttefiki. Kızı Tesella bir büyücü, Isaac onu vampir yapmayı reddediyor.
+- **Brandon Venture:** Venture'ın yöneticisi. Patlamada öldü, diriltildi, ama itibarı yerle bir oldu.
+- **Benic Sert Taşkafa:** Venture'da taverna sahibi, gizli kumar oynatıyor. Cüce diyarında dostları var. Antony'nin ahbabı.
+
+## 6. Hikâye kronolojisi
+
+1. Antony Florentina'nın arka sokaklarında büyür, Kuşlar onu alır.
+2. Venture'da soyluların ihanetini ifşa eder. İstihbarat hafızasını silmeye karar verir, Severard bunu engeller.
+3. Ziyafet patlaması. Antony ölür, Tiamat'ın sesini seçer ve seçilmiş olarak döner.
+4. Visconty ailesi ihanetle damgalanır. Abisi Geogre peşine düşer, gerçeği öğrenip uzaklara gider.
+5. Karga'nın isyanı ve Venture kuşatması. Antony ve Ivar Karga'yı öldürür.
+6. Antony "kuzeyde bir ejderdoğan görüldü" haberi üzerine kuzeye gider.
+7. **Frostreach:** Jökulgard'dan gelen Songesand, Isabelle'i yarllık düellosunda yener ve Frostreach'in yarlı olur. Isabelle'in manevi babası Yarl Morrim komaya girip ölür. Antony bunlara şahit olur.
+8. Aldous Antony'yi **Jökulgard**'a götürür. Songesand'ın boşalttığı yarllık için dolunayda Hvitsek ile Berg düello yapacaktır.
+9. Bir kurt adam Aldous'un ejderdoğan olduğunu öğrenir. Antony onu öldürür. Karşılığında Aldous kimliğini Antony'ye açıklar.
+10. Aldous, Teraxes'in goblin ordusuyla Jökulgard'a saldırmasını ister. Tek amaç Hvitsek'i öldürmek.
+11. **Baskın:** Hvitsek, Antony, Keyleth ve Teraxes'e karşı dövüşür ve Antony'nin elinde ölür.
+12. Grup batıya kaçar.
+
+## 7. Şu anki durum
+
+- **Grup:** Antony, Keyleth, Teraxes. Batıya gidiyorlar.
+- **Hedef:** Antony'nin daha önce batıda bir adada bıraktığı gnome büyücü **Seraphine**'i almak. Seraphine kötü bir büyücüydü, Antony onun dilini kesti. Sonradan onun da Tiamat'ın seçilmişi olduğu anlaşıldı.
+- **Aldous:** Ne yapacağı belirsiz. Gruba katılabilir, belki sonra buluşurlar.
+- **Teraxes'in kabilesi:** Ordusu onun Tiamat için çalıştığını bilmiyor, Gork ve Morg'a hizmet ettiğini sanıyor. Neredeyse hiç yağma içermeyen bu saldırı kabilenin ona olan güvenini sarstı.
+- **Jökulgard:** Hvitsek öldü. Berg'in önü açık.
+
+## 8. Açık ipler
+
+- Crest ile Severard arasında bir bağ var mı?
+- Severard'ın "düzen değişsin" isteği Zinch'in planının bir parçası mı?
+- Kalan iki seçilmiş kim, hangi ırktan?
+- Aldous Jökulgard'da asıl ne arıyordu?
+- Kurt kanlılar Hvitsek'in ve öldürülen kurt adamın intikamını almak için grubun izini sürecek mi?
+- Teraxes'in kabilesinde liderliğe biri meydan okuyacak mı?
+- Seraphine dili kesildiği için Antony'ye ne kadar öfkeli? Sözsüz büyü için bir yol bulmuş olabilir mi?
+- Abi Geogre nereye gitti, geri dönecek mi?
+
+## 9. Evren kuralları (lore'dan, yazarken uyulacak)
+
+- **Tanrı adları:** Bu evrende "Tzeentch" değil **Zinch**. Dört illet: Khorn, Slanesh, Zinch, Nurgle. Yeşilderililerin tanrıları Gork ve Morg.
+- **Tiamat:** Carya'ya ilk gelen tanrı. Ateş Savaşı'nda zincire vuruldu, bekçiliği Viridia'ya verildi. Viridia gözden kayboldu. Zinch, Viridia'nın ölümüyle ilgili bir sırrı biliyor ve Loth'un "Carya bir gün yine Tiamat'ın alevleri altında kalacak" kehanetini öğrenmişti.
+- **Tiamat tarikatı:** Kendilerine "zincirin çocukları" derler. Dua kitabı kısa yemin cümlelerinden oluşur, örneğin *"Zincir demir değildir. Zincir, unutmaktır. Ve biz unutmadık."* Kaynak: `metin/din/tiamat_dua_kitabi.md`.
+- **Greatwolf:** Viridia'nın sureti, Kuzey'in tanrısı. Kral meşruiyetini Berserkhold'deki Greatwolf tapınağından alır.
+- **Kuzey:** Dört şehir: Berserkhold (başkent, goliathlar), Frostreach (liman, dış dünyaya kapı), Kaldurvik (en yoksul), Jökulgard. Kaynak: `metin/diger_diyarlar/kuzey_kralligi.md`.
+- **Jökulgard:** Her on iki kişiden birinde kurt kanı var. Yarl dolunayda, Steinring'de, ölümüne düelloyla seçilir. Üç soy: Björnsön, Ulvarr, Kettiling. Yabancıya ikinci ikram kabul edilmeden soru sorulmaz.
+- **Rahsan'ın tahtı:** Kaos Savaşı'ndan beri boş. Bütün büyük planların altında bu soru yatıyor.
+- **Gözyaşı Şövalyeleri:** Yeryüzü Tapınağı'nın Kaos avcıları (Silvio, Rousset). **Savaş Bacıları:** Tapınağın silahlı rahibeleri (Celestine, Kyra).
+- **Venture'daki Kaos:** Sapkın tarikatlar risalesinde Venture soylularından bazılarının Khorn'a ilgi gösterdiğinden bahsediliyor.
+- **Diriliş:** Mümkün, ama yaş arttıkça şansı azalır. Bir kez dirilenin bir daha dirilme şansı çok düşer.
+
+**Diğer lore kaynakları:** Tarih `metin/tarih/`, dinler `metin/din/`, imparatorluk şehirleri ve aileleri `metin/imparatorluk/`, diğer diyarlar `metin/diger_diyarlar/`, harita `harita/`.
