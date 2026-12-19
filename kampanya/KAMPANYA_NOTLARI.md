@@ -49,13 +49,17 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 
 - **Büyücü kulesi görevi:** Savaş konseyi şehrin Karga'ya karşı savunmasında büyü gücünün eksik olduğuna karar verdi. Şehrin batısında, deniz açıklarında bir **büyücü kulesi** var. Ne Glokta ne de şehirdeki lejyonlardan bir asker oraya gidebilir, çünkü hepsi sık nöbetlerle Karga'ya karşı şehri tutuyor ve en küçük boşluk büyük kayıplara yol açabilir. Güvenilir bir maceracı grubu gerekiyor, çünkü son zamanlarda seçilen bazı gruplar Karga'ya bağlı çıkıp görevleri mahvetmiş. Görev için Antony ve ekibi seçildi.
 
+- **Kulenin büyücüsü:** Çok zaman önce bir şekilde ölmüş, artık ruhani bir bedende yaşıyor ve kulenin dışına pek çıkamıyor. Çok saygıdeğer, yardımsever, kötü kalpli değil. Yalnızca denizdeki korsanlara karşı acımasız, çünkü korsanlar kulesine çok fazla bela olmuş. Kulede bir lanet var: **Kraken'e ibadet eden biri kuleye giremiyor.**
+- **Kulede olanlar:** Ekip büyücüye yardım etti. Karşılığında büyücü, zekâsı yüksek **Arnold'u çırak olarak yanına aldı** ve Arnold'un eğitimi orada başladı. Arnold kulede kaldı.
+- **Kuşatmaya ışınlanma:** O sırada Karga, Venture çevresindeki büyük bir kasabayı ya da kaleyi kuşatma altına almıştı. Büyücü, gerekli yardımla birlikte Antony'yi ve ekibini o kuşatmaya ışınladı.
+
 ## 3. Grup
 
 - **Şu an birlikte:** Antony, Keyleth, Teraxes.
 - **Keyleth:** Elf bard (College of Lore 7), Tiamat'ın elf seçilmişi. Kağıdı notlarda.
 - **Teraxes:** Goblin fighter (Champion 7), Tiamat'ın yeşilderili seçilmişi. Kağıdı `karakterler/`.
 - **Ivar:** Antony'nin dostu, ekibin bir parçası. Karga'yı Antony ile birlikte öldürdü.
-- **Uzakta olanlar:** Odile (kuzeyde Cadı Eva'nın yanında eğitimde), Arnold (Antony'nin gönderdiği bir eğitimde), Sancho (Silahtar Bueno ile cüce diyarında tabanca eğitiminde).
+- **Uzakta olanlar:** Odile (kuzeyde Cadı Eva'nın yanında eğitimde), Arnold (batıdaki büyücü kulesinde çırak), Sancho (Silahtar Bueno ile cüce diyarında tabanca eğitiminde).
 
 ## 4. Tiamat'ın seçilmişleri
 
