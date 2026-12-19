@@ -63,6 +63,8 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - **Severard'ın teklifi:** Asistan Severard, Engizitör Glokta'nın baş yardımcısı, yani şehrin kolluk kuvvetlerinde ikinci adam. Glokta'dan habersiz Kuşlar için de çalışıyor ve Kuşlarda yüksek rütbeli biri. Antony'nin hafızası silinmek üzereyken ona geldi: "Ben de bir casusum, imparatorluk istihbaratı için çalışıyorum. İmparatorlukta bilmediğin çok şey oluyor. Sana bir yardım edeceğim, senden de bir yardım isteyeceğim. Kabul ediyor musun?" Karşılığında ne isteyeceğini başta söylemedi. Vereceği yardım, Antony'nin hafızasının silinmemesini sağlamaktı. **Antony karşılığı bilmeden teklifi kabul etti.** 
 - **Severard'ın isteği:** Ziyafetten önce Antony'nin yanına geldi: "Arkadaşın Arnold'un yaptığı büyük bombayı ziyafette patlat." Plan şuydu: bütün soylular şehrin lordu ve koruyucusu Brandon Venture'a hediyelerini sunarken Antony de kendi hediye kasasını açacak ve bombayı patlatacaktı. Severard soyluların ölmesini, korkup titremesini istiyor. Dirilme mümkün olduğu için soyluların belki yarısı kalıcı olarak ölmeyecekti, ama etkisi yine de çok büyük olacaktı. **Severard'ın kendi ajandası var.**
 
+- **Kuzeye gidiş:** Antony artık Tiamat'ın seçilmişi olduğunun farkında. Tiamat'ı kurtarmak ya da en azından onun hakkında bir şeyler öğrenmek istiyor. Bunu yapabileceği yer Kuzey, çünkü çocukluk şarkılarındaki efsanelere göre Tiamat Kuzey'in ötesinde bir yerde zindana atılmış, zincirlenmiş. Bunun gerçek olup olmadığını kimse bilmiyor. Tiamat manevi bir âlemde, gökteki kutsal âlemlerde ya da yerin altındaki cehennem âlemlerinde de olabilir, kimsede kesin bilgi yok. Ama "Kuzeyde bir ejderdoğan görülmüş" diye bir dedikodu dolaşıyor ve Antony bunun peşine kuzeye gidiyor.
+
 ## 3. Grup
 
 - **Şu an birlikte:** Antony, Keyleth, Teraxes.
@@ -143,6 +145,7 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - **Jökulgard:** Her on iki kişiden birinde kurt kanı var. Yarl dolunayda, Steinring'de, ölümüne düelloyla seçilir. Üç soy: Björnsön, Ulvarr, Kettiling. Yabancıya ikinci ikram kabul edilmeden soru sorulmaz.
 - **Goliathlar:** Dev değiller. Genelde 2 metre civarındalar. En kısaları bile 1,80 kadar, yani uzun bir insan boyunda. 2,30–2,50 olanlar da var ama nadir.
 - **Saray Kuşları:** İmparatorluk istihbaratı. Görevleri bilgi toplamak, suikast timi değiller. Ajanlar birbirini tanımaz, yalnızca imparatorun konseyindeki liderleri halk tarafından bilinir. Kuşlar Antony'nin hafızasının silindiğini düşündükleri için ona takılmıyor.
+- **Tiamat'ın yeri:** Halk arasında, çocukluk şarkılarında Tiamat'ın Kuzey'in ötesinde zincirlendiği anlatılır. Gerçek olup olmadığı bilinmez. Manevi bir âlemde, gökteki kutsal âlemlerde ya da yerin altındaki cehennem âlemlerinde olabilir, kimsede kesin bilgi yok.
 - **Rahsan'ın tahtı:** Kaos Savaşı'ndan beri boş. Bütün büyük planların altında bu soru yatıyor.
 - **Gözyaşı Şövalyeleri:** Yeryüzü Tapınağı'nın Kaos avcıları (Silvio, Rousset). **Savaş Bacıları:** Tapınağın silahlı rahibeleri (Celestine, Kyra).
 - **Venture'daki Kaos:** Sapkın tarikatlar risalesinde Venture soylularından bazılarının Khorn'a ilgi gösterdiğinden bahsediliyor.
