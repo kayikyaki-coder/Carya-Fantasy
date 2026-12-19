@@ -82,6 +82,7 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - **Seraphine'in saklanması:** Bu yüzden Antony onu öldürmedi. Güvenle saklayabileceği **ada manastırına** gönderdi ve Isaac Von Zarovich'ten onu orada saklamasını istedi. Seraphine şimdilik orada, Isaac'in ve su canavarının koruması altında.
 
 - **Isabelle'i saklama görevi:** Songesand'ın dolunayda Frostreach'e geleceği haberi yayıldı. Morrim, şampiyonunun Isabelle olacağını, bu yüzden onun çok önemli olduğunu söyledi. Şehirde çok sayıda Songesand taraftarı vardı ve Morrim Isabelle'in suikaste kurban gitmesinden korkuyordu. Antony'den Isabelle'i alıp ilerideki ormanlarda yaşayan, Morrim'in daha önce birlikte çalıştığı bir **orman cadısına** götürmesini istedi. Cadı bir bedel isteyecekti. Isabelle en az iki hafta orada saklanacaktı.
+- **Cadının yanında:** Antony Isabelle'i cadıya götürdü. Bedeli Isabelle ödedi, ne verdiğini Antony bilmiyor. Antony cadıyla konuşurken etrafını **Kızıllar** sardı: Antony'yi öldürmek isteyen, dört kişilik kızıl giysili bir suikastçı grubu (Canva 12. sayfa: Kızıl Azil, Kızıl Isaac, Kızıl Sheron, Kızıl Manus). Antony cadının yardımıyla onlardan kurtuldu.
 
 ## 3. Grup
 
@@ -149,7 +150,8 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - Teraxes'in kabilesinde liderliğe biri meydan okuyacak mı?
 - Seraphine dili kesildiği için Antony'ye ne kadar öfkeli? Sözsüz büyü için bir yol bulmuş olabilir mi?
 - Abi Geogre nereye gitti, geri dönecek mi?
-- Antony'nin peşindeki suikastçıları kim gönderiyor? Kuşlar değil (hafızasının silindiğini düşündükleri için ona takılmıyorlar). Dirilen soylular ya da bir imparatorluk emri olabilir. Hâlâ peşinde olan var mı?
+- Isabelle cadıya bedel olarak ne verdi?
+- Kızıllar'ı kim gönderdi, hayatta kalan var mı? Antony'nin peşindeki suikastçıları kim gönderiyor? Kuşlar değil (hafızasının silindiğini düşündükleri için ona takılmıyorlar). Dirilen soylular ya da bir imparatorluk emri olabilir. Hâlâ peşinde olan var mı?
 - Lavudin'in sözsüz büyü kolyesi şu an nerede?
 - Ivar, Karga'yı kuzeyden beri takip ettiği için onun gerçek geçmişini biliyor olabilir. Aldous'un örtü hikâyesi Karga'nın geçmişinin kopyası. Ivar bunu fark ederse Aldous'un kimliği tehlikeye girer.
 
