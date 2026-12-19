@@ -77,6 +77,8 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - **Manastırdaki sorun: Isaac Von Zarovich.** Antony adaya vardığında Isaac Von Zarovich'i orada buldu. Patlamada Isaac'in vampir olduğu görülmüş, dirilenler bunu herkese anlatmış ve Von Zarovich ailesinin vampirliği böylece ifşa olmuştu. Isaac de Antony gibi şehirden kaçmak zorunda kaldı.
 - **Adanın su canavarı:** Adayı çok güçlü bir su canavarı koruyor. Zamanında Von Zarovich ailesinden biri bu adada yaşamış ve canavarla dost olmuş. Muhtemelen bu kan bağı yüzünden canavar Isaac'in sözünü dinliyor. Isaac canavara "kimse buraya girmesin, kimse çıkmasın" emrini verdi. Keşişler ise burasının özgür bir yer olduğunu, isteyenin gelip gidebileceğini söylüyor. Bu yüzden Isaac ile keşişler arasında gerginlik büyüdü.
 - **Seraphine ve ada:** Seraphine bu adayla ileride ilişkili olacak, ama bu noktada henüz adada değil.
+- **Manastır anlaşması:** Antony, keşişlerle Isaac arasında Isaac'in lehine bir anlaşma kurdu. Bu süreçte birkaç keşiş öldürüldü. Antony ile Isaac'in dostluğu derinleşti ve müttefik oldular, ama Isaac ekibe katılmadı.
+- **Seraphine:** Frostreach'e döndükten sonra, etraftaki maceralar sırasında Antony gnome büyücü **Seraphine**'e denk geldi. Seraphine zararlı birkaç iş yapmıştı ve tutuklanması isteniyordu. Antony'den kaçarken **Sancho'yu öldürdü**. Sancho diriltildi (ilk dirilişini kullandı), ama Antony çok öfkelendi ve Seraphine bir daha büyü yapamasın diye **dilini kesti**. Sonradan Seraphine'in Tiamat'ın takipçisi, gnomeların arasından Tiamat'ın seçilmişi olduğunu öğrendi.
 
 ## 3. Grup
 
