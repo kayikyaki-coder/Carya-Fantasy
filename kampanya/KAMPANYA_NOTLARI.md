@@ -74,6 +74,9 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - **Frostreach'te geçen zaman:** Yarllık olayları hemen olmadı, Antony Frostreach'te uzun zaman geçirdi. Ormanlarda baykuş ayılarla (owlbear) savaştı ve bir **yavru baykuş ayı** edindi. Onu bakması için **Odile**'ye verdi.
 - **Ada manastırı:** Frostreach açıklarında küçük bir adada bir manastır var. Keşişleri kendi adalarında tarım, hayvancılık ve ibadetle yaşıyor, ara sıra ticaret için Frostreach'e geliyorlar. Yarl Morrim bu manastırı seviyor. Gelen keşişlerden biri adada büyük bir sorun olduğunu, birinin gelip büyük sıkıntı çıkarmaya başladığını söyledi. Morrim, Antony'den gidip sorunu çözmesini istedi. (Canva 18. sayfadaki ada, mağaraya oyulmuş yapı ve keşiş görselleri büyük ihtimalle bu manastıra ait.)
 
+- **Manastırdaki sorun: Isaac Von Zarovich.** Antony adaya vardığında Isaac Von Zarovich'i orada buldu. Patlamada Isaac'in vampir olduğu görülmüş, dirilenler bunu herkese anlatmış ve Von Zarovich ailesinin vampirliği böylece ifşa olmuştu. Isaac de Antony gibi şehirden kaçmak zorunda kaldı.
+- **Adanın su canavarı:** Adayı çok güçlü bir su canavarı koruyor. Zamanında Von Zarovich ailesinden biri bu adada yaşamış ve canavarla dost olmuş. Muhtemelen bu kan bağı yüzünden canavar Isaac'in sözünü dinliyor. Isaac canavara "kimse buraya girmesin, kimse çıkmasın" emrini verdi. Keşişler ise burasının özgür bir yer olduğunu, isteyenin gelip gidebileceğini söylüyor. Bu yüzden Isaac ile keşişler arasında gerginlik büyüdü.
+
 ## 3. Grup
 
 - **Şu an birlikte:** Antony, Keyleth, Teraxes.
