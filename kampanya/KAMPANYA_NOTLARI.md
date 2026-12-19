@@ -71,6 +71,9 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 
 - **Frostreach:** Ekip Frostreach'e vardı. Şehrin yarlı **Yarl Morrim**, sakat bir cüce. Otuz yıl önce Frostreach'e geldiğinde yarllık düellosuna girmiş ve kazanmış, sakatlığı o düellodan kalma. Bu düelloya **Steinring** denir: taşlarla çevrili düello alanı ve orada edilen ölüm yemini. Otuz yıl önce yendiği yarl, **Songesand'ın babasıydı**. Yarllık düelloları aslında pek yaygın değil, ama bu bir kan davasına dönüştü. Frostreach'te bir gelenek var: yarlı birebir düelloda yenen, şehrin yeni yarlı olur. Yarlın kendisiyle dövüşmek şart değil, yarlın seçtiği bir **şampiyon** da onun yerine dövüşebilir. Bu düellolar yalnızca **dolunayda** yapılabilir.
 
+- **Frostreach'te geçen zaman:** Yarllık olayları hemen olmadı, Antony Frostreach'te uzun zaman geçirdi. Ormanlarda baykuş ayılarla (owlbear) savaştı ve bir **yavru baykuş ayı** edindi. Onu bakması için **Odile**'ye verdi.
+- **Ada manastırı:** Frostreach açıklarında küçük bir adada bir manastır var. Keşişleri kendi adalarında tarım, hayvancılık ve ibadetle yaşıyor, ara sıra ticaret için Frostreach'e geliyorlar. Yarl Morrim bu manastırı seviyor. Gelen keşişlerden biri adada büyük bir sorun olduğunu, birinin gelip büyük sıkıntı çıkarmaya başladığını söyledi. Morrim, Antony'den gidip sorunu çözmesini istedi. (Canva 18. sayfadaki ada, mağaraya oyulmuş yapı ve keşiş görselleri büyük ihtimalle bu manastıra ait.)
+
 ## 3. Grup
 
 - **Şu an birlikte:** Antony, Keyleth, Teraxes.
