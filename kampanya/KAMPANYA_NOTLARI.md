@@ -65,6 +65,10 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 
 - **Kuzeye gidiş:** Antony artık Tiamat'ın seçilmişi olduğunun farkında. Tiamat'ı kurtarmak ya da en azından onun hakkında bir şeyler öğrenmek istiyor. Bunu yapabileceği yer Kuzey, çünkü çocukluk şarkılarındaki efsanelere göre Tiamat Kuzey'in ötesinde bir yerde zindana atılmış, zincirlenmiş. Bunun gerçek olup olmadığını kimse bilmiyor. Tiamat manevi bir âlemde, gökteki kutsal âlemlerde ya da yerin altındaki cehennem âlemlerinde de olabilir, kimsede kesin bilgi yok. Ama "Kuzeyde bir ejderdoğan görülmüş" diye bir dedikodu dolaşıyor ve Antony bunun peşine kuzeye gidiyor.
 
+- **Kuzey yolculuğu:** Antony, Odile, Sancho ve Ivar uzun süre kuzeye doğru yolculuk etti. Yol düz değildi. Goblinlerle karşılaştılar.
+- **Tavşanlı:** Tavşanlı adlı bir kasabada mola verdiler ve grup Kaos'la ilk kez burada tanıştı. Köy **Nurgle**'ın (hastalık tanrısı) esareti altındaydı. Grup, Nurgle'ın bir iblisini (köyün "boss"u) öldürdü ve köyde bir nevi kahraman oldu. (Canva 8. sayfadaki karakterler bu köye ait: Arel, Otis, Barnathan, Ozan Timber, Doran Kasap, Rahibe Mercon, Lider Selby, Bessy, Nurguling, Sickfly, Yannis.)
+- **Liman yolu:** Kuzeye yayan gitmenin yolu yok, tek yol büyük şehirler arasındaki yollar. Ama Antony imparatorluk sınırları içinde aranıyor ve orada tanınma riski yüksek. Bu yüzden kılık değiştirip gizlenerek bir liman kasabasına gittiler ve oradan gemiyle kuzeye geçtiler.
+
 ## 3. Grup
 
 - **Şu an birlikte:** Antony, Keyleth, Teraxes.
