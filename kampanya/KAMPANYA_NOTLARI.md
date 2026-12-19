@@ -21,7 +21,7 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - **Kuşlar:** İmparatorluk istihbaratı (halk arasında *Saray Kuşları*) onu bünyesine aldı ve Venture'a gönderdi.
 - **Venture:** Şehirdeki soyluların (Rosalin) ihanetini ifşa etti ve Karga'nın isyanının bastırılmasında kilit rol oynadı. Karga yenildikten sonra imparator başarısızlığın faturasını istihbarata kesti ve Kuşlar küçülmeye gitti. Bu küçülmede Antony'nin hafızasının silinmesine karar verildi.
 - **Hafıza:** Kuşlardan **Severard** düzenin değişmesini istediği için silme işini yapacak rahiple anlaştı. Antony'nin hafızası silinmedi. Severard dışında istihbarattaki herkes silindiğini sanıyor.
-- **Patlama:** Severard karşılığını istedi: Venture'daki büyük ziyafette, bütün önemli soylular oradayken salonu havaya uçurmak. Antony bombayı patlattı. Salondakilerin çoğu geri dönemedi, bazıları dirildi. Antony de öldü.
+- **Patlama:** Severard karşılığını istedi: Venture'daki büyük ziyafette, bütün önemli soylular oradayken salonu havaya uçurmak. Antony, **Arnold'un yaptığı bombayı** Brandon Venture'a hediye sunumu sırasında hediye kasasından açıp patlattı. Salondakilerin çoğu geri dönemedi, bazıları dirildi. Antony de öldü.
 - **Diriliş:** Ruhlar âleminde geri dönerken bir seçim yaptı ve Tiamat'ın sesini takip etti. Tiamat'ın seçilmişi olarak geri döndü. Kolunda gizlediği **kırmızı ejder pulları** var.
 - **Ailesinin çöküşü:** Visconty ailesi ihanetle damgalandı. Babası Reynard başkentte tutuklandı, belki öldürüldü. Abisi Geogre, ailenin geleceği olarak günahı temizlemek için Antony'nin peşine düştü. Karşılaştıklarında Antony ona gerçeği anlattı. Geogre imparatorluğa olan inancını kaybetti ve kendi yolunu bulmak için uzaklara gitti.
 
@@ -59,7 +59,8 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - **Sonrası:** Karga ölünce isyan dağıldı. Emrinde çok sayıda lejyoner ve soylu ailelerin askerleri olmasına rağmen Karga'nın Venture'a bu kadar yaklaşması ve kuşatmanın bu kadar uzun sürmesi **Sentriyon Vezin Corvus**'un başarısızlığı sayıldı. Vezin Corvus istifa ettirildi.
 - **Zafer havası:** Çok sayıda kayıp ve şehide rağmen soylular zaferi ziyafet ve kutlamalarla karşılamaya hazırlandı.
 - **Kuşların küçülmesi:** Karga başarısızlığı yüzünden imparator istihbarattan hesap sordu ve faturayı ona kesti. Kuşlar gerçek bir küçülmeye gitti: birçok ajan ölüm görevlerine gönderildi, öldürüldü ya da hafızası silindi. Antony öldürülmedi, çünkü imparatorluğa bir ölçüde bağlı, soylu ve yaşarken hâlâ faydalı olabileceği düşünüldü. Onun yerine **hafızasının silinmesine** karar verildi. 
-- **Severard'ın teklifi:** Asistan Severard, Engizitör Glokta'nın baş yardımcısı, yani şehrin kolluk kuvvetlerinde ikinci adam. Glokta'dan habersiz Kuşlar için de çalışıyor ve Kuşlarda yüksek rütbeli biri. Antony'nin hafızası silinmek üzereyken ona geldi: "Ben de bir casusum, imparatorluk istihbaratı için çalışıyorum. İmparatorlukta bilmediğin çok şey oluyor. Sana bir yardım edeceğim, senden de bir yardım isteyeceğim. Kabul ediyor musun?" Karşılığında ne isteyeceğini başta söylemedi. Vereceği yardım, Antony'nin hafızasının silinmemesini sağlamaktı. **Antony karşılığı bilmeden teklifi kabul etti.** (İstediği karşılık sonradan ziyafet patlaması oldu.)
+- **Severard'ın teklifi:** Asistan Severard, Engizitör Glokta'nın baş yardımcısı, yani şehrin kolluk kuvvetlerinde ikinci adam. Glokta'dan habersiz Kuşlar için de çalışıyor ve Kuşlarda yüksek rütbeli biri. Antony'nin hafızası silinmek üzereyken ona geldi: "Ben de bir casusum, imparatorluk istihbaratı için çalışıyorum. İmparatorlukta bilmediğin çok şey oluyor. Sana bir yardım edeceğim, senden de bir yardım isteyeceğim. Kabul ediyor musun?" Karşılığında ne isteyeceğini başta söylemedi. Vereceği yardım, Antony'nin hafızasının silinmemesini sağlamaktı. **Antony karşılığı bilmeden teklifi kabul etti.** 
+- **Severard'ın isteği:** Ziyafetten önce Antony'nin yanına geldi: "Arkadaşın Arnold'un yaptığı büyük bombayı ziyafette patlat." Plan şuydu: bütün soylular şehrin lordu ve koruyucusu Brandon Venture'a hediyelerini sunarken Antony de kendi hediye kasasını açacak ve bombayı patlatacaktı. Severard soyluların ölmesini, korkup titremesini istiyor. Dirilme mümkün olduğu için soyluların belki yarısı kalıcı olarak ölmeyecekti, ama etkisi yine de çok büyük olacaktı. **Severard'ın kendi ajandası var.**
 
 ## 3. Grup
 
@@ -119,7 +120,7 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 
 ## 8. Açık ipler
 
-- Crest ile Severard arasında bir bağ var mı?
+- Crest ile Severard arasında bir bağ var mı? Severard'ın kendi ajandası tam olarak ne?
 - Severard'ın "düzen değişsin" isteği Zinch'in planının bir parçası mı?
 - Kalan iki seçilmiş kim, hangi ırktan?
 - Aldous Jökulgard'da asıl ne arıyordu?
@@ -127,7 +128,6 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - Teraxes'in kabilesinde liderliğe biri meydan okuyacak mı?
 - Seraphine dili kesildiği için Antony'ye ne kadar öfkeli? Sözsüz büyü için bir yol bulmuş olabilir mi?
 - Abi Geogre nereye gitti, geri dönecek mi?
-- Arnold'un yaptığı büyük bomba ziyafetteki bomba mıydı, yoksa Severard'ın verdiği başka bir bomba mı?
 - Lavudin'in sözsüz büyü kolyesi şu an nerede?
 - Ivar, Karga'yı kuzeyden beri takip ettiği için onun gerçek geçmişini biliyor olabilir. Aldous'un örtü hikâyesi Karga'nın geçmişinin kopyası. Ivar bunu fark ederse Aldous'un kimliği tehlikeye girer.
 
@@ -142,6 +142,6 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - **Rahsan'ın tahtı:** Kaos Savaşı'ndan beri boş. Bütün büyük planların altında bu soru yatıyor.
 - **Gözyaşı Şövalyeleri:** Yeryüzü Tapınağı'nın Kaos avcıları (Silvio, Rousset). **Savaş Bacıları:** Tapınağın silahlı rahibeleri (Celestine, Kyra).
 - **Venture'daki Kaos:** Sapkın tarikatlar risalesinde Venture soylularından bazılarının Khorn'a ilgi gösterdiğinden bahsediliyor.
-- **Diriliş:** Mümkün, ama yaş arttıkça şansı azalır. Bir kez dirilenin bir daha dirilme şansı çok düşer.
+- **Diriliş:** Mümkün, bedeli yaklaşık 500 altın ve zaman geçtikçe bedel artar. İlk diriliş şansı çok yüksektir; kişinin imanına (tanrılara ne kadar ibadet ettiğine) ve geri dönme isteğine bağlıdır. İkinci diriliş yaklaşık %50, üçüncü neredeyse imkânsızdır. Yaşlılık şansı düşürür: çok yaşlı biri için ilk diriliş bile çok zor ya da imkânsız olabilir.
 
 **Diğer lore kaynakları:** Tarih `metin/tarih/`, dinler `metin/din/`, imparatorluk şehirleri ve aileleri `metin/imparatorluk/`, diğer diyarlar `metin/diger_diyarlar/`, harita `harita/`.
