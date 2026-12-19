@@ -140,6 +140,7 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - **Greatwolf:** Viridia'nın sureti, Kuzey'in tanrısı. Kral meşruiyetini Berserkhold'deki Greatwolf tapınağından alır.
 - **Kuzey:** Dört şehir: Berserkhold (başkent, goliathlar), Frostreach (liman, dış dünyaya kapı), Kaldurvik (en yoksul), Jökulgard. Kaynak: `metin/diger_diyarlar/kuzey_kralligi.md`.
 - **Jökulgard:** Her on iki kişiden birinde kurt kanı var. Yarl dolunayda, Steinring'de, ölümüne düelloyla seçilir. Üç soy: Björnsön, Ulvarr, Kettiling. Yabancıya ikinci ikram kabul edilmeden soru sorulmaz.
+- **Goliathlar:** Dev değiller. Genelde 2 metre civarındalar. En kısaları bile 1,80 kadar, yani uzun bir insan boyunda. 2,30–2,50 olanlar da var ama nadir.
 - **Rahsan'ın tahtı:** Kaos Savaşı'ndan beri boş. Bütün büyük planların altında bu soru yatıyor.
 - **Gözyaşı Şövalyeleri:** Yeryüzü Tapınağı'nın Kaos avcıları (Silvio, Rousset). **Savaş Bacıları:** Tapınağın silahlı rahibeleri (Celestine, Kyra).
 - **Venture'daki Kaos:** Sapkın tarikatlar risalesinde Venture soylularından bazılarının Khorn'a ilgi gösterdiğinden bahsediliyor.
