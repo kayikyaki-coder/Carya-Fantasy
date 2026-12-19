@@ -23,7 +23,7 @@ Kaynak: Canva tasarımı "Talha ile FRP". Boş bırakılanlar önemsiz sayıldı
 ## Sayfa 4
 
 - **Cadı Odile:** Antony'nin ekibinde. Şu an kuzeyde bir cadının yanında eğitim görüyor. Bir kargası var (Odile Kargası).
-- **Korsan Caralla:** Kadın korsan. Antony ve ekibini yasal olmayan yollardan gemisiyle kuzeye, Frostreach'e götürdü.
+- **Miss Charlotte:** Yaşlıca, kilolu bir kadın korsan. Antony ve ekibini yasal olmayan yollardan gemisiyle kuzeye, Frostreach'e götürdü.
 - **Lord Geogre Visconty:** Antony'nin abisi. Antony'nin peşine düştü, gerçeği öğrenince imparatorluğa olan inancını kaybetti ve kendi yolunu bulmak için uzaklara gitti.
 - **Karga:** Eski imparatorluk komutanı. İsyan edip kuzeye gitti, orada bir yolculuk yaşadı ve döndü. Asker topladı, devrimci bir isyan başlattı ve Venture'ı kuşattı. Antony ile Ivar onu öldürdü. İsyanı imparatorlukta gizli bir ateş yaktı, iradesi geride kalanlara miras kaldı.
 
