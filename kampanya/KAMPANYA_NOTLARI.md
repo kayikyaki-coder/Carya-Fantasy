@@ -81,6 +81,8 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - **Seraphine:** Frostreach'e döndükten sonra, etraftaki maceralar sırasında Antony gnome büyücü **Seraphine**'e denk geldi. Seraphine zararlı birkaç iş yapmıştı ve tutuklanması isteniyordu. Antony'den kaçarken **Sancho'yu öldürdü**. Sancho diriltildi (ilk dirilişini kullandı), ama Antony çok öfkelendi ve Seraphine bir daha büyü yapamasın diye **dilini kesti**. Sonradan Seraphine'in Tiamat'ın takipçisi, gnomeların arasından Tiamat'ın seçilmişi olduğunu öğrendi.
 - **Seraphine'in saklanması:** Bu yüzden Antony onu öldürmedi. Güvenle saklayabileceği **ada manastırına** gönderdi ve Isaac Von Zarovich'ten onu orada saklamasını istedi. Seraphine şimdilik orada, Isaac'in ve su canavarının koruması altında.
 
+- **Isabelle'i saklama görevi:** Songesand'ın dolunayda Frostreach'e geleceği haberi yayıldı. Morrim, şampiyonunun Isabelle olacağını, bu yüzden onun çok önemli olduğunu söyledi. Şehirde çok sayıda Songesand taraftarı vardı ve Morrim Isabelle'in suikaste kurban gitmesinden korkuyordu. Antony'den Isabelle'i alıp ilerideki ormanlarda yaşayan, Morrim'in daha önce birlikte çalıştığı bir **orman cadısına** götürmesini istedi. Cadı bir bedel isteyecekti. Isabelle en az iki hafta orada saklanacaktı.
+
 ## 3. Grup
 
 - **Şu an birlikte:** Antony, Keyleth, Teraxes.
