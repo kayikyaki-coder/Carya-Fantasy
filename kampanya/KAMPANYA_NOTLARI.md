@@ -129,7 +129,7 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - Teraxes'in kabilesinde liderliğe biri meydan okuyacak mı?
 - Seraphine dili kesildiği için Antony'ye ne kadar öfkeli? Sözsüz büyü için bir yol bulmuş olabilir mi?
 - Abi Geogre nereye gitti, geri dönecek mi?
-- Antony'nin peşindeki suikastçıları kim gönderiyor (dirilen soylular, imparatorluk, Kuşlar)? Hâlâ peşinde olan var mı?
+- Antony'nin peşindeki suikastçıları kim gönderiyor? Kuşlar değil (hafızasının silindiğini düşündükleri için ona takılmıyorlar). Dirilen soylular ya da bir imparatorluk emri olabilir. Hâlâ peşinde olan var mı?
 - Lavudin'in sözsüz büyü kolyesi şu an nerede?
 - Ivar, Karga'yı kuzeyden beri takip ettiği için onun gerçek geçmişini biliyor olabilir. Aldous'un örtü hikâyesi Karga'nın geçmişinin kopyası. Ivar bunu fark ederse Aldous'un kimliği tehlikeye girer.
 
@@ -142,6 +142,7 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - **Kuzey:** Dört şehir: Berserkhold (başkent, goliathlar), Frostreach (liman, dış dünyaya kapı), Kaldurvik (en yoksul), Jökulgard. Kaynak: `metin/diger_diyarlar/kuzey_kralligi.md`.
 - **Jökulgard:** Her on iki kişiden birinde kurt kanı var. Yarl dolunayda, Steinring'de, ölümüne düelloyla seçilir. Üç soy: Björnsön, Ulvarr, Kettiling. Yabancıya ikinci ikram kabul edilmeden soru sorulmaz.
 - **Goliathlar:** Dev değiller. Genelde 2 metre civarındalar. En kısaları bile 1,80 kadar, yani uzun bir insan boyunda. 2,30–2,50 olanlar da var ama nadir.
+- **Saray Kuşları:** İmparatorluk istihbaratı. Görevleri bilgi toplamak, suikast timi değiller. Ajanlar birbirini tanımaz, yalnızca imparatorun konseyindeki liderleri halk tarafından bilinir. Kuşlar Antony'nin hafızasının silindiğini düşündükleri için ona takılmıyor.
 - **Rahsan'ın tahtı:** Kaos Savaşı'ndan beri boş. Bütün büyük planların altında bu soru yatıyor.
 - **Gözyaşı Şövalyeleri:** Yeryüzü Tapınağı'nın Kaos avcıları (Silvio, Rousset). **Savaş Bacıları:** Tapınağın silahlı rahibeleri (Celestine, Kyra).
 - **Venture'daki Kaos:** Sapkın tarikatlar risalesinde Venture soylularından bazılarının Khorn'a ilgi gösterdiğinden bahsediliyor.
