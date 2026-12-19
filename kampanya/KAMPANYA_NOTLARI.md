@@ -47,6 +47,8 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - **Abi Geogre'nin gelişi:** Lord Geogre Visconty şehre geldi. Genç, iyi bir şövalye ve çok iyi bir dövüşçü. İmparatorluğun en iyisi değil, ama nam salmaya başlamış. İmparatorluğa sadık, dini ve imanı tam, bu yüzden seviliyor.
 - **Karga'nın düello çağrısı:** Karga şehre "Erkek varsa karşıma gelsin, beni birebir öldürsün, isyan burada bitsin, yoksa ben onu öldüreceğim" diye haber gönderdi. Geogre düelloya gitmek istedi, ama düello iptal ettirildi. (Nedeni hatırlanmıyor, önemli değil.)
 
+- **Büyücü kulesi görevi:** Savaş konseyi şehrin Karga'ya karşı savunmasında büyü gücünün eksik olduğuna karar verdi. Şehrin batısında, deniz açıklarında bir **büyücü kulesi** var. Ne Glokta ne de şehirdeki lejyonlardan bir asker oraya gidebilir, çünkü hepsi sık nöbetlerle Karga'ya karşı şehri tutuyor ve en küçük boşluk büyük kayıplara yol açabilir. Güvenilir bir maceracı grubu gerekiyor, çünkü son zamanlarda seçilen bazı gruplar Karga'ya bağlı çıkıp görevleri mahvetmiş. Görev için Antony ve ekibi seçildi.
+
 ## 3. Grup
 
 - **Şu an birlikte:** Antony, Keyleth, Teraxes.
