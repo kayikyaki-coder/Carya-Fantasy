@@ -19,7 +19,7 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - **Sınıf:** Seviye 8, Rogue 6 / Paladin 2. Paladinliği Tiamat'a bağlı, grupta bu farkındalığa ulaşan tek kişi. Eşyaları çok güçlü, 9–10. seviye gücünde sayılır.
 - **Köken:** Visconty ailesinin en küçük piç oğlu. Florentina'nın arka sokaklarında büyüdü. Soyluluğun avantajını hiç yaşamadı, ama sorumluluğunu taşıdı.
 - **Kuşlar:** İmparatorluk istihbaratı (halk arasında *Saray Kuşları*) onu bünyesine aldı ve Venture'a gönderdi.
-- **Venture:** Şehirdeki soyluların ihanetini ifşa etti. Olay çok büyüyünce istihbarat hafızasını silmeye karar verdi.
+- **Venture:** Şehirdeki soyluların (Rosalin) ihanetini ifşa etti ve Karga'nın isyanının bastırılmasında kilit rol oynadı. Karga yenildikten sonra imparator başarısızlığın faturasını istihbarata kesti ve Kuşlar küçülmeye gitti. Bu küçülmede Antony'nin hafızasının silinmesine karar verildi.
 - **Hafıza:** Kuşlardan **Severard** düzenin değişmesini istediği için silme işini yapacak rahiple anlaştı. Antony'nin hafızası silinmedi. Severard dışında istihbarattaki herkes silindiğini sanıyor.
 - **Patlama:** Severard karşılığını istedi: Venture'daki büyük ziyafette, bütün önemli soylular oradayken salonu havaya uçurmak. Antony bombayı patlattı. Salondakilerin çoğu geri dönemedi, bazıları dirildi. Antony de öldü.
 - **Diriliş:** Ruhlar âleminde geri dönerken bir seçim yaptı ve Tiamat'ın sesini takip etti. Tiamat'ın seçilmişi olarak geri döndü. Kolunda gizlediği **kırmızı ejder pulları** var.
@@ -57,6 +57,8 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - **Ivar ile tanışma:** Ivar, Karga'yı kuzeyden beri uzun süre takip etmiş ve onu öldürmek isteyen biri. Antony ile yolları bu kuşatmada kesişti. Savaşta tanıştılar ve omuz omuza savaştılar.
 - **Karga'nın ölümü:** Savaşın doruk noktasında, meydan savaşının ortasında Karga ile ikiye bir dövüştüler. **Karga'yı Ivar ve Antony birlikte öldürdü.**
 - **Sonrası:** Karga ölünce isyan dağıldı. Emrinde çok sayıda lejyoner ve soylu ailelerin askerleri olmasına rağmen Karga'nın Venture'a bu kadar yaklaşması ve kuşatmanın bu kadar uzun sürmesi **Sentriyon Vezin Corvus**'un başarısızlığı sayıldı. Vezin Corvus istifa ettirildi.
+- **Zafer havası:** Çok sayıda kayıp ve şehide rağmen soylular zaferi ziyafet ve kutlamalarla karşılamaya hazırlandı.
+- **Kuşların küçülmesi:** Karga başarısızlığı yüzünden imparator istihbarattan hesap sordu ve faturayı ona kesti. Kuşlar gerçek bir küçülmeye gitti: birçok ajan ölüm görevlerine gönderildi, öldürüldü ya da hafızası silindi. Antony öldürülmedi, çünkü imparatorluğa bir ölçüde bağlı, soylu ve yaşarken hâlâ faydalı olabileceği düşünüldü. Onun yerine **hafızasının silinmesine** karar verildi. (Severard'ın bunu engellemesi ve karşılığında ziyafet patlamasını istemesi bu noktadan sonra geliyor.)
 
 ## 3. Grup
 
