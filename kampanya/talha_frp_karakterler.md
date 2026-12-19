@@ -121,6 +121,6 @@ Goliath, kaslı ve kurt kanlı, Jökulgard yarllık adayı. Greatsword kullanıy
 
 - Goblin baskını sırasında **Hvitsek öldürüldü** (Antony'nin oyuncusu öldürdü). Aldous'un istediği gerçekleşti, Berg'in önü açıldı.
 - **Antony, Keyleth ve Teraxes** batıya kaçtı.
-- **Hedef:** Antony'nin batıda bir adada bıraktığı gnome büyücü **Seraphine**'i (Tiamat'ın gnome seçilmişi) almak.
+- **Hedef:** Antony'nin Frostreach açıklarındaki ada manastırında, Isaac Von Zarovich'in korumasına bıraktığı gnome büyücü **Seraphine**'i (Tiamat'ın gnome seçilmişi) almak.
 - **Aldous:** Ne yapacağı belli değil, gruba katılıp katılmayacağı bilinmiyor. Geceleri onların **rüyalarına girebiliyor**.
 - **Teraxes'in kabilesi:** Saldırının tek amacı Hvitsek'i öldürmekti, neredeyse hiç yağma yapılmadı. Bu yüzden kabilenin Teraxes'e olan güveni sarsıldı.

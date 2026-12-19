@@ -79,6 +79,7 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - **Seraphine ve ada:** Seraphine bu adayla ileride ilişkili olacak, ama bu noktada henüz adada değil.
 - **Manastır anlaşması:** Antony, keşişlerle Isaac arasında Isaac'in lehine bir anlaşma kurdu. Bu süreçte birkaç keşiş öldürüldü. Antony ile Isaac'in dostluğu derinleşti ve müttefik oldular, ama Isaac ekibe katılmadı.
 - **Seraphine:** Frostreach'e döndükten sonra, etraftaki maceralar sırasında Antony gnome büyücü **Seraphine**'e denk geldi. Seraphine zararlı birkaç iş yapmıştı ve tutuklanması isteniyordu. Antony'den kaçarken **Sancho'yu öldürdü**. Sancho diriltildi (ilk dirilişini kullandı), ama Antony çok öfkelendi ve Seraphine bir daha büyü yapamasın diye **dilini kesti**. Sonradan Seraphine'in Tiamat'ın takipçisi, gnomeların arasından Tiamat'ın seçilmişi olduğunu öğrendi.
+- **Seraphine'in saklanması:** Bu yüzden Antony onu öldürmedi. Güvenle saklayabileceği **ada manastırına** gönderdi ve Isaac Von Zarovich'ten onu orada saklamasını istedi. Seraphine şimdilik orada, Isaac'in ve su canavarının koruması altında.
 
 ## 3. Grup
 
@@ -96,7 +97,7 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 | İnsan | **Antony** | Grupta. Kırmızı pullar |
 | Elf | **Keyleth** | Grupta |
 | Yeşilderili | **Teraxes** | Grupta |
-| Gnome | **Seraphine** | Batıda bir adada |
+| Gnome | **Seraphine** | Frostreach açıklarındaki ada manastırında, Isaac'in korumasında |
 | ? | — | Bilinmiyor |
 | ? | — | Bilinmiyor |
 
@@ -131,7 +132,7 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 ## 7. Şu anki durum
 
 - **Grup:** Antony, Keyleth, Teraxes. Batıya gidiyorlar.
-- **Hedef:** Antony'nin daha önce batıda bir adada bıraktığı gnome büyücü **Seraphine**'i almak. Seraphine kötü bir büyücüydü, Antony onun dilini kesti. Sonradan onun da Tiamat'ın seçilmişi olduğu anlaşıldı.
+- **Hedef:** Antony'nin daha önce Frostreach açıklarındaki **ada manastırında**, Isaac Von Zarovich'in korumasına bıraktığı gnome büyücü **Seraphine**'i almak. Seraphine kötü bir büyücüydü, Antony onun dilini kesti. Sonradan onun da Tiamat'ın seçilmişi olduğu anlaşıldı.
 - **Aldous:** Ne yapacağı belirsiz. Gruba katılabilir, belki sonra buluşurlar.
 - **Teraxes'in kabilesi:** Ordusu onun Tiamat için çalıştığını bilmiyor, Gork ve Morg'a hizmet ettiğini sanıyor. Neredeyse hiç yağma içermeyen bu saldırı kabilenin ona olan güvenini sarstı.
 - **Jökulgard:** Hvitsek öldü. Berg'in önü açık.
