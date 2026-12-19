@@ -56,6 +56,7 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - **Kuştepe kuşatması:** Karga, Venture'a bağlı **Kuştepe**'yi kuşatıyordu. Kuştepe yüksek bir yamaçta kurulu, tahkimli bir maden kasabası. Değerli madenleri, nadir taşları ve büyüyle uyumlu hammaddeleri var, **Von Zarovich** ağına yakın tüccarlar burada etkili (kampanyada Von Zarovich himayesinde sayılıyor). Karga için hem silah ve hammadde kaynağı hem de stratejik bir hedef. Terk edilmiş madenlerinde parlayan bir taşın içindeki eski bir varlıkla konuşan isimsiz bir tarikat var (`metin/din/sapkin_tarikatlar_risalesi.md`), ileride Tiamat ya da Zinch'e bağlanabilir. Savunmada lejyonerler ve komutanları **Sentriyon Vezin Corvus** vardı (Corvus ailesinden, kel ve bıyıklı bir komutan). Corvus ailesi soyluluğunu hizmet ve savaş meydanındaki fedakârlıkla kazanmış bir hanedir. Antony'nin tarafında Odile, Sancho ve Antony bulunuyordu (Arnold kulede kaldı).
 - **Ivar ile tanışma:** Ivar, Karga'yı kuzeyden beri uzun süre takip etmiş ve onu öldürmek isteyen biri. Antony ile yolları bu kuşatmada kesişti. Savaşta tanıştılar ve omuz omuza savaştılar.
 - **Karga'nın ölümü:** Savaşın doruk noktasında, meydan savaşının ortasında Karga ile ikiye bir dövüştüler. **Karga'yı Ivar ve Antony birlikte öldürdü.**
+- **Sonrası:** Karga ölünce isyan dağıldı. Emrinde çok sayıda lejyoner ve soylu ailelerin askerleri olmasına rağmen Karga'nın Venture'a bu kadar yaklaşması ve kuşatmanın bu kadar uzun sürmesi **Sentriyon Vezin Corvus**'un başarısızlığı sayıldı. Vezin Corvus istifa ettirildi.
 
 ## 3. Grup
 

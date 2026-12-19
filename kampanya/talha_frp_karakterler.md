@@ -17,7 +17,7 @@ Kaynak: Canva tasarımı "Talha ile FRP". Boş bırakılanlar önemsiz sayıldı
 ## Sayfa 2
 
 - **Engizitor Glokta:** Venture şehrinin baş vekili.
-- **Sentriyon Vezin Corvus:** Lejyonerlerin komutanı. Karga'nın kuşatmasında savunmayı yönetti. Corvus ailesinden.
+- **Sentriyon Vezin Corvus:** Lejyonerlerin komutanı. Kuştepe kuşatmasında savunmayı yönetti. Corvus ailesinden. Karga'nın bu kadar yaklaşması ve kuşatmanın uzun sürmesi onun başarısızlığı sayıldı, istifa ettirildi.
 - **Asistan Severard:** Saray Kuşlarından. Antony'nin hafızasının silinmesini engelleyen ajan. Karşılığında ziyafetteki patlamayı istedi. Antony bu borcu ödedi.
 
 ## Sayfa 4
