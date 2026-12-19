@@ -40,6 +40,13 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - **Başkomutanlar:** Kuşların bilgisi ve Glokta'nın güveniyle Antony başkomutanların yerlerini buluyor ya da onlarla birebir kapışıyor. Dördünü kendisi öldürüyor, ikisiyle önemli bir etkileşime giriyor.
 - **İsyancı Lavudin:** Başkomutanlardan biri. Sessiz, dilsiz bir rahip. **Sözsüz büyü yapmayı sağlayan bir kolyesi** var. Bu kolye ileride Antony'ye tekrar lazım olacak. (DM notu: dili kesilmiş Seraphine için doğal bir çözüm olabilir.)
 
+- **Yoldaş: Sancho.** Visconty ailesinin yaveri. Reynard, Antony başka bir şehre gidince ona hem yardım etsin, hem yoldaşlık etsin, hem de Antony'nin ne dolaplar çevirdiğini kendisine bildirsin diye onu gönderdi. Antony onu yavaş yavaş savaşa alıştırdı. Aralarında abi-kardeş gibi bir bağ var. Antony ona bir tabanca buldu ("kılıç ya da ok kullanamıyorsan bunu öğreneceksin"), Sancho gunslinger oldu ve epey yol kat etti.
+- **Yoldaş: Mühendis Arnold.** Bir handa tesadüfen tanıştılar. Çok zeki, ama kendini nerede göstereceğini bilmiyor ve yatırım yapacak parası yok. Antony onu kuyumcunun yöneticisi ve kendi muhasebecisi yaptı. Arnold ona yabancı olduğu şehirde yol yordam gösterdi, karşılığında güç ve sihirli eşyalar aldı. Dostlukları çok iyi. Antony ondan **icat edebileceği en büyük bombayı** istedi. Bomba uzun sürecek, bitince önemli bir iş için kullanılacak.
+- **Yoldaş: Cadı Odile.** Venture çevresindeki ormanlarda yaşayan, biraz meşhur bir cadı. Pek kimseye zararı yok, ama oradan geçenlerden garip şeyler istediği için tehlikeli sayılıyor. Karga onu kendi safına çekmek istedi, Odile reddetti. Orada bulunan Antony onu Karga'nın adamlarına karşı korudu ve Odile ekibine katıldı. Antony'nin mertliğini, yiğitliğini ve garip düşünme biçimini seviyor. Tam bir druid tipi, şehirli insanların sosyal kurallarını umursamıyor ve garip karşılanıyor, ama Antony bunu seviyor.
+- **Savaş konseyi:** Antony herkesin işini başarıyla çözdüğü ve Kuşlar ona normalde bilmemesi gereken istihbaratı da verdiği için hızla yükseldi. Şehrin eski ve önde gelen soylu aileleriyle birlikte savaş konseyine alındı. O mevkiyi hak ettiğini düşünen başkalarını bu rahatsız etti.
+- **Abi Geogre'nin gelişi:** Lord Geogre Visconty şehre geldi. Genç, iyi bir şövalye ve çok iyi bir dövüşçü. İmparatorluğun en iyisi değil, ama nam salmaya başlamış. İmparatorluğa sadık, dini ve imanı tam, bu yüzden seviliyor.
+- **Karga'nın düello çağrısı:** Karga şehre "Erkek varsa karşıma gelsin, beni birebir öldürsün, isyan burada bitsin, yoksa ben onu öldüreceğim" diye haber gönderdi. Geogre düelloya gitmek istedi, ama düello iptal ettirildi. (Nedeni hatırlanmıyor, önemli değil.)
+
 ## 3. Grup
 
 - **Şu an birlikte:** Antony, Keyleth, Teraxes.
@@ -106,6 +113,8 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - Teraxes'in kabilesinde liderliğe biri meydan okuyacak mı?
 - Seraphine dili kesildiği için Antony'ye ne kadar öfkeli? Sözsüz büyü için bir yol bulmuş olabilir mi?
 - Abi Geogre nereye gitti, geri dönecek mi?
+- Arnold'un yaptığı büyük bomba ziyafetteki bomba mıydı, yoksa Severard'ın verdiği başka bir bomba mı?
+- Lavudin'in sözsüz büyü kolyesi şu an nerede?
 
 ## 9. Evren kuralları (lore'dan, yazarken uyulacak)
 
