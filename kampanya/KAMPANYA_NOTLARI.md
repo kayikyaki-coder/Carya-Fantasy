@@ -83,6 +83,7 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 
 - **Isabelle'i saklama görevi:** Songesand'ın dolunayda Frostreach'e geleceği haberi yayıldı. Morrim, şampiyonunun Isabelle olacağını, bu yüzden onun çok önemli olduğunu söyledi. Şehirde çok sayıda Songesand taraftarı vardı ve Morrim Isabelle'in suikaste kurban gitmesinden korkuyordu. Antony'den Isabelle'i alıp ilerideki ormanlarda yaşayan, Morrim'in daha önce birlikte çalıştığı bir **orman cadısına** götürmesini istedi. Cadı bir bedel isteyecekti. Isabelle en az iki hafta orada saklanacaktı.
 - **Cadının yanında:** Antony Isabelle'i cadıya götürdü. Bedeli Isabelle ödedi, ne verdiğini Antony bilmiyor. Antony cadıyla konuşurken etrafını **Kızıllar** sardı: Antony'yi öldürmek isteyen, dört kişilik kızıl giysili bir suikastçı grubu (Canva 12. sayfa: Kızıl Azil, Kızıl Isaac, Kızıl Sheron, Kızıl Manus). Antony cadının yardımıyla onlardan kurtuldu.
+- **Odile'nin kalışı:** Orman cadısı **Cadı Eva**. Antony'yi suikastçılardan kurtarmasının bedeli olarak Odile'yi istedi: Odile birkaç yıl onun yanında kalacak, Eva ona eğitim verecek, Odile de ona yardım edecek. Antony bunu zaten istiyordu: arkadaşlarının farklı yerlerde eğitim görmesini.
 
 ## 3. Grup
 
@@ -151,9 +152,14 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - Seraphine dili kesildiği için Antony'ye ne kadar öfkeli? Sözsüz büyü için bir yol bulmuş olabilir mi?
 - Abi Geogre nereye gitti, geri dönecek mi?
 - Isabelle cadıya bedel olarak ne verdi?
-- Kızıllar'ı kim gönderdi, hayatta kalan var mı? Antony'nin peşindeki suikastçıları kim gönderiyor? Kuşlar değil (hafızasının silindiğini düşündükleri için ona takılmıyorlar). Dirilen soylular ya da bir imparatorluk emri olabilir. Hâlâ peşinde olan var mı?
+- Kızıllar'ı kim gönderdi, hayatta kalan var mı? (Kızıl Azil, Kızıl Isaac, Kızıl Sheron, Kızıl Manus) Antony'nin peşindeki suikastçıları kim gönderiyor? Kuşlar değil (hafızasının silindiğini düşündükleri için ona takılmıyorlar). Dirilen soylular ya da bir imparatorluk emri olabilir. Hâlâ peşinde olan var mı?
 - Lavudin'in sözsüz büyü kolyesi şu an nerede?
 - Ivar, Karga'yı kuzeyden beri takip ettiği için onun gerçek geçmişini biliyor olabilir. Aldous'un örtü hikâyesi Karga'nın geçmişinin kopyası. Ivar bunu fark ederse Aldous'un kimliği tehlikeye girer.
+
+## DM tercihleri (sahne ve karşılaşma yazarken)
+
+- **Dövüşlerde az NPC:** Antony'nin etrafında ne kadar az yoldaş olursa dövüşleri yönetmek o kadar kolay. Bu yüzden yoldaşlar bilinçli olarak farklı yerlerde eğitime gönderiliyor (Arnold kulede, Odile Cadı Eva'nın yanında, Sancho cüce diyarında). Dövüş tasarlarken yoldaşları sahneye sokma, oyuncu karakterlerine odaklan.
+- **Sosyal sahnelerde NPC iyidir:** Yoldaşlar ve yan karakterler sosyal karşılaşmalarda değerli. Diyaloglarda ve sahnelerde onları kullan.
 
 ## 9. Evren kuralları (lore'dan, yazarken uyulacak)
 
