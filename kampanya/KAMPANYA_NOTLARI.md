@@ -68,7 +68,7 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - **Şu an birlikte:** Antony, Keyleth, Teraxes.
 - **Keyleth:** Elf bard (College of Lore 7), Tiamat'ın elf seçilmişi. Kağıdı notlarda.
 - **Teraxes:** Goblin fighter (Champion 7), Tiamat'ın yeşilderili seçilmişi. Kağıdı `karakterler/`.
-- **Ivar:** Antony'nin dostu, ekibin bir parçası. Karga'yı Antony ile birlikte öldürdü.
+- **Ivar:** Goliath. Antony'nin dostu, ekibin bir parçası. Karga'yı kuzeyden beri takip ediyordu. Karga'yı Antony ile birlikte öldürdü.
 - **Uzakta olanlar:** Odile (kuzeyde Cadı Eva'nın yanında eğitimde), Arnold (batıdaki büyücü kulesinde çırak), Sancho (Silahtar Bueno ile cüce diyarında tabanca eğitiminde).
 
 ## 4. Tiamat'ın seçilmişleri

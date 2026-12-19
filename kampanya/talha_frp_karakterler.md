@@ -38,7 +38,7 @@ Kaynak: Canva tasarımı "Talha ile FRP". Boş bırakılanlar önemsiz sayıldı
 
 ## Sayfa 7
 
-- **Ivar:** Antony'nin dostu, ekipte. Karga'yı Antony ile birlikte öldürdü.
+- **Ivar:** Goliath. Antony'nin dostu, ekipte. Karga'yı Antony ile birlikte öldürdü.
 - **Rahibe Celestine ve Rahibe Kyra:** Savaş Bacıları.
 
 ## Sayfa 9
