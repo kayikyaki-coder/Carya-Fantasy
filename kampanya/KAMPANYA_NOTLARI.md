@@ -53,7 +53,7 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - **Kulede olanlar:** Ekip büyücüye yardım etti. Karşılığında büyücü, zekâsı yüksek **Arnold'u çırak olarak yanına aldı** ve Arnold'un eğitimi orada başladı. Arnold kulede kaldı.
 - **Kuşatmaya ışınlanma:** O sırada Karga, Venture çevresindeki büyük bir kasabayı ya da kaleyi kuşatma altına almıştı. Büyücü, gerekli yardımla birlikte Antony'yi ve ekibini o kuşatmaya ışınladı.
 
-- **Karga'nın kuşatması:** Karga, Venture çevresindeki büyük bir kasabayı ya da kaleyi kuşatıyordu. Savunmada lejyonerler ve komutanları vardı. Antony'nin tarafında Odile, Sancho ve Antony bulunuyordu (Arnold kulede kaldı).
+- **Karga'nın kuşatması:** Karga, Venture çevresindeki büyük bir kasabayı ya da kaleyi kuşatıyordu. Savunmada lejyonerler ve komutanları **Sentriyon Vezin Corvus** vardı (Corvus ailesinden, kel ve bıyıklı bir komutan). Corvus ailesi soyluluğunu hizmet ve savaş meydanındaki fedakârlıkla kazanmış bir hanedir. Antony'nin tarafında Odile, Sancho ve Antony bulunuyordu (Arnold kulede kaldı).
 - **Ivar ile tanışma:** Ivar, Karga'yı kuzeyden beri uzun süre takip etmiş ve onu öldürmek isteyen biri. Antony ile yolları bu kuşatmada kesişti. Savaşta tanıştılar ve omuz omuza savaştılar.
 - **Karga'nın ölümü:** Savaşın doruk noktasında, meydan savaşının ortasında Karga ile ikiye bir dövüştüler. **Karga'yı Ivar ve Antony birlikte öldürdü.**
 
