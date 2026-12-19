@@ -25,6 +25,21 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - **Diriliş:** Ruhlar âleminde geri dönerken bir seçim yaptı ve Tiamat'ın sesini takip etti. Tiamat'ın seçilmişi olarak geri döndü. Kolunda gizlediği **kırmızı ejder pulları** var.
 - **Ailesinin çöküşü:** Visconty ailesi ihanetle damgalandı. Babası Reynard başkentte tutuklandı, belki öldürüldü. Abisi Geogre, ailenin geleceği olarak günahı temizlemek için Antony'nin peşine düştü. Karşılaştıklarında Antony ona gerçeği anlattı. Geogre imparatorluğa olan inancını kaybetti ve kendi yolunu bulmak için uzaklara gitti.
 
+### Venture dönemi (ayrıntılı)
+
+- **Aile içi konum:** Antony, Reynard Visconty'nin dördüncü oğlu ve piç. Annesi bilinmiyor. Reynard güvenilir, böyle bir çocuk peydahlayacak biri değil, ama bir şekilde olmuş. Visconty'ler "şanslı" bir aile olarak imparatorlukta yükseliyor. Reynard'ın asıl karısı Antony'yi piç olduğu için sevmiyor ve aileden dışlıyor. Reynard ise ondan nefret etmiyor, zaman zaman resmi davetlere çağırıyor.
+- **Kuşlara girişi:** Başkentin arka sokaklarında sürterken laf yapma, kumar ve bilgi taşıma yeteneği fark ediliyor. Visconty'lerin sadakati de göz önünde bulundurularak Kuşlara alınıyor. Kuşlarda kimse kimin ajan olduğunu bilmiyor. Yalnızca liderleri halk tarafından biliniyor, çünkü imparatorun konseyinde oturuyor.
+- **Venture'a gidiş:** Kuşlar onu Venture'daki ajan faaliyetlerini artırmak için gönderiyor. Kılıf olarak babasına "senin gölgende kalmaktan sıkıldım, Venture'da kendi işimi kuracağım" diyor.
+- **Venture'ın yapısı:** Üç mahalle var. Dış mahalle fakir, orta mahalle orta halli. İç mahallede soylular, gerçek esnaf ve büyük tüccarlar yaşıyor, burada altın her şey. Antony iç mahallede referanssız bir dükkân alamayacağını, önce güven kazanması gerektiğini anlıyor.
+- **Bağlantılar:** Kumar üzerinden cüce **Benic Sert Taşkafa**'nın yeraltı kumarhanesine giriyor, onunla kanka oluyor ve onun için iş yapıyor. Goldenteeth ailesiyle ve kumarbazlarla dostluk kuruyor.
+- **Rosalin soruşturması:** Kuşların asıl derdi Karga. Kuzeyden gelmiş, geçmişini imparatorluğun bilmediği bir savaşçı, etrafında devrimci bir isyan topluyor. Şehir içinden bir ailenin ona yardım ettiği düşünülüyor ve **Rosalin** ailesinden şüpheleniliyor. Ama Venture'ın en büyük iki üç ailesinden birini suçlamak için gerçek delil lazım. Antony aileyi geceleri takip ediyor ve isyancılara bir **silah teslimatına** şahit oluyor.
+- **Rosalin'in motivasyonu:** Merkezi güç arttıkça lordların gücü azalıyor. Lordlar vergi indirimleri istiyor, imparator vermiyor. Bu yüzden bazı soylular küçük isyan gruplarını besleyip "imparatorluk bizi koruyamıyor, daha çok paramız olsa kendimizi korurduk" diye koz elde etmeye çalışıyor. Kendi düşmanlarını kendileri yaratıyorlar. Rosalin ailesi bu tuzağa düşmüş.
+- **Yükseliş:** Antony şehrin baş ailesi Venture'ın bir işini, şehrin bütün kolluk kuvvetlerini yöneten **Engizitör Glokta**'nın işlerini ve Goldenteeth ailesinin bir işini çözüyor. Ölümsüz olmak istediği için vampirlik ve mistik işler söylentileri olan **Von Zarovich** ailesine yaklaşıyor. Dostluklarının temeli burada atılıyor.
+- **Karga'nın isyanı büyüyor:** İmparatorluk rahat bir dönemde. Lordlar halkı gözetmiyor, isyan hızla destek topluyor. Karga'nın 8–10 kadar başkomutanı farklı yerlerde operasyon yürütüyor.
+- **Kuyumcu:** Antony şehirde bir kuyumcu satın alıyor. Dükkânda çalışan yaşlı adam **Kuyumcu Ecber**. Oğlu **Osmond** Karga'nın isyancılarından biri.
+- **Başkomutanlar:** Kuşların bilgisi ve Glokta'nın güveniyle Antony başkomutanların yerlerini buluyor ya da onlarla birebir kapışıyor. Dördünü kendisi öldürüyor, ikisiyle önemli bir etkileşime giriyor.
+- **İsyancı Lavudin:** Başkomutanlardan biri. Sessiz, dilsiz bir rahip. **Sözsüz büyü yapmayı sağlayan bir kolyesi** var. Bu kolye ileride Antony'ye tekrar lazım olacak. (DM notu: dili kesilmiş Seraphine için doğal bir çözüm olabilir.)
+
 ## 3. Grup
 
 - **Şu an birlikte:** Antony, Keyleth, Teraxes.
