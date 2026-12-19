@@ -69,6 +69,8 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - **Tavşanlı:** Tavşanlı adlı bir kasabada mola verdiler ve grup Kaos'la ilk kez burada tanıştı. Köy **Nurgle**'ın (hastalık tanrısı) esareti altındaydı. Grup, Nurgle'ın bir iblisini (köyün "boss"u) öldürdü ve köyde bir nevi kahraman oldu. (Canva 8. sayfadaki karakterler bu köye ait: Arel, Otis, Barnathan, Ozan Timber, Doran Kasap, Rahibe Mercon, Lider Selby, Bessy, Nurguling, Sickfly, Yannis.)
 - **Liman yolu:** Kuzeye yayan gitmenin yolu yok, tek yol büyük şehirler arasındaki yollar. Ama Antony imparatorluk sınırları içinde aranıyor ve orada tanınma riski yüksek. Bu yüzden kılık değiştirip gizlenerek bir liman kasabasına gittiler. Yasal yollarla gidemeyecekleri için yaşlıca, kilolu bir kadın korsan olan **Miss Charlotte**'ın gemisiyle kuzeye geçtiler. Gemide başka insanlarla da tanıştılar ve onlarla birlikte **Frostreach**'e vardılar. Yolculuk boyunca Antony, Miss Charlotte ile bolca kumar oynadı ve önemli, güçlü eşyalar kazandı. Bunlardan biri büyülü bir silahtı, Antony onu **Sancho**'ya verdi. Bir diğeri **aranan eşyayı bulmayı sağlayan bir tılsım**, Antony bunu sürekli kullanıyor. (Bunlar yalnızca örnek. Ekip maceralar boyunca çok sayıda eşya kazandı ve çoğunu sattı, tam bir eşya listesi tutulmuyor.) Kuzey maceraları buradan başladı.
 
+- **Frostreach:** Ekip Frostreach'e vardı. Şehrin yarlı **Yarl Morrim**, sakat bir cüce. Daha önce burada bir yarllık mücadelesi vermiş. Frostreach'te bir gelenek var: yarlı birebir düelloda yenen, şehrin yeni yarlı olur. Yarlın kendisiyle dövüşmek şart değil, yarlın seçtiği bir **şampiyon** da onun yerine dövüşebilir. Bu düellolar yalnızca **dolunayda** yapılabilir.
+
 ## 3. Grup
 
 - **Şu an birlikte:** Antony, Keyleth, Teraxes.
@@ -146,6 +148,7 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - **Tiamat tarikatı:** Kendilerine "zincirin çocukları" derler. Dua kitabı kısa yemin cümlelerinden oluşur, örneğin *"Zincir demir değildir. Zincir, unutmaktır. Ve biz unutmadık."* Kaynak: `metin/din/tiamat_dua_kitabi.md`.
 - **Greatwolf:** Viridia'nın sureti, Kuzey'in tanrısı. Kral meşruiyetini Berserkhold'deki Greatwolf tapınağından alır.
 - **Kuzey:** Dört şehir: Berserkhold (başkent, goliathlar), Frostreach (liman, dış dünyaya kapı), Kaldurvik (en yoksul), Jökulgard. Kaynak: `metin/diger_diyarlar/kuzey_kralligi.md`.
+- **Yarllık düellosu (kampanya kuralı):** Frostreach'te de yarl, dolunayda birebir düelloyla değişir. Yarl kendisi yerine bir şampiyon seçebilir. Jökulgard'da da aynı ölümüne düello geleneği var.
 - **Jökulgard:** Her on iki kişiden birinde kurt kanı var. Yarl dolunayda, Steinring'de, ölümüne düelloyla seçilir. Üç soy: Björnsön, Ulvarr, Kettiling. Yabancıya ikinci ikram kabul edilmeden soru sorulmaz.
 - **Goliathlar:** Dev değiller. Genelde 2 metre civarındalar. En kısaları bile 1,80 kadar, yani uzun bir insan boyunda. 2,30–2,50 olanlar da var ama nadir.
 - **Saray Kuşları:** İmparatorluk istihbaratı. Görevleri bilgi toplamak, suikast timi değiller. Ajanlar birbirini tanımaz, yalnızca imparatorun konseyindeki liderleri halk tarafından bilinir. Kuşlar Antony'nin hafızasının silindiğini düşündükleri için ona takılmıyor.
