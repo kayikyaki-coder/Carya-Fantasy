@@ -22,7 +22,7 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - **Venture:** Şehirdeki soyluların (Rosalin) ihanetini ifşa etti ve Karga'nın isyanının bastırılmasında kilit rol oynadı. Karga yenildikten sonra imparator başarısızlığın faturasını istihbarata kesti ve Kuşlar küçülmeye gitti. Bu küçülmede Antony'nin hafızasının silinmesine karar verildi.
 - **Hafıza:** Kuşlardan **Severard** düzenin değişmesini istediği için silme işini yapacak rahiple anlaştı. Antony'nin hafızası silinmedi. Severard dışında istihbarattaki herkes silindiğini sanıyor.
 - **Patlama:** Severard karşılığını istedi: Venture'daki büyük ziyafette, bütün önemli soylular oradayken salonu havaya uçurmak. Antony, **Arnold'un yaptığı bombayı** Brandon Venture'a hediye sunumu sırasında hediye kasasından açıp patlattı. Salondakilerin çoğu geri dönemedi, bazıları dirildi. Antony de öldü.
-- **Diriliş:** Ruhlar âleminde geri dönerken bir seçim yaptı ve Tiamat'ın sesini takip etti. Tiamat'ın seçilmişi olarak geri döndü. Kolunda gizlediği **kırmızı ejder pulları** var.
+- **Diriliş:** Patlamada Antony de öldü. Severard onun cesedini aldı ve gizlice bir rahibe diriltti. Diriltilirken, ruhlar âleminde geri dönerken Tiamat'ın sesini duydu, ona çekildi ve kabul etti. Tiamat'ın seçilmişi olarak geri döndü. Kolunda gizlediği **kırmızı ejder pulları** var.
 - **Ailesinin çöküşü:** Visconty ailesi ihanetle damgalandı. Babası Reynard başkentte tutuklandı, belki öldürüldü. Abisi Geogre, ailenin geleceği olarak günahı temizlemek için Antony'nin peşine düştü. Karşılaştıklarında Antony ona gerçeği anlattı. Geogre imparatorluğa olan inancını kaybetti ve kendi yolunu bulmak için uzaklara gitti.
 
 ### Venture dönemi (ayrıntılı)
