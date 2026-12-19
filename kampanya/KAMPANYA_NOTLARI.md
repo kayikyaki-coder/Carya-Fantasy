@@ -53,6 +53,10 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - **Kulede olanlar:** Ekip büyücüye yardım etti. Karşılığında büyücü, zekâsı yüksek **Arnold'u çırak olarak yanına aldı** ve Arnold'un eğitimi orada başladı. Arnold kulede kaldı.
 - **Kuşatmaya ışınlanma:** O sırada Karga, Venture çevresindeki büyük bir kasabayı ya da kaleyi kuşatma altına almıştı. Büyücü, gerekli yardımla birlikte Antony'yi ve ekibini o kuşatmaya ışınladı.
 
+- **Karga'nın kuşatması:** Karga, Venture çevresindeki büyük bir kasabayı ya da kaleyi kuşatıyordu. Savunmada lejyonerler ve komutanları vardı. Antony'nin tarafında Odile, Sancho ve Antony bulunuyordu (Arnold kulede kaldı).
+- **Ivar ile tanışma:** Ivar, Karga'yı kuzeyden beri uzun süre takip etmiş ve onu öldürmek isteyen biri. Antony ile yolları bu kuşatmada kesişti. Savaşta tanıştılar ve omuz omuza savaştılar.
+- **Karga'nın ölümü:** Savaşın doruk noktasında, meydan savaşının ortasında Karga ile ikiye bir dövüştüler. **Karga'yı Ivar ve Antony birlikte öldürdü.**
+
 ## 3. Grup
 
 - **Şu an birlikte:** Antony, Keyleth, Teraxes.
@@ -121,6 +125,7 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - Abi Geogre nereye gitti, geri dönecek mi?
 - Arnold'un yaptığı büyük bomba ziyafetteki bomba mıydı, yoksa Severard'ın verdiği başka bir bomba mı?
 - Lavudin'in sözsüz büyü kolyesi şu an nerede?
+- Ivar, Karga'yı kuzeyden beri takip ettiği için onun gerçek geçmişini biliyor olabilir. Aldous'un örtü hikâyesi Karga'nın geçmişinin kopyası. Ivar bunu fark ederse Aldous'un kimliği tehlikeye girer.
 
 ## 9. Evren kuralları (lore'dan, yazarken uyulacak)
 
