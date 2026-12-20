@@ -41,7 +41,7 @@ Kaynak: Canva tasarımı "Talha ile FRP". Boş bırakılanlar önemsiz sayıldı
 
 ## Sayfa 7
 
-- **Ivar:** Goliath. Antony'nin dostu, ekipte. Karga'yı Antony ile birlikte öldürdü.
+- **Ivar:** Goliath, Greatwolf inananı. Antony'nin dostu. Antony'nin Tiamat'a kaydığını anlayınca ekipten ayrıldı. Karga'yı Antony ile birlikte öldürdü.
 - **Rahibe Celestine ve Rahibe Kyra:** Savaş Bacıları.
 
 ## Sayfa 9
@@ -70,7 +70,7 @@ Kaynak: Canva tasarımı "Talha ile FRP". Boş bırakılanlar önemsiz sayıldı
 
 ## Şu anki durum (son seans sonu)
 
-- **Ekip:** Antony, Keyleth ve Ivar. Seraphine şu an ekipte değil.
+- **Ekip:** Antony ve Keyleth (Ivar ayrıldı, Teraxes sonradan katıldı). Seraphine şu an ekipte değil.
 - **Konum:** Jökulgard.
 - **Son olay:** Antony, Aldous'un sırrını öğrenen kurt adamı öldürdü. Karşılığında Aldous, kuzeyde herkesin aradığı ejderdoğanın kendisi olduğunu Antony'ye açıkladı.
 - **Bu gece:** Aldous, Teraxes'in goblin ordusuyla Jökulgard'a saldırmasını istiyor.
