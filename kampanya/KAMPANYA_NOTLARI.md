@@ -91,7 +91,7 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 ## 3. Grup
 
 - **Şu an birlikte:** Antony, Keyleth, Teraxes.
-- **Keyleth:** Elf bard (College of Lore 7), Tiamat'ın elf seçilmişi. Kağıdı notlarda.
+- **Keyleth:** Elf bard (College of Lore 7), Tiamat'ın elf seçilmişi. Kağıdı notlarda. Geleneklere uymadığı için ailesinden ve elf toplumundan dışlandı, diğer toplumlarda da benimsenmedi ve gezgin bir elf oldu. Bir şey ararken Tiamat'a rastladı. Ruhani âlemlerde Tiamat'ı kendi başına görecek kadar güçlü değil, bu yüzden geçmişinde Antony gibi gizli bir ölümden dönüş anı yaşamış, orada Tiamat'a tutunmuş ve Tiamat onu ölümden geri çekmiş olabilir (kesinleşmedi).
 - **Teraxes:** Goblin fighter (Champion 7), Tiamat'ın yeşilderili seçilmişi. Kağıdı `karakterler/`.
 - **Ivar:** Goliath. Antony'nin dostu, ekibin bir parçası. Karga'yı kuzeyden beri takip ediyordu. Karga'yı Antony ile birlikte öldürdü.
 - **Uzakta olanlar:** Odile (kuzeyde Cadı Eva'nın yanında eğitimde), Arnold (batıdaki büyücü kulesinde çırak), Sancho (Silahtar Bueno ile cüce diyarında tabanca eğitiminde).
