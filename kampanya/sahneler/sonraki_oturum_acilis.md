@@ -22,13 +22,19 @@ Külün içinden bir figür yürüyerek geliyor. Aldous. Ama tam olarak Aldous d
 
 "Kor küle dönüşmez," diyor. Sesi aynı anda hem yakından hem çok uzaktan geliyor. "Sadece görünmez olur."
 
-**Aldous'un mesajı:** [DM, buraya Aldous'un ne söyleyeceğini sen karar ver.]
+Gözleri önce Teraxes'e kayıyor, sonra Keyleth'e, en son sana.
+
+"Jökulgard'da işimizi bitirdik. Berg yaşıyor, Hvitsek öldü, kral memnun olacak." Bir an duruyor. "Kral seni bekliyor, Antony. Merak ettiği adamı kendi gözleriyle görmek istiyor. Berserkhold'e gel."
+
+"Gnome kızının adada güvende olduğunu biliyorum. Onu almak isteyeceğini de. Yolun nereden geçeceğine sen karar ver. Ama kralın sabrı benimki kadar uzun değil."
+
+Kızıl ışık dönmeyi bırakıyor. Kül ayaklarınızın altından kayıyor ve uyanıyorsunuz.
 
 ## Rüya için DM notları (okunmaz)
 
 - Aldous'un rüyası ortak bir rüya: Antony, Keyleth ve Teraxes birbirini görüyor. Aldous'u Tiamat'ın beş rengini taşıyan gerçek hâliyle, yarı ejderdoğan olarak görüyorlar.
 - Teraxes rüyada diz çöküyor. Antony'nin görmesi gereken şey bu: Teraxes'in tek sadakati Aldous'a.
-- Aldous'un mesajı için iki olasılık: (1) "Seraphine'i alın, sonra Berserkhold'e gelin. Kral bekliyor." (2) "Hemen Berserkhold'e gelin." İkincisi Antony'nin hırsıyla çatışır ve aralarındaki soğukluğu büyütür.
+- Aldous seçimi Antony'ye bırakıyor: önce adaya mı, önce Berserkhold'e mi? Antony muhtemelen Seraphine adada güvende olduğu için acele etmez ve önce Berserkhold'e gider.
 
 ## Açılış için DM notları (okunmaz)
 
