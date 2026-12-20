@@ -158,6 +158,7 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - **Hedef:** Antony'nin daha önce Frostreach açıklarındaki **ada manastırında**, Isaac Von Zarovich'in korumasına bıraktığı gnome büyücü **Seraphine**'i almak. Seraphine kötü bir büyücüydü, Antony onun dilini kesti. Sonradan onun da Tiamat'ın seçilmişi olduğu anlaşıldı.
 - **Aldous:** Ne yapacağı belirsiz. Gruba katılabilir, belki sonra buluşurlar.
 - **Teraxes'in kabilesi:** Ordusu onun Tiamat için çalıştığını bilmiyor, Gork ve Morg'a hizmet ettiğini sanıyor. Neredeyse hiç yağma içermeyen bu saldırı kabilenin ona olan güvenini sarstı. Klanların bir kısmı isyan etmek üzere. Teraxes otoritesini korumak için güçlü bir klan liderini öldürdü, ama liderler savaşın bir aptallık olduğunu açıkça söylüyor ve Teraxes korkmaya başladı. İnsan olduğu için Antony'ye de kötü davranıyorlar. Teraxes için ordu önemli değil, tek umursadığı Aldous: baskının yenilgiyle biteceğini bildiği hâlde Aldous istediği için yaptı.
+- **Taslak (Teraxes'in otoritesi):** Aldous politik hamlelerle Teraxes'e sadık olmayan klanları ezdirebilir. Önerilen yol: Aldous, baskına uğrayan Jökulgard'ın yeni yarlı Berg'e (kendi piyonuna) isyankâr klanların yerini verir. Berg baskının intikamını alıp yarllığını kanıtlar, isyankâr klanlar yok olur. Teraxes de kalan klanlara "Bana uymayanların sonu bu oldu" diyerek onları yeniden etrafında toplar. Bu durumda Teraxes muhtemelen Berserkhold'e gitmez, klanlarının başında kalır.
 - **Jökulgard:** Hvitsek öldü. Berg'in önü açık.
 
 ## 8. Açık ipler
