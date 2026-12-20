@@ -157,7 +157,7 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - **Grup:** Antony, Keyleth, Teraxes. Batıya gidiyorlar. (Ivar ekipten ayrıldı.)
 - **Hedef:** Antony'nin daha önce Frostreach açıklarındaki **ada manastırında**, Isaac Von Zarovich'in korumasına bıraktığı gnome büyücü **Seraphine**'i almak. Seraphine kötü bir büyücüydü, Antony onun dilini kesti. Sonradan onun da Tiamat'ın seçilmişi olduğu anlaşıldı.
 - **Aldous:** Ne yapacağı belirsiz. Gruba katılabilir, belki sonra buluşurlar.
-- **Teraxes'in kabilesi:** Ordusu onun Tiamat için çalıştığını bilmiyor, Gork ve Morg'a hizmet ettiğini sanıyor. Neredeyse hiç yağma içermeyen bu saldırı kabilenin ona olan güvenini sarstı.
+- **Teraxes'in kabilesi:** Ordusu onun Tiamat için çalıştığını bilmiyor, Gork ve Morg'a hizmet ettiğini sanıyor. Neredeyse hiç yağma içermeyen bu saldırı kabilenin ona olan güvenini sarstı. Klanların bir kısmı isyan etmek üzere. Olası isyan lideri: iri, kaslı goblin şef **Ghazkull** (taslak: `sahneler/goblin_isyani.md`).
 - **Jökulgard:** Hvitsek öldü. Berg'in önü açık.
 
 ## 8. Açık ipler
