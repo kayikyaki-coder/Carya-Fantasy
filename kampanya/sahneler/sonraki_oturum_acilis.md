@@ -10,7 +10,27 @@ Teraxes otoritesini korumaya çalışıyor. Bir gece klan liderlerinden birini, 
 
 Ve Teraxes'in gözlerinde daha önce hiç görmediğin bir şey var: korku.
 
-## DM notları (okunmaz)
+## Rüya (okunacak metin)
+
+O gece uyku seni çabuk alıyor. Rüzgârın sesi kesiliyor, kar diniyor.
+
+Gözlerini açtığında soğuk değil, sıcak var. Ayaklarının altında kül, külün altında hâlâ yanan kor. Etrafında uçsuz bucaksız gri bir ova uzanıyor, gökyüzü yok, yalnızca yukarıda bir yerde çok yavaş dönen kızıl bir ışık var.
+
+Yalnız değilsin. Birkaç adım ötede Keyleth duruyor, şaşkın, elini kılıcının kabzasına götürmüş. Biraz ötede Teraxes diz çökmüş, başını eğmiş. Uyanıkken onu hiç böyle görmedin.
+
+Külün içinden bir figür yürüyerek geliyor. Aldous. Ama tam olarak Aldous değil: yüzü aynı, ama derisinin altında pullar dalgalanıyor. Bir an kırmızı, bir an yeşil, sonra mavi, siyah, beyaz. Gözleri kor gibi.
+
+"Kor küle dönüşmez," diyor. Sesi aynı anda hem yakından hem çok uzaktan geliyor. "Sadece görünmez olur."
+
+**Aldous'un mesajı:** [DM, buraya Aldous'un ne söyleyeceğini sen karar ver.]
+
+## Rüya için DM notları (okunmaz)
+
+- Aldous'un rüyası ortak bir rüya: Antony, Keyleth ve Teraxes birbirini görüyor. Aldous'u Tiamat'ın beş rengini taşıyan gerçek hâliyle, yarı ejderdoğan olarak görüyorlar.
+- Teraxes rüyada diz çöküyor. Antony'nin görmesi gereken şey bu: Teraxes'in tek sadakati Aldous'a.
+- Aldous'un mesajı için iki olasılık: (1) "Seraphine'i alın, sonra Berserkhold'e gelin. Kral bekliyor." (2) "Hemen Berserkhold'e gelin." İkincisi Antony'nin hırsıyla çatışır ve aralarındaki soğukluğu büyütür.
+
+## Açılış için DM notları (okunmaz)
 
 - Jökulgard baskını baştan saçma bir emirdi. Teraxes yenileceğini biliyordu, ama Aldous istediği için yaptı.
 - Teraxes'in ordu umurunda değil. Tek umursadığı Aldous.
