@@ -118,7 +118,7 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 | Elf | **Keyleth** | Grupta |
 | Yeşilderili | **Teraxes** | Grupta |
 | Gnome | **Seraphine** | Frostreach açıklarındaki ada manastırında, Isaac'in korumasında |
-| Cüce | (isimsiz, taslak) | Ejderha gibi altın biriktirmeyi seven bir cüce. Tiamat kültünün para işlerini yönetiyor. |
+| Cüce | (isimsiz, taslak, erkek) | Ejderha gibi altın biriktirmeyi seven bir cüce. Tiamat kültünün para işlerini yönetiyor. |
 | Goliath | — | Henüz belirlenmedi |
 | Halfling | — | Henüz belirlenmedi |
 
