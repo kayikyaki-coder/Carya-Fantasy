@@ -168,7 +168,7 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - Teraxes'in kabilesinde liderliğe biri meydan okuyacak mı?
 - Seraphine dili kesildiği için Antony'ye ne kadar öfkeli? Sözsüz büyü için bir yol bulmuş olabilir mi?
 - Abi Geogre nereye gitti, geri dönecek mi?
-- Kod Keme'nin günlüğü: kuzeyin ötesinde dört zindanlık bir yan görev çıkacak (DM hazırlayacak).
+- Kod Keme'nin günlüğü: kuzeyin ötesinde dört zindan var. Her biri bir ya da iki-üç oturumluk mini yan görev. Antony bunları yaparsa bonuslar, eşyalar ve sırlar kazanabilir. (DM hazırlayacak.)
 - Isabelle cadıya bedel olarak ne verdi?
 - Kızıllar'ı kim gönderdi, hayatta kalan var mı? (Kızıl Azil, Kızıl Isaac, Kızıl Sheron, Kızıl Manus) Antony'nin peşindeki suikastçıları kim gönderiyor? Kuşlar değil (hafızasının silindiğini düşündükleri için ona takılmıyorlar). Dirilen soylular ya da bir imparatorluk emri olabilir. Hâlâ peşinde olan var mı?
 - Lavudin'in kolyesi artık Antony'de (Seraphine için).
