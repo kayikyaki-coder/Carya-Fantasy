@@ -119,8 +119,8 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 | Yeşilderili | **Teraxes** | Grupta |
 | Gnome | **Seraphine** | Frostreach açıklarındaki ada manastırında, Isaac'in korumasında |
 | Cüce | (isimsiz, taslak, erkek) | Ejderha gibi altın biriktirmeyi seven bir cüce. Tiamat kültünün para işlerini yönetiyor. |
-| Goliath | — | Henüz belirlenmedi |
-| Halfling | — | Henüz belirlenmedi |
+| Goliath | — | Henüz belirlenmedi (kadın olabilir) |
+| Halfling | — | Henüz belirlenmedi (kadın olabilir) |
 
 **Not:** Seçilmişlerin hepsinin savaşçı ya da maceracı olması gerekmiyor. Kalan üç seçilmiş cüce, goliath ve halfling ırklarından.
 
