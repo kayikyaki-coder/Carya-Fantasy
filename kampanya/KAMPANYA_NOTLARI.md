@@ -124,7 +124,7 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 
 ## 5. Kilit NPC'ler
 
-- **Aldous / Drax:** Tiamat'ın doğurduğu ejderdoğan. Kuzeyde pek sevilmiyor, çünkü güneyli biri ve güneyli ihtiraslara sahip. Kralı da gitgide kendine benzetiyor: Kral Olek bir kuzeyliden çok bir güneyli gibi davranmaya başladı ve bu yüzden eleştiriliyor, ama çok güçlü olduğu için kimse karşısına çıkamıyor. Kralın oğlu **Prens Thorin** de güneyli âdetleri benimsemiş biri. (Kral Olek'in sarayı, Thorin ve Prenses Skadda henüz yazılmadı, birlikte tasarlanacak.) Kuzeyde herkes ejderdoğanı arıyor, oysa o en göz önündeki kişi: Kral Olek'in danışmanı. Herkesin bildiği geçmişi aslında **Karga'nın geçmişi**: imparatorluktan sürülmüş eski bir komutan, kuzeye gelmiş, kılıcı ve aklıyla yükselmiş. Geceleri seçilmişlerin **rüyalarına girebiliyor** (tanıdığı bir seçilmiş olması yeterli).
+- **Aldous / Drax:** Tiamat'ın doğurduğu ejderdoğan. Kuzeyde pek sevilmiyor, çünkü güneyli biri ve güneyli ihtiraslara sahip. Kralı da gitgide kendine benzetiyor: Kral Olek bir kuzeyliden çok bir güneyli gibi davranmaya başladı ve bu yüzden eleştiriliyor, ama çok güçlü olduğu için kimse karşısına çıkamıyor. Kralın oğlu **Prens Thorin** de güneyli âdetleri benimsemiş biri. (Kral Olek'in sarayı, Thorin ve Prenses Skadda henüz yazılmadı, birlikte tasarlanacak.) Kuzeyde herkes ejderdoğanı arıyor, oysa o en göz önündeki kişi: Kral Olek'in danışmanı. Herkesin bildiği geçmişi aslında **Karga'nın geçmişi**: imparatorluktan sürülmüş eski bir komutan, kuzeye gelmiş, kılıcı ve aklıyla yükselmiş. Geceleri seçilmişlerin **rüyalarına girebiliyor**, bunun için seçilmişi tanıması yetiyor.
 - **Rahip Crest (Zinch rahibi):** Kral Olek'in konseyinde. Karga güneye inip isyanı başlattığında Crest de onun komutanlarından biriydi, ama kendini olduğundan çok daha güçsüz biri gibi gösterdi. Gerçekte Karga'nın yanında değil, belki de üstünde duracak kadar güçlü. Antony isyan sırasında Crest'le hiç yüz yüze gelmedi, yalnızca adını duydu. (Berserkhold'de konseyde "Greatwolf rahibi Crest" ile karşılaştığında adı tanıdık gelebilir.) Kimse onun bir Kaos rahibi olduğunu bilmiyor, herkes onu bir **Greatwolf rahibi** sanıyor. Her zaman oyun içinde oyun kurar. Greatwolf rahipliği örtüsünü kullanarak Zinch tapıcılarını kuzeyin tapınaklarına yerleştiriyor (örneğin Lavudin'i Jökulgard tapınağına o soktu). Karga kuzeye sığındığında ona akıl hocalığı yaptı ve güneye dönüp isyan başlatmaya ikna etti. Drax'ın kim olduğunu biliyor, Drax ise Crest'in bunu bildiğini bilmiyor. Ana kötü karakter, ama oyuncu bunu henüz bilmiyor.
 - **Severard:** Saray Kuşlarından. Antony'yi kurtaran ve patlamayı isteyen ajan. Borç ödendi. Crest ile bağlantısı henüz belirlenmedi.
 - **Karga:** Eski imparatorluk komutanı. İsyan edip kuzeye kaçtı, Crest'in etkisiyle geri dönüp devrimci bir isyan başlattı ve Venture'ı kuşattı. Antony ve Ivar onu öldürdü. İsyanı imparatorlukta gizli bir ateş yaktı, iradesi geride kalanlara miras kaldı.
@@ -176,15 +176,18 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 
 - **Dövüşlerde az NPC:** Antony'nin etrafında ne kadar az yoldaş olursa dövüşleri yönetmek o kadar kolay. Bu yüzden yoldaşlar bilinçli olarak farklı yerlerde eğitime gönderiliyor (Arnold kulede, Odile Cadı Eva'nın yanında, Sancho cüce diyarında). Dövüş tasarlarken yoldaşları sahneye sokma, oyuncu karakterlerine odaklan.
 - **Sosyal sahnelerde NPC iyidir:** Yoldaşlar ve yan karakterler sosyal karşılaşmalarda değerli. Diyaloglarda ve sahnelerde onları kullan.
+- **Kesin kurallar yazma:** Evrenle ilgili şeyleri büyük, kesin ve net kurallar olarak kaydetme. Nasıl işlediğini anlatan, esnek notlar olarak yaz.
 
-## 9. Evren kuralları (lore'dan, yazarken uyulacak)
+## 9. Evrenle ilgili notlar (lore'dan ve oyundan)
+
+Bunlar kesin kurallar değil, şimdiye kadar oyunda ve lore'da nasıl işlediğine dair notlar. DM gerektiğinde esnetebilir.
 
 - **Tanrı adları:** Bu evrende "Tzeentch" değil **Zinch**. Dört illet: Khorn, Slanesh, Zinch, Nurgle. Yeşilderililerin tanrıları Gork ve Morg.
 - **Tiamat:** Carya'ya ilk gelen tanrı. Ateş Savaşı'nda zincire vuruldu, bekçiliği Viridia'ya verildi. Viridia gözden kayboldu. Zinch, Viridia'nın ölümüyle ilgili bir sırrı biliyor ve Loth'un "Carya bir gün yine Tiamat'ın alevleri altında kalacak" kehanetini öğrenmişti.
 - **Tiamat tarikatı:** Kendilerine "zincirin çocukları" derler. Dua kitabı kısa yemin cümlelerinden oluşur, örneğin *"Zincir demir değildir. Zincir, unutmaktır. Ve biz unutmadık."* Kaynak: `metin/din/tiamat_dua_kitabi.md`.
 - **Greatwolf:** Viridia'nın sureti, Kuzey'in tanrısı. Kral meşruiyetini Berserkhold'deki Greatwolf tapınağından alır.
 - **Kuzey:** Dört şehir: Berserkhold (başkent, goliathlar), Frostreach (liman, dış dünyaya kapı), Kaldurvik (en yoksul), Jökulgard. Kaynak: `metin/diger_diyarlar/kuzey_kralligi.md`.
-- **Yarllık düellosu: Steinring (kampanya kuralı):** Kuzeyde yarl, dolunayda birebir ölümüne düelloyla değişir. Düello taşlarla çevrili bir alanda (Steinring) yapılır ve her yarllık düellosundan sonra halkaya yeni bir taş dikilir. Yarl kendisi yerine bir şampiyon seçebilir. Frostreach'te ve Jökulgard'da bu gelenek var.
+- **Yarllık düellosu: Steinring:** Kuzeyde yarllık genelde dolunayda, birebir ölümüne düelloyla el değiştiriyor. Düello taşlarla çevrili bir alanda (Steinring) yapılır ve her yarllık düellosundan sonra halkaya yeni bir taş dikilir. Yarl kendisi yerine bir şampiyon seçebilir. Frostreach'te ve Jökulgard'da bu gelenek var.
 - **Jökulgard:** Her on iki kişiden birinde kurt kanı var. Yarl dolunayda, Steinring'de, ölümüne düelloyla seçilir. Üç soy: Björnsön, Ulvarr, Kettiling. Yabancıya ikinci ikram kabul edilmeden soru sorulmaz.
 - **Goliathlar:** Dev değiller. Genelde 2 metre civarındalar. En kısaları bile 1,80 kadar, yani uzun bir insan boyunda. 2,30–2,50 olanlar da var ama nadir.
 - **Saray Kuşları:** İmparatorluk istihbaratı. Görevleri bilgi toplamak, suikast timi değiller. Ajanlar birbirini tanımaz, yalnızca imparatorun konseyindeki liderleri halk tarafından bilinir. Kuşlar Antony'nin hafızasının silindiğini düşündükleri için ona takılmıyor.
@@ -192,6 +195,6 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - **Rahsan'ın tahtı:** Kaos Savaşı'ndan beri boş. Bütün büyük planların altında bu soru yatıyor.
 - **Gözyaşı Şövalyeleri:** Yeryüzü Tapınağı'nın Kaos avcıları (Silvio, Rousset). **Savaş Bacıları:** Tapınağın silahlı rahibeleri (Celestine, Kyra).
 - **Venture'daki Kaos:** Sapkın tarikatlar risalesinde Venture soylularından bazılarının Khorn'a ilgi gösterdiğinden bahsediliyor.
-- **Diriliş:** Mümkün, bedeli yaklaşık 500 altın ve zaman geçtikçe bedel artar. İlk diriliş şansı çok yüksektir; kişinin imanına (tanrılara ne kadar ibadet ettiğine) ve geri dönme isteğine bağlıdır. İkinci diriliş yaklaşık %50, üçüncü neredeyse imkânsızdır. Yaşlılık şansı düşürür: çok yaşlı biri için ilk diriliş bile çok zor ya da imkânsız olabilir.
+- **Diriliş:** Mümkün, bedeli yaklaşık 500 altın ve zaman geçtikçe bedel artıyor. İlk diriliş şansı genelde çok yüksek; kişinin imanına (tanrılara ne kadar ibadet ettiğine) ve geri dönme isteğine bağlıdır. İkinci diriliş yaklaşık %50, üçüncü neredeyse imkânsızdır. Yaşlılık şansı düşürür: çok yaşlı biri için ilk diriliş bile çok zor ya da imkânsız olabilir.
 
 **Diğer lore kaynakları:** Tarih `metin/tarih/`, dinler `metin/din/`, imparatorluk şehirleri ve aileleri `metin/imparatorluk/`, diğer diyarlar `metin/diger_diyarlar/`, harita `harita/`.
