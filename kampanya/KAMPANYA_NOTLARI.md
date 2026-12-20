@@ -92,6 +92,7 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - **Keyleth ile tanışma:** Jökulgard'a giden kervanda grup elf bard **Keyleth** ile tanıştı ve çabucak dost oldular. Bu dostluk Odile ya da Ivar kadar derin değil, ama samimi. Antony ile Keyleth konuşurken ikisinin de Tiamat takipçisi olduğu ortaya çıktı. Keyleth'in bu konuda Antony'ye göre daha çok soru işareti var.
 
 - **Jökulgard'a varış:** Jökulgard'da kurt adamlar çok hakim, şehrin önemli bir unsuru. (Lore: her on iki kişiden birinde kurt kanı var. Canva'daki kurt adamlar: Wolfgar, Rufus, Lycon, Canis.)
+- **Handaki kurt adam:** Bir handa Aldous ve Antony eğlenirken Aldous'un bir yerinden kan aktı. Orada bulunan isimsiz bir kurt adam kanın tadını çok iyi tanıyabiliyordu ve Aldous'un insan olmadığını anladı. Bunu diğer kurt adamlara söylemek için kaçtı. Aldous, Antony'den peşinden gidip onu öldürmesini istedi: "O benimle ilgili önemli bir şey biliyor olabilir. Ona sakın soru sorma. Sana her şeyi açıklayacağım." (Öldürülen kurt adam Canva'daki dördünden biri değil, isimsiz biri.)
 
 ## 3. Grup
 
