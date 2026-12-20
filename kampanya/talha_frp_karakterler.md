@@ -41,7 +41,7 @@ Kaynak: Canva tasarımı "Talha ile FRP". Boş bırakılanlar önemsiz sayıldı
 
 ## Sayfa 7
 
-- **Ivar:** Goliath, Greatwolf inananı. Antony'nin dostu. Antony'nin Tiamat'a kaydığını anlayınca ekipten ayrıldı. Karga'yı Antony ile birlikte öldürdü.
+- **Ivar:** Goliath, Greatwolf inananı. Antony'nin dostu. Karga babasını öldürmüştü. İpuçları onu Karga'yı kışkırtan kişi olarak Crest'e götürdü, Crest'in izini sürüyor. Antony'nin Tiamat'a kaydığını anlayınca ekipten ayrıldı. Karga'yı Antony ile birlikte öldürdü.
 - **Rahibe Celestine ve Rahibe Kyra:** Savaş Bacıları.
 
 ## Sayfa 9
