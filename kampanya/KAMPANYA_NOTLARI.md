@@ -23,6 +23,7 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - **Hafıza:** Kuşlardan **Severard** düzenin değişmesini istediği için silme işini yapacak rahiple anlaştı. Antony'nin hafızası silinmedi. Severard dışında istihbarattaki herkes silindiğini sanıyor.
 - **Patlama:** Severard karşılığını istedi: Venture'daki büyük ziyafette, bütün önemli soylular oradayken salonu havaya uçurmak. Antony, **Arnold'un yaptığı bombayı** Brandon Venture'a hediye sunumu sırasında hediye kasasından açıp patlattı. Salondakilerin çoğu geri dönemedi, bazıları dirildi. Antony de öldü.
 - **Diriliş:** Patlamada Antony de öldü. Severard onun cesedini aldı ve gizlice bir rahibe diriltti. Rahip önemsiz biri: bir adam gelip parasını ve üstüne ekstra para verip diriltmesini istedi, o da diriltti. Kimi dirilttiğini muhtemelen bilmiyor. Antony'nin Tiamat'ın seçilmişi olarak döndüğünü ne rahip ne de Severard biliyor. Dirilen Antony'yi **Odile ve Sancho** aldı ve birlikte şehirden kaçtılar. Kaçarken Antony, patlamada ölüp dirilen bazı kişilerin bombayı onun patlattığını başkalarına anlattığını duydu. Bu yüzden Visconty ailesi imparatorlukta çok büyük bir sıkıntıya girdi. Antony'nin peşine bir sürü suikastçı gönderildi. Diriltilirken, ruhlar âleminde geri dönerken Tiamat'ın sesini duydu, ona çekildi ve kabul etti. Tiamat'ın seçilmişi olarak geri döndü. Kolunda gizlediği **kırmızı ejder pulları** var.
+- **Hırsı:** Antony lider olmak istiyor. Tiamat'a hizmet etmekle yetinmiyor: bir Tiamat kültü kurulacaksa onun lideri olmayı, sonunda da Tiamat'ı kendi uşağı yapmayı hedefliyor. Bu yüzden kendini Tiamat'ın varisi olarak sunan Aldous'la arasında bir rekabet doğuyor.
 - **Ailesinin çöküşü:** Visconty ailesi ihanetle damgalandı. Babası Reynard başkentte tutuklandı, belki öldürüldü. Abisi Geogre, ailenin geleceği olarak günahı temizlemek için Antony'nin peşine düştü. Karşılaştıklarında Antony ona gerçeği anlattı. Geogre imparatorluğa olan inancını kaybetti ve kendi yolunu bulmak için uzaklara gitti.
 
 ### Venture dönemi (ayrıntılı)
@@ -93,6 +94,8 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 
 - **Jökulgard'a varış:** Jökulgard'da kurt adamlar çok hakim, şehrin önemli bir unsuru. (Lore: her on iki kişiden birinde kurt kanı var. Canva'daki kurt adamlar: Wolfgar, Rufus, Lycon, Canis.)
 - **Handaki kurt adam:** Bir handa Aldous ve Antony eğlenirken Aldous'un bir yerinden kan aktı. Orada bulunan isimsiz bir kurt adam kanın tadını çok iyi tanıyabiliyordu ve Aldous'un insan olmadığını anladı. Bunu diğer kurt adamlara söylemek için kaçtı. Aldous, Antony'den peşinden gidip onu öldürmesini istedi: "O benimle ilgili önemli bir şey biliyor olabilir. Ona sakın soru sorma. Sana her şeyi açıklayacağım." (Öldürülen kurt adam Canva'daki dördünden biri değil, isimsiz biri.)
+- **Aldous'un itirafı:** Antony kurt adamı öldürüp döndü. Aldous ona kimliğini açıkladı: "Siz ırklardan seçilmişlersiniz. Ben ise Tiamat'ın doğrudan çocuğuyum, her şeyiyim." Kendini Tiamat'ın bedeninde vücut bulmuş bir avatarı, onun varisi gibi sundu ve kendine çok önemli bir rol biçti.
+- **Antony'nin soğuması:** Antony bu noktada Aldous'a karşı biraz soğudu. Antony lider olmak isteyen biri: burada bir Tiamat kültü kurulacaksa önce onun lideri olmak, sonra da **Tiamat'ı kendi uşağı yapmak** istiyor. Hırsları bu kadar büyük.
 
 ## 3. Grup
 
