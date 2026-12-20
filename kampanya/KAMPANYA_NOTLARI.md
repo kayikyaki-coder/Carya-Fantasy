@@ -94,7 +94,7 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 
 - **Jökulgard'a varış:** Jökulgard'da kurt adamlar çok hakim, şehrin önemli bir unsuru. (Lore: her on iki kişiden birinde kurt kanı var. Canva'daki kurt adamlar: Wolfgar, Rufus, Lycon, Canis.)
 - **Handaki kurt adam:** Bir handa Aldous ve Antony eğlenirken Aldous'un bir yerinden kan aktı. Orada bulunan isimsiz bir kurt adam kanın tadını çok iyi tanıyabiliyordu ve Aldous'un insan olmadığını anladı. Bunu diğer kurt adamlara söylemek için kaçtı. Aldous, Antony'den peşinden gidip onu öldürmesini istedi: "O benimle ilgili önemli bir şey biliyor olabilir. Ona sakın soru sorma. Sana her şeyi açıklayacağım." (Öldürülen kurt adam Canva'daki dördünden biri değil, isimsiz biri.)
-- **Aldous'un itirafı:** Antony kurt adamı öldürüp döndü. Aldous ona kimliğini açıkladı: "Siz ırklardan seçilmişlersiniz. Ben ise Tiamat'ın doğrudan çocuğuyum, her şeyiyim." Kendini Tiamat'ın bedeninde vücut bulmuş bir avatarı, onun varisi gibi sundu ve kendine çok önemli bir rol biçti.
+- **Aldous'un itirafı:** Antony kurt adamı hiç soru sormadan öldürüp döndü. Aldous ona kimliğini açıkladı: "Siz ırklardan seçilmişlersiniz. Ben ise Tiamat'ın doğrudan çocuğuyum, her şeyiyim." Kendini Tiamat'ın bedeninde vücut bulmuş bir avatarı, onun varisi gibi sundu ve kendine çok önemli bir rol biçti.
 - **Antony'nin soğuması:** Antony bu noktada Aldous'a karşı biraz soğudu. Antony lider olmak isteyen biri: burada bir Tiamat kültü kurulacaksa önce onun lideri olmak, sonra da **Tiamat'ı kendi uşağı yapmak** istiyor. Hırsları bu kadar büyük.
 
 ## 3. Grup
