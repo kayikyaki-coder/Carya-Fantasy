@@ -116,7 +116,7 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 ## 5. Kilit NPC'ler
 
 - **Aldous / Drax:** Tiamat'ın doğurduğu ejderdoğan. Kuzeyde pek sevilmiyor, çünkü güneyli biri ve güneyli ihtiraslara sahip. Kralı da gitgide kendine benzetiyor: Kral Olek bir kuzeyliden çok bir güneyli gibi davranmaya başladı ve bu yüzden eleştiriliyor, ama çok güçlü olduğu için kimse karşısına çıkamıyor. Kralın oğlu **Prens Thorin** de güneyli âdetleri benimsemiş biri. (Kral Olek'in sarayı, Thorin ve Prenses Skadda henüz yazılmadı, birlikte tasarlanacak.) Kuzeyde herkes ejderdoğanı arıyor, oysa o en göz önündeki kişi: Kral Olek'in danışmanı. Herkesin bildiği geçmişi aslında **Karga'nın geçmişi**: imparatorluktan sürülmüş eski bir komutan, kuzeye gelmiş, kılıcı ve aklıyla yükselmiş. Geceleri seçilmişlerin **rüyalarına girebiliyor**.
-- **Rahip Crest (Zinch rahibi):** Kral Olek'in konseyinde. Karga güneye inip isyanı başlattığında Crest de onun komutanlarından biriydi, ama kendini olduğundan çok daha güçsüz biri gibi gösterdi. Gerçekte Karga'nın yanında değil, belki de üstünde duracak kadar güçlü. Kimse onun bir Kaos rahibi olduğunu bilmiyor, herkes onu bir **Greatwolf rahibi** sanıyor. Karga kuzeye sığındığında ona akıl hocalığı yaptı ve güneye dönüp isyan başlatmaya ikna etti. Drax'ın kim olduğunu biliyor, Drax ise Crest'in bunu bildiğini bilmiyor. Ana kötü karakter, ama oyuncu bunu henüz bilmiyor.
+- **Rahip Crest (Zinch rahibi):** Kral Olek'in konseyinde. Karga güneye inip isyanı başlattığında Crest de onun komutanlarından biriydi, ama kendini olduğundan çok daha güçsüz biri gibi gösterdi. Gerçekte Karga'nın yanında değil, belki de üstünde duracak kadar güçlü. Antony isyan sırasında Crest'le hiç yüz yüze gelmedi, yalnızca adını duydu. (Berserkhold'de konseyde "Greatwolf rahibi Crest" ile karşılaştığında adı tanıdık gelebilir.) Kimse onun bir Kaos rahibi olduğunu bilmiyor, herkes onu bir **Greatwolf rahibi** sanıyor. Karga kuzeye sığındığında ona akıl hocalığı yaptı ve güneye dönüp isyan başlatmaya ikna etti. Drax'ın kim olduğunu biliyor, Drax ise Crest'in bunu bildiğini bilmiyor. Ana kötü karakter, ama oyuncu bunu henüz bilmiyor.
 - **Severard:** Saray Kuşlarından. Antony'yi kurtaran ve patlamayı isteyen ajan. Borç ödendi. Crest ile bağlantısı henüz belirlenmedi.
 - **Karga:** Eski imparatorluk komutanı. İsyan edip kuzeye kaçtı, Crest'in etkisiyle geri dönüp devrimci bir isyan başlattı ve Venture'ı kuşattı. Antony ve Ivar onu öldürdü. İsyanı imparatorlukta gizli bir ateş yaktı, iradesi geride kalanlara miras kaldı.
 - **Kral Olek:** Kuzey Krallığı'nın kralı. Jökulgard yarllığında Berg'in kazanmasını istiyordu.
@@ -149,7 +149,6 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 
 ## 8. Açık ipler
 
-- Antony, Karga'nın komutanları arasında Crest'le karşılaştı mı? Karşılaştıysa onu tanır mı?
 - Ivar, Crest'in bir Zinch rahibi olduğunu biliyor mu, yoksa yalnızca Karga'yı kışkırttığından mı şüpheleniyor? Ayrıldıktan sonra Crest'in peşine mi düştü?
 - Crest ile Severard arasında bir bağ var mı? Severard'ın kendi ajandası tam olarak ne?
 - Severard'ın "düzen değişsin" isteği Zinch'in planının bir parçası mı?
