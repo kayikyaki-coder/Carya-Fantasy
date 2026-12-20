@@ -23,7 +23,7 @@ Kaynak: Canva tasarımı "Talha ile FRP". Boş bırakılanlar önemsiz sayıldı
 ## Sayfa 4
 
 - **Cadı Odile:** Antony'nin ekibinde. Şu an kuzeyde bir cadının yanında eğitim görüyor. Bir kargası var (Odile Kargası).
-- **Kod Keme:** Yaşlı insan kadın, çok eski bir maceracı. Songesand'ın babasıyla birlikte macera yaşamış, Songesand onu manevi annesi gibi görüyor ve onu kuzeye çağırdı. Kuzeyin ötesine yolculuklarını anlatan günlüğünü Antony'ye verdi.
+- **Kod Keme:** Yaşlı insan kadın, çok eski bir maceracı. Songesand'ın babasıyla birlikte macera yaşamış, Songesand onu manevi annesi gibi görüyor ve onu kuzeye çağırdı. Kuzeyin ötesine yolculuklarını anlatan günlüğünü Antony'ye verdi. Savaşamaz ama çok görmüş geçirmiş bir stratejist; Frostreach'te Songesand'ın kas gücünü zekâsıyla tamamlıyor.
 - **Miss Charlotte:** Yaşlıca, kilolu bir kadın korsan. Antony ve ekibini yasal olmayan yollardan gemisiyle kuzeye, Frostreach'e götürdü.
 - **Hierarch Anish:** Frostreach açıklarındaki ada manastırının başıydı. Isaac'i adadan kovmak ve imparatorluğa ifşa etmekle tehdit ettiği için, Isaac'in isteğiyle Antony tarafından öldürüldü.
 - **Tharsiel:** Ada manastırını koruyan güçlü su canavarı. Eski bir Von Zarovich ile kurduğu dostluk ve kan bağı yüzünden Isaac Von Zarovich'in sözünü dinliyor.
