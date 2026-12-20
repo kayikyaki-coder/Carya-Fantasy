@@ -31,7 +31,7 @@ Kaynak: Canva tasarımı "Talha ile FRP". Boş bırakılanlar önemsiz sayıldı
 
 ## Sayfa 5
 
-- **Rahip Crest (KİLİT KARAKTER):** Zinch rahibi. Kuzey kralının danışma konseyinde. Karga imparatorluktan kuzeye sığındığında ona akıl hocalığı yaptı ve onu güneye dönüp devrimci bir isyan başlatmaya teşvik etti. Tiamat'ın doğumunu destekliyor, amacı yeniden doğan güçsüz Tiamat'ı indirip Kaos'u kurtarıcı olarak sunmak. Dragonborn'un kim olduğunu biliyor, Dragonborn ise Crest'in bunu bildiğini bilmiyor.
+- **Rahip Crest (KİLİT KARAKTER):** Zinch rahibi. Kuzey kralının danışma konseyinde. Herkes onu Greatwolf rahibi sanıyor. Karga imparatorluktan kuzeye sığındığında ona akıl hocalığı yaptı ve onu güneye dönüp devrimci bir isyan başlatmaya teşvik etti. Tiamat'ın doğumunu destekliyor, amacı yeniden doğan güçsüz Tiamat'ı indirip Kaos'u kurtarıcı olarak sunmak. Dragonborn'un kim olduğunu biliyor, Dragonborn ise Crest'in bunu bildiğini bilmiyor.
 - **Leydi Tesella Von Zarovich:** Isaac'ın kızı, soylu bir büyücü. Babası onu vampir yapmayı reddediyor.
 
 ## Sayfa 6
