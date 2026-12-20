@@ -118,8 +118,11 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 | Elf | **Keyleth** | Grupta |
 | Yeşilderili | **Teraxes** | Grupta |
 | Gnome | **Seraphine** | Frostreach açıklarındaki ada manastırında, Isaac'in korumasında |
-| ? | — | Bilinmiyor |
-| ? | — | Bilinmiyor |
+| Cüce | (isimsiz, taslak) | Ejderha gibi altın biriktirmeyi seven bir cüce. Tiamat kültünün para işlerini yönetiyor. |
+| Goliath | — | Henüz belirlenmedi |
+| Halfling | — | Henüz belirlenmedi |
+
+**Not:** Seçilmişlerin hepsinin savaşçı ya da maceracı olması gerekmiyor. Kalan üç seçilmiş cüce, goliath ve halfling ırklarından.
 
 **Ejder renkleri:** Bu evrende beş renk var: kırmızı, yeşil, mavi, siyah, beyaz (Tiamat'ın beş başı). Antony kırmızı. Drax beşinin hepsini taşıyor: sakinken pulları koyu ve belirsiz, güç kullanırken beş renk dalgalanıyor. Liderliğinin işareti bu.
 
@@ -162,7 +165,7 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - Ivar, Crest'in bir Zinch rahibi olduğunu biliyor mu, yoksa yalnızca Karga'yı kışkırttığından mı şüpheleniyor? Ayrıldıktan sonra Crest'in peşine mi düştü?
 - Crest ile Severard arasında bir bağ var mı? Severard'ın kendi ajandası tam olarak ne?
 - Severard'ın "düzen değişsin" isteği Zinch'in planının bir parçası mı?
-- Kalan iki seçilmiş kim, hangi ırktan?
+- Kalan seçilmişler: cüce (kültün para işlerini yöneten altın meraklısı, taslak), goliath ve halfling henüz belirlenmedi.
 - Aldous Jökulgard'da asıl ne arıyordu?
 - Kurt kanlılar Hvitsek'in ve öldürülen kurt adamın intikamını almak için grubun izini sürecek mi?
 - Teraxes'in kabilesinde liderliğe biri meydan okuyacak mı?
