@@ -27,6 +27,7 @@ Kaynak: Canva tasarımı "Talha ile FRP". Boş bırakılanlar önemsiz sayıldı
 - **Miss Charlotte:** Yaşlıca, kilolu bir kadın korsan. Antony ve ekibini yasal olmayan yollardan gemisiyle kuzeye, Frostreach'e götürdü.
 - **Hierarch Anish:** Frostreach açıklarındaki ada manastırının başıydı. Isaac'i adadan kovmak ve imparatorluğa ifşa etmekle tehdit ettiği için, Isaac'in isteğiyle Antony tarafından öldürüldü.
 - **Tharsiel:** Ada manastırını koruyan güçlü su canavarı. Eski bir Von Zarovich ile kurduğu dostluk ve kan bağı yüzünden Isaac Von Zarovich'in sözünü dinliyor.
+- **Ghazkull:** İri, kaslı, şehirli görünümlü bir goblin (Canva 3. sayfa, "Koruma Ghazkull"). İleride grubun gireceği bir şehirde kullanılmak üzere ayrıldı, henüz yazılmadı.
 - **Lord Geogre Visconty:** Antony'nin abisi. Antony'nin peşine düştü, gerçeği öğrenince imparatorluğa olan inancını kaybetti ve kendi yolunu bulmak için uzaklara gitti.
 - **Karga:** Eski imparatorluk komutanı. İsyan edip kuzeye gitti, orada bir yolculuk yaşadı ve döndü. Asker topladı, devrimci bir isyan başlattı ve Venture'ı kuşattı. Antony ile Ivar onu öldürdü. İsyanı imparatorlukta gizli bir ateş yaktı, iradesi geride kalanlara miras kaldı.
 
