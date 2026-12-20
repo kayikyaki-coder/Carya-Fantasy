@@ -39,7 +39,7 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - **Karga'nın isyanı büyüyor:** İmparatorluk rahat bir dönemde. Lordlar halkı gözetmiyor, isyan hızla destek topluyor. Karga'nın 8–10 kadar başkomutanı farklı yerlerde operasyon yürütüyor.
 - **Kuyumcu:** Antony şehirde bir kuyumcu satın alıyor. Dükkânda çalışan yaşlı adam **Kuyumcu Ecber**. Oğlu **Osmond** Karga'nın isyancılarından biri.
 - **Başkomutanlar:** Kuşların bilgisi ve Glokta'nın güveniyle Antony başkomutanların yerlerini buluyor ya da onlarla birebir kapışıyor. Dördünü kendisi öldürüyor, ikisiyle önemli bir etkileşime giriyor.
-- **İsyancı Lavudin:** Başkomutanlardan biri. Sessiz, dilsiz bir rahip. **Sözsüz büyü yapmayı sağlayan bir kolyesi** var. Bu kolye ileride Antony'ye tekrar lazım olacak. (DM notu: dili kesilmiş Seraphine için doğal bir çözüm olabilir.)
+- **İsyancı Lavudin:** Başkomutanlardan biri. Sessiz, dilsiz bir rahip, aslında kuzeyli ve gizli bir Zinch tapıcısı. Antony'nin elinden sağ kurtuldu. **Sözsüz büyü yapmayı sağlayan bir kolyesi** var. Bu kolye ileride Antony'ye tekrar lazım olacak. (DM notu: dili kesilmiş Seraphine için doğal bir çözüm olabilir.)
 
 - **Yoldaş: Sancho.** Visconty ailesinin yaveri. Reynard, Antony başka bir şehre gidince ona hem yardım etsin, hem yoldaşlık etsin, hem de Antony'nin ne dolaplar çevirdiğini kendisine bildirsin diye onu gönderdi. Antony onu yavaş yavaş savaşa alıştırdı. Aralarında abi-kardeş gibi bir bağ var. Antony ona bir tabanca buldu ("kılıç ya da ok kullanamıyorsan bunu öğreneceksin"), Sancho gunslinger oldu ve epey yol kat etti.
 - **Yoldaş: Mühendis Arnold.** Bir handa tesadüfen tanıştılar. Çok zeki, ama kendini nerede göstereceğini bilmiyor ve yatırım yapacak parası yok. Antony onu kuyumcunun yöneticisi ve kendi muhasebecisi yaptı. Arnold ona yabancı olduğu şehirde yol yordam gösterdi, karşılığında güç ve sihirli eşyalar aldı. Dostlukları çok iyi. Antony ondan **icat edebileceği en büyük bombayı** istedi. Bomba uzun sürdü ve sonunda ziyafet patlamasında kullanıldı. Arnold'un Antony'ye sadakati çok yüksek: Antony soyluların ölmesi gerektiğini düşünüyorsa Arnold bunu pek dert etmez, çünkü soyluların genelde bencil ve pislik olduğunu o da biliyor.
@@ -94,6 +94,7 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 
 - **Jökulgard'a varış:** Jökulgard'da kurt adamlar çok hakim, şehrin önemli bir unsuru. (Lore: her on iki kişiden birinde kurt kanı var. Canva'daki kurt adamlar: Wolfgar, Rufus, Lycon, Canis.)
 - **Handaki kurt adam:** Bir handa Aldous ve Antony eğlenirken Aldous'un bir yerinden kan aktı. Orada bulunan isimsiz bir kurt adam kanın tadını çok iyi tanıyabiliyordu ve Aldous'un insan olmadığını anladı. Bunu diğer kurt adamlara söylemek için kaçtı. Aldous, Antony'den peşinden gidip onu öldürmesini istedi: "O benimle ilgili önemli bir şey biliyor olabilir. Ona sakın soru sorma. Sana her şeyi açıklayacağım." (Öldürülen kurt adam Canva'daki dördünden biri değil, isimsiz biri.)
+- **Tapınakta Lavudin:** Şehri gezerken Antony, Jökulgard'ın Greatwolf tapınağında **İsyancı Lavudin**'i gördü. Lavudin aslında kuzeyli ve o da gizlice Zinch'e tapıyor. Karga'nın isyanından beri yaşayacak bir yeri kalmamış, sözsüz büyü yapmasını sağlayan **kolyesiyle** birlikte burada saklanıyor. Antony onu ve kolyeyi tanıdı ve kolyenin Seraphine'in çok işine yarayacağını düşünüp almak istedi. Ama Lavudin hızla tapınağın alt bölümlerine indi. Oraya yalnızca kurt rahipleri inebildiği için Antony peşinden gidemedi.
 - **Aldous'un itirafı:** Antony kurt adamı hiç soru sormadan öldürüp döndü. Aldous ona kimliğini açıkladı: "Siz ırklardan seçilmişlersiniz. Ben ise Tiamat'ın doğrudan çocuğuyum, her şeyiyim." Kendini Tiamat'ın bedeninde vücut bulmuş bir avatarı, onun varisi gibi sundu ve kendine çok önemli bir rol biçti.
 - **Antony'nin soğuması:** Antony bu noktada Aldous'a karşı biraz soğudu. Antony lider olmak isteyen biri: burada bir Tiamat kültü kurulacaksa önce onun lideri olmak, sonra da **Tiamat'ı kendi uşağı yapmak** istiyor. Hırsları bu kadar büyük.
 
@@ -166,7 +167,7 @@ Oyuncu bu iki planın ortasında duruyor ve şimdilik yalnızca birincisini bili
 - Abi Geogre nereye gitti, geri dönecek mi?
 - Isabelle cadıya bedel olarak ne verdi?
 - Kızıllar'ı kim gönderdi, hayatta kalan var mı? (Kızıl Azil, Kızıl Isaac, Kızıl Sheron, Kızıl Manus) Antony'nin peşindeki suikastçıları kim gönderiyor? Kuşlar değil (hafızasının silindiğini düşündükleri için ona takılmıyorlar). Dirilen soylular ya da bir imparatorluk emri olabilir. Hâlâ peşinde olan var mı?
-- Lavudin'in sözsüz büyü kolyesi şu an nerede?
+- Lavudin'in sözsüz büyü kolyesi: Lavudin'in boynunda, Jökulgard Greatwolf tapınağının yalnızca kurt rahiplerinin inebildiği alt bölümlerinde. Lavudin orada nasıl kalabiliyor, kurt rahiplerinden biri mi? Crest'le bağı var mı?
 - Ivar, Karga'yı kuzeyden beri takip ettiği için onun gerçek geçmişini biliyor olabilir. Aldous'un örtü hikâyesi Karga'nın geçmişinin kopyası. Ivar bunu fark ederse Aldous'un kimliği tehlikeye girer.
 
 ## DM tercihleri (sahne ve karşılaşma yazarken)
