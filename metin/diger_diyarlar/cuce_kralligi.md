@@ -1,5 +1,9 @@
 # Cüce Krallığı
 
+## Yönetim
+
+Cüce halkını klanlar yönetir. Klan, birkaç kuşağın aynı salonun çevresinde yaşadığı geniş bir ailedir; bir cüce önce klanının, sonra şehrinin adıyla anılır. Her klan kendi işini kendi büyükleriyle görür, bütün halkı ilgilendiren meselelerde ise klanların büyükleri bir araya gelir.
+
 ## Trumheim
 
 Trumheim, Carya’daki en yüksek dağın içine oyulmuş devasa bir cüce şehridir ve Cüce Krallığı’nın hem en görkemli hem de en inatçı yüzünü temsil eder. Şehrin salonları, sütunları, oyma geçitleri ve taş kubbeleri cüce taş işçiliğinin erişebildiği en yüksek seviyeyi gösterir; burada hiçbir duvar yalnızca taşıyıcı değildir, her yüzey aynı zamanda emek, sabır ve ustalık ilanıdır. Trumheim’a “Gürültü Diyarı” denmesinin sebebi, dağın zirvesindeki karların eriyerek iç kısımlardan geçen büyük su yollarına dönüşmesi ve bu şelalelerin şehir boyunca hiç dinmeyen bir uğultu yaratmasıdır. Bu ses, yabancılar için yorucu; cüceler içinse evin doğal nefesi gibidir. Şehirde klanlar büyük önem taşır ve her büyük salon aynı zamanda bir soy hafızası taşır. Trumheim’da söz kolay verilmez, verilen söz kolay bozulmaz ve alınan kararlar duygudan çok gelenek ile dayanıklılık ölçüsüne göre değerlendirilir. Dışarıdan bakıldığında kapalı ve sert görünse de, cüce dünyasının onur anlayışı burada en saf biçimde yaşatılır.
