@@ -32,7 +32,7 @@ Elfler bizim için “gece gelip evin kapısını çalan hırsızlar” demiş. 
 
 > Alacak: Bir kapının bedeli. Yirmi bir can. Borçlu: Aal Silente.
 
-Bizden sonra başka klanlar da kendi defterlerini açtı. Her birinde savaşın başka bir sebebi yazar. Demirkaş klanı bir maden damarından bahseder, Orrin klanı bozulan bir nişandan. Klan büyükleri bir araya geldi, bütün defterler okundu ve “hepsi doğrudur” dendi. Belki de öyledir. Ama ilk kapı bizimdi.
+Bizden sonra başka klanlar da kendi defterlerini açtı. Her birinde savaşın başka bir sebebi yazar. Demirkaş klanı bir maden damarından bahseder, Orrin klanı bozulan bir nişandan. Yüce kral bütün klan krallarını topladı, defterleri tek tek okuttu ve “hepsi doğrudur” dedi. Belki de öyledir. Ama ilk kapı bizimdi.
 
 ## Boş Satır
 
@@ -66,7 +66,7 @@ Hesap doğrudur. Tamirciye ücreti ödendi. Bir daha çağrılmayacak.
 
 *Balin’in soyundan Dagna’nın eliyle.*
 
-Bu yıl kimse ölmedi. Geçen yıl da ölmemişti. Ne bir elçi geldi ne bir anlaşma mühürlendi. İki taraf da yoruldu, ama bunu söylemek kimseye düşmedi. Gençler “savaş bitti” diyor. Klan büyükleri bu kelimeyi salonlarda yasakladı. Biten şeyin hesabı kapanır; bizimki açık duruyor. Doğru kelime “ara”dır.
+Bu yıl kimse ölmedi. Geçen yıl da ölmemişti. Ne bir elçi geldi ne bir anlaşma mühürlendi. İki taraf da yoruldu, ama bunu söylemek kimseye düşmedi. Gençler “savaş bitti” diyor. Yüce kral bu kelimeyi salonlarda yasakladı. Biten şeyin hesabı kapanır; bizimki açık duruyor. Doğru kelime “ara”dır.
 
 Biz birbirimizi sayarken insanlar çoğalmış. Eskiden boş olan ovadan şimdi duman yükseliyor.
 

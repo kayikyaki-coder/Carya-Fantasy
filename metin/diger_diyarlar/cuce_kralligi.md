@@ -2,7 +2,7 @@
 
 ## Yönetim
 
-Cüce halkını klanlar yönetir. Klan, birkaç kuşağın aynı salonun çevresinde yaşadığı geniş bir ailedir; bir cüce önce klanının, sonra şehrinin adıyla anılır. Her klan kendi işini kendi büyükleriyle görür, bütün halkı ilgilendiren meselelerde ise klanların büyükleri bir araya gelir.
+Cüce halkını klanlar yönetir. Klan, birkaç kuşağın aynı salonun çevresinde yaşadığı geniş bir ailedir; bir cüce önce klanının, sonra şehrinin adıyla anılır. Her klanın başında bir kral, şehirlerin başında ise yüce kral vardır. Klan kendi işini kendi kralıyla görür; bütün halkı ilgilendiren meselelerde klan kralları yüce kralın huzurunda toplanır.
 
 Trumheim’da sekiz cüce klanı vardır. Cogvrastum’da klan sayısı daha azdır: iki cüce, iki de gnome klanı.
 
