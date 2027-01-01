@@ -25,3 +25,37 @@ Skrit, Teraxes'e isyan eden klanlardan birinden. Teraxes onu bilerek gönderiyor
 - "Bay Pırıl diyor ki sol. Bay Pırıl hiç yanılmaz. Bir kere yanıldı, ama o kere ben yanlış duydum."
 - "Bahse girerim o tepeden önce kar başlar. Ne koyuyorsun, Lord Antoni? Kulağımı koyamam, biri zaten gitti."
 - (Uluma duyunca, fısıltıyla) "Bunlar kurt değil. Kurt değil. Bay Pırıl, söyle bunlar kurt değil."
+
+## Ayrılık: Teraxes, Skrit'i veriyor
+
+Rüyadan sonraki sabah. Antony Berserkhold'ü seçince:
+
+- Teraxes: "Ben gelemem. Arkamı dönersem bunlar sırtıma bıçak saplar. Siz gidin. Kral'ın kapısından goblin girmez zaten."
+- Teraxes: "Yolu bilen biri var. Aklı yok ama burnu var."
+- Skrit: "İkisi de var! Birini Bay Pırıl taşıyor."
+- Teraxes, Antony'ye alçak sesle: "Onu sağ getir. Ya da getirme. Ama getirirsen iyi olur."
+
+## Yol boyunca diyaloglar
+
+**Tanışma**
+- "Ben Skrit! Bu Bay Pırıl. Elini sıkma, parmağı kopuyor."
+- "Lord Antoni! Hanım Kaylet! Çok mezarsınız, çok!" (Muhteşem demek istiyor.)
+
+**Kulağı sorulunca, her seferinde başka**
+- "Gork kesti, ki sadece Morg'u duyayım."
+- "Kumarda koydum. Kaybettim. Ama adam da işitmiyordu, ona lazımdı."
+- "Hangi kulak?"
+
+**Yol sorulunca**
+- (Gelinciği dinler.) "Sol diyor. Emin misin? ... Çok ayıp, misafir var. Sol diyor."
+
+**Kumar**
+- "Bahse girelim! Şu kuş önce uçar mı, önce ölür mü?"
+- (Zarı yere düşer, üç tanedir.) "Aa. Yavrulamış."
+
+**Gece, tek ciddi anı**
+- "Lord Antoni. Güneyde taştan evler varmış, içinde ateş hiç sönmezmiş. Yalan mı? ... Yalansa söyleme."
+- "Anam Kızıl Diş klanında. Teraxes'e kızgınlar şimdi. Ama geçer. Goblin çabuk unutur." (Aldous'un ezdireceği klan bu.)
+
+**Kurt uluması**
+- "Bunlar kurt değil. Kurt değil. Bay Pırıl, söyle bunlar kurt değil."
