@@ -162,5 +162,6 @@
 {"id": "erden", "ad": "Erden", "rol": "", "grup": "Diğer", "durum": "Bilinmiyor", "yazi": "", "sir": "", "img": 162},
 {"id": "yamak", "ad": "Yamak", "rol": "", "grup": "Diğer", "durum": "Bilinmiyor", "yazi": "", "sir": "", "img": 163},
 {"id": "koz", "ad": "Köz", "rol": "", "grup": "Diğer", "durum": "Bilinmiyor", "yazi": "", "sir": "", "img": 164},
-{"id": "sancho-eski", "ad": "Sancho (eski)", "rol": "", "grup": "Diğer", "durum": "Bilinmiyor", "yazi": "", "sir": "", "img": 165}
+{"id": "sancho-eski", "ad": "Sancho (eski)", "rol": "", "grup": "Diğer", "durum": "Bilinmiyor", "yazi": "", "sir": "", "img": 165},
+{"id": "sapkali-adam", "ad": "Şapkalı adam", "rol": "İleride kullanılacak", "grup": "Kullanılmamış", "durum": "Bilinmiyor", "yazi": "", "sir": "", "img": 166}
 ]
