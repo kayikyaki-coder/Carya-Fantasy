@@ -35,6 +35,7 @@ nav{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}nav button:first-chi
 #sayfa article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(18px,3vw,44px);align-items:start}
 figure{margin:0;text-align:center}
 figure img{max-width:100%;max-height:min(84vh,1000px);border-radius:8px;display:block;margin:auto;background:var(--pan)}
+#resim2{margin-top:14px}
 figure .btn{margin-top:10px;font-size:16px}
 .alan{display:grid;gap:14px}
 #ad{font-size:clamp(36px,5vw,54px);background:none;border-color:transparent;padding:0 6px;margin-left:-6px;width:calc(100% + 6px)}
@@ -58,7 +59,7 @@ textarea{resize:none;overflow:hidden;line-height:1.55;min-height:150px}
 <section id="sayfa" hidden>
 <nav><button id="geri">Bütün karakterler</button><button id="once">Önceki</button><button id="sonra">Sonraki</button></nav>
 <article>
-<figure><img id="resim" alt=""><label class="btn" id="resimDugme" hidden>Resmi değiştir<input id="resimSec" type="file" accept="image/png,image/jpeg,image/webp" hidden></label></figure>
+<figure><img id="resim" alt=""><img id="resim2" alt="" hidden><label class="btn" id="resimDugme" hidden>Resmi değiştir<input id="resimSec" type="file" accept="image/png,image/jpeg,image/webp" hidden></label></figure>
 <div class="alan">
 <input id="ad" aria-label="İsim" autocomplete="off"><input id="rol" aria-label="Kısa tanım" placeholder="Kısa tanım yaz" autocomplete="off">
 <div class="iki"><label>Grup<input id="grup" list="gruplar" autocomplete="off"></label><label>Durum<select id="durum"><option>Yaşıyor</option><option>Öldü</option><option>Bilinmiyor</option><option value="">Yok</option></select></label></div>
@@ -106,7 +107,7 @@ const grow=t=>{t.style.height='auto';t.style.height=t.scrollHeight+4+'px'};
 function fill(force){
   const c=all().find(x=>x.id===cur);if(!c)return false;
   for(const f of F){const e=$(f);if((force||document.activeElement!==e)&&e.value!==(c[f]||''))e.value=c[f]||''}
-  pic($('resim'),c);$('resim').alt=c.ad;grow($('yazi'));grow($('sir'));$('geriAl').disabled=!undo.length;return true;
+  pic($('resim'),c);$('resim').alt=c.ad;$('resim2').hidden=c.img2==null;if(c.img2!=null){$('resim2').src='r/'+c.img2+'.jpg';$('resim2').alt=c.ad+', ikinci resim'}grow($('yazi'));grow($('sir'));$('geriAl').disabled=!undo.length;return true;
 }
 function route(){
   const id=decodeURIComponent(location.hash.slice(1)),had=cur;
