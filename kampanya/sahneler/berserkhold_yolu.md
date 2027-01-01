@@ -26,21 +26,34 @@ Ekip: Antony, Keyleth, rehber Skrit. Sıra: kanlı gece, donmuş han, Berserkhol
 
 **Ayartma:** Antony ilk iblisi öldürünce bir ses: "Daha." Kabul ederse dövüş boyunca her vuruşu +1d6, ama her tur en yakındakine saldırır. Sonrasında avucunda silinmeyen kırmızı bir leke kalır. Reddederse kolundaki pullar ısınır.
 
-## 2. Donmuş handaki kumarbaz (dövüşsüz)
+## 2. Donmuş Kral'ın hanı (dövüşsüz)
 
-Kimsenin yaşamadığı bir geçitte ışığı yanan bir han. Müşteriler masalarında donmuş. Yalnızca zar karan, güler yüzlü, gölgesi olmayan bir adam kıpırdıyor: zarlarına bağlı bir cin.
+Kuzeyin en soğuk, en tehlikeli geçitlerinden biri. İyice hazırlıklı olmayan biri geceyi dışarıda çıkaramaz, tek sığınak bu han. İçerisi buz tutmuş, müşteriler masalarında donmuş.
 
-> "Altın istemem. Kaybedersen bir anını alırım. Kazanırsan bir sorunu cevaplarım."
+**Hancı:** Çok eski bir Kuzey Kralı. Kumara yenilip tahtını bırakmış. Artık masmavi, neredeyse buzdan; ne tam canlı ne tam ruh. Başındaki buz tutmuş tacı unutmuş gibi. Geçmişi belirsiz kalsın, kendisi de hatırlamıyor: hepsini masada kaybetmiş.
 
-**Oyun, 3 el:** Antony her elde bir anısını koyar. Blöf (Deception), okuma (Insight) ya da hile (Sleight of Hand) seçer. Cin +7 ekler, yüksek atan alır. Hile yakalanırsa iki anı gider.
+**Okunacak metin**
 
-- **Kazanırsa:** Bir soru, kısa ama doğru cevap. Crest'i sorarsa: "O adı daha önce duydun. Kargaların öttüğü yerde."
-- **Kaybederse:** O anı gider. Hangisi olduğunu oyuncu seçer.
-- **Erken kalkarsa:** Cin bırakır. Donanlar, bırakmayı bilmeyenler.
+> Rüzgâr nefesini kesiyor. Skrit'in kirpikleri buz tutmuş, Keyleth parmaklarını hissetmiyor. Karın içinde tek bir ışık var.
+>
+> Kapıyı itiyorsun. İçerisi dışarıdan sıcak değil, yalnızca rüzgâr yok. Masalarda kadınlar, erkekler oturuyor, hiçbiri kıpırdamıyor. Biri yüzünü ellerine gömmüş, biri avucundaki zarlara bakakalmış, biri kapıya uzanmış ama hiç kalkamamış. Hepsi buz. Yanaklarında donmuş yaşlar var.
+>
+> Tezgâhın arkasındaki ihtiyar başını kaldırıyor. Derisi masmavi. Sakalından buz sarkıyor. Sesi, göl buzunun çatlaması gibi: "Oda var. Ateş de var. Altın geçmez."
+>
+> Önünüze boş bir tahta bardak itiyor. "Bir gece, bir anı."
 
-**Bağı:** İstihbaratın hafızasını silmesinden kurtulmak için salonu havaya uçuran Antony, şimdi anılarını kendi isteğiyle masaya koyuyor.
+**Ödeme:** Kalan herkes bir anı verir. Bardağa fısıldar ve unutur. Hangi anı olduğunu oyuncu seçer. Keyleth de öder. Skrit: "Bay Pırıl'ın anısı sayılır mı?" (Sayılır.)
 
-Skrit: "Bay Pırıl'ı koyarım! Hayır. Koymam. Koyar mıyım?"
+**Ya da oyna:** "Vermek istemeyen oynar." 3 el. Antony blöf (Deception), okuma (Insight) ya da hile (Sleight of Hand) seçer, kral +7 ekler, yüksek atan alır.
+
+- **Kazanırsa:** Gece bedava, ayrıca bardaktan başkasına ait bir anı alır. Bir el için Crest'in anısı: karlar içinde, kargaların altında Karga'ya fısıldayan bir rahip. İsteyen soru da sorabilir.
+- **Kaybederse:** Anısı gider.
+- **Hile yakalanırsa:** İki anı birden. "Ben de öyle yapardım."
+- **Kalkmazsa:** Donanlar, kalkmayı bilmeyenler. Her elden sonra parmak uçları biraz daha mavileşir. Üçüncü elden sonra kral bir el daha teklif eder.
+
+**Bağı:** İstihbaratın hafızasını silmesinden kurtulmak için salonu havaya uçuran Antony, şimdi anısını kendi eliyle bardağa koyuyor. Kral da ona bakınca bir yansıma: her şeyi isteyen bir kumarbazın sonu.
+
+**Ayrılırken:** "Berserkhold'e mi? Orada bir sandalyem vardı. Söyle, üstünde oturan iyi oynuyor mu?"
 
 ## Toplumda Kaos eğilimleri (esnek)
 
