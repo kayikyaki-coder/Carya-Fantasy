@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Karakter defteri</title>
+<meta name="claude:search" content="Masaüstü rol yapma oyunu için karakter defteri: her karakterin tam boy resmi, rolü, durumu, açıklaması ve gizli notları kendi sayfasında. Kişi arar, gruba göre süzer, yazıları yerinde düzenler, yeni karakter ve resim ekler. Koyu şarap rengi, büyük portreli bir galeri. NPC kitabı, codex, character compendium.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Grenze+Gotisch:wght@500;600&display=swap">
+<style>
+:root{--bg:#1f1015;--pan:#2e1a21;--up:#402630;--ink:#f7ebe6;--dim:#c9a9a8;--red:#ef5a46;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+[hidden]{display:none!important}
+h1,h2,#ad{font-family:"Grenze Gotisch","Alegreya Sans",serif;font-weight:600;line-height:1.05;margin:0}
+button,input,select,textarea,.btn{font:inherit;color:inherit}
+button,.btn{min-height:44px;padding:0 16px;border:0;border-radius:6px;background:var(--up);cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+button:hover,.btn:hover{background:#573542}
+.red{background:var(--red);color:#1f0a07;font-weight:700}.red:hover{background:#ff7561}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+header,main{width:100%;max-width:1320px;margin:auto;padding:20px max(16px,3vw)}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding-bottom:0}
+header h1{font-size:clamp(34px,5vw,50px);flex:1 1 260px}
+#durumYazi{color:var(--dim);font-size:15px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+.tools input{flex:1 1 200px}
+.tools select{flex:0 1 250px}
+input,select,textarea{width:100%;min-height:44px;padding:9px 12px;background:var(--pan);border:1px solid #5b3a45;border-radius:6px;font-size:17px}
+#izgara{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(150px,44%),1fr));gap:18px 14px}
+#izgara h2{grid-column:1/-1;font-size:30px;margin-top:14px}
+#izgara a{color:inherit;text-decoration:none;display:block;content-visibility:auto;contain-intrinsic-size:auto 290px}
+#izgara img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 12%;border-radius:6px;background:var(--pan);display:block}
+#izgara a:hover img{outline:3px solid var(--red)}
+#izgara b{display:block;margin-top:7px;line-height:1.2}
+#izgara span{display:block;color:var(--dim);font-size:15px;line-height:1.25}
+#izgara .oldu img{filter:grayscale(.85) brightness(.75)}
+nav{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}nav button:first-child{margin-right:auto}
+#sayfa article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(18px,3vw,44px);align-items:start}
+figure{margin:0;text-align:center}
+figure img{max-width:100%;max-height:min(84vh,1000px);border-radius:8px;display:block;margin:auto;background:var(--pan)}
+figure .btn{margin-top:10px;font-size:16px}
+.alan{display:grid;gap:14px}
+#ad{font-size:clamp(36px,5vw,54px);background:none;border-color:transparent;padding:0 6px;margin-left:-6px;width:calc(100% + 6px)}
+#ad:hover,#rol:hover{border-color:#5b3a45}
+#rol{background:none;border-color:transparent;padding:0 6px;margin:-10px 0 0 -6px;color:var(--dim);font-size:19px}
+#ad:focus,#rol:focus{background:var(--pan)}
+.iki{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{display:block;font-size:15px;color:var(--dim)}label>*{margin-top:4px;color:var(--ink)}
+textarea{resize:none;overflow:hidden;line-height:1.55;min-height:150px}
+#sir{background:#451a1c;border-color:#8b3a33;min-height:100px}
+.alt{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+#bos{color:var(--dim);font-size:19px;padding:40px 0}
+@media(max-width:640px){#sayfa article{grid-template-columns:minmax(0,1fr)}figure img{max-height:68vh}}
+</style></head><body>
+<header><h1>Karakter defteri</h1><span id="durumYazi" role="status">Açılıyor…</span></header>
+<main>
+<section id="liste">
+<div class="tools"><input id="ara" type="search" placeholder="İsim ya da yazı ara" aria-label="Ara"><select id="suz" aria-label="Grup"></select><button id="yeni" class="red">Yeni karakter</button></div>
+<div id="izgara"></div><p id="bos" hidden>Buna uyan karakter yok.</p>
+</section>
+<section id="sayfa" hidden>
+<nav><button id="geri">Bütün karakterler</button><button id="once">Önceki</button><button id="sonra">Sonraki</button></nav>
+<article>
+<figure><img id="resim" alt=""><label class="btn" id="resimDugme" hidden>Resmi değiştir<input id="resimSec" type="file" accept="image/png,image/jpeg,image/webp" hidden></label></figure>
+<div class="alan">
+<input id="ad" aria-label="İsim" autocomplete="off"><input id="rol" aria-label="Kısa tanım" placeholder="Kısa tanım yaz" autocomplete="off">
+<div class="iki"><label>Grup<input id="grup" list="gruplar" autocomplete="off"></label><label>Durum<select id="durum"><option>Yaşıyor</option><option>Öldü</option><option>Bilinmiyor</option><option value="">Yok</option></select></label></div>
+<datalist id="gruplar"></datalist>
+<label>Açıklama<textarea id="yazi" placeholder="Bu karakter kim? Buraya yaz, kendiliğinden kaydedilir."></textarea></label>
+<button id="sirAc" aria-expanded="false" aria-controls="sirKutu">Sırrı göster</button>
+<label id="sirKutu" hidden>Sır, oyuncu görmesin<textarea id="sir" placeholder="Oyuncunun bilmediği şeyler"></textarea></label>
+<div class="alt"><button id="geriAl" disabled>Geri al</button><button id="sil">Karakteri kaldır</button></div>
+</div></article></section>
+</main>
+<script>
+{
+const $=i=>document.getElementById(i),F=['ad','rol','grup','durum','yazi','sir'],KEY='defter-bekleyen';
+let base=[],srv={},pend={},ready=false,col=null,assets=null,cur=null,undo=[],busy={},timers={},silEmin=0,last=0;
+try{pend=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const keep=()=>{try{Object.keys(pend).length?localStorage.setItem(KEY,JSON.stringify(pend)):localStorage.removeItem(KEY)}catch(e){}};
+const say=t=>$('durumYazi').textContent=t;
+const low=s=>String(s||'').toLocaleLowerCase('tr');
+const all=()=>{
+  const m=new Map(base.map(c=>[c.id,c]));
+  for(const o of[srv,pend])for(const id in o)m.set(id,{id,ad:'',rol:'',grup:'Diğer',durum:'Bilinmiyor',yazi:'',sir:'',yeni:1,...m.get(id),...o[id]});
+  return[...m.values()].filter(c=>!c.silindi);
+};
+const groups=()=>[...new Set(all().map(c=>c.grup||'Diğer'))].sort((a,b)=>(a==='Diğer')-(b==='Diğer'));
+const shown=()=>{
+  const q=low($('ara').value).trim(),g=$('suz').value,l=all().filter(c=>(!g||(c.grup||'Diğer')===g)&&(!q||low([c.ad,c.rol,c.grup,c.yazi].join(' ')).includes(q)));
+  const gs=groups();return gs.flatMap(x=>l.filter(c=>(c.grup||'Diğer')===x));
+};
+const src=c=>c.resim?'/_blob/'+encodeURIComponent(c.resim):c.img==null?'':'r/'+c.img+'.jpg';
+const pic=(img,c)=>{const s=src(c);if(s){if(img.getAttribute('src')!==s)img.src=s}else img.removeAttribute('src')};
+function grid(){
+  const sel=$('suz').value,gs=groups();
+  $('suz').replaceChildren(new Option('Bütün gruplar',''),...gs.map(g=>new Option(g,g)));$('suz').value=gs.includes(sel)?sel:'';
+  $('gruplar').replaceChildren(...gs.map(g=>new Option(g)));
+  const l=shown(),out=[];let g=null;
+  for(const c of l){
+    if((c.grup||'Diğer')!==g){g=c.grup||'Diğer';const h=document.createElement('h2');h.textContent=g;out.push(h)}
+    const a=document.createElement('a'),i=new Image(),b=document.createElement('b'),s=document.createElement('span');
+    a.href='#'+c.id;if(c.durum==='Öldü')a.className='oldu';i.loading='lazy';i.alt='';pic(i,c);b.textContent=c.ad||'İsimsiz';s.textContent=(c.rol||'')+(c.durum==='Öldü'?(c.rol?', öldü':'Öldü'):'');
+    a.append(i,b,s);out.push(a);
+  }
+  $('izgara').replaceChildren(...out);$('bos').hidden=!!l.length;
+}
+const grow=t=>{t.style.height='auto';t.style.height=t.scrollHeight+4+'px'};
+function fill(force){
+  const c=all().find(x=>x.id===cur);if(!c)return false;
+  for(const f of F){const e=$(f);if((force||document.activeElement!==e)&&e.value!==(c[f]||''))e.value=c[f]||''}
+  pic($('resim'),c);$('resim').alt=c.ad;grow($('yazi'));grow($('sir'));$('geriAl').disabled=!undo.length;return true;
+}
+function route(){
+  const id=decodeURIComponent(location.hash.slice(1)),had=cur;
+  cur=id||null;const ok=cur&&all().some(c=>c.id===cur);
+  if(!ok&&cur&&!ready)return;
+  if(!ok)cur=null;
+  if(!had&&cur)last=scrollY;
+  $('liste').hidden=!!cur;$('sayfa').hidden=!cur;
+  if(cur){if(had!==cur){undo=[];silEmin=0;$('sil').textContent='Karakteri kaldır';secret(false)}fill(true);if(had!==cur)scrollTo(0,0)}
+  else{grid();if(had)scrollTo(0,last)}
+}
+function secret(on){$('sirKutu').hidden=!on;$('sirAc').textContent=on?'Sırrı gizle':'Sırrı göster';$('sirAc').setAttribute('aria-expanded',on);if(on)grow($('sir'))}
+function change(id,o){pend[id]={...pend[id],...o};keep();say(col?'Kaydediliyor…':'Bu cihazda tutuluyor');clearTimeout(timers[id]);timers[id]=setTimeout(()=>save(id),700)}
+async function save(id){
+  if(!col||!ready||!pend[id])return;
+  if(busy[id]){clearTimeout(timers[id]);timers[id]=setTimeout(()=>save(id),400);return}
+  busy[id]=1;const p=pend[id],d={...srv[id],...p};
+  try{
+    await col.doc(id).set(d);srv[id]=d;
+    const n={...pend[id]};for(const k in p)if(n[k]===p[k])delete n[k];
+    if(Object.keys(n).length)pend[id]=n;else delete pend[id];keep();
+    if(!Object.keys(pend).length)say('Kaydedildi');
+  }catch(e){say(e.code==='quota_exceeded'?'Yer doldu, kaydedilemedi':'Kaydedilemedi, yeniden denenecek');if(e.code==='unavailable'||e.code==='resource_exhausted')timers[id]=setTimeout(()=>save(id),5000)}
+  busy[id]=0;
+}
+let lastF='',lastT=0;
+for(const f of F)$(f).addEventListener('input',e=>{
+  if(!cur)return;const c=all().find(x=>x.id===cur),now=Date.now();
+  if(lastF!==cur+f||now-lastT>1500)undo.push([f,c[f]||'']);lastF=cur+f;lastT=now;
+  change(cur,{[f]:e.target.value});if(e.target.tagName==='TEXTAREA')grow(e.target);$('geriAl').disabled=false;
+});
+$('geriAl').onclick=()=>{const u=undo.pop();if(u){lastF='';change(cur,{[u[0]]:u[1]});fill(true)}};
+$('sirAc').onclick=()=>secret($('sirKutu').hidden);
+$('geri').onclick=()=>{location.hash=''};
+const step=n=>{let l=shown(),i=l.findIndex(c=>c.id===cur);if(i<0){$('ara').value='';$('suz').value='';l=shown();i=l.findIndex(c=>c.id===cur)}location.hash=l[(i+n+l.length)%l.length].id};
+$('once').onclick=()=>step(-1);$('sonra').onclick=()=>step(1);
+addEventListener('keydown',e=>{if(!cur||/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)||e.ctrlKey||e.metaKey||e.altKey)return;if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+$('sil').onclick=()=>{if(!silEmin){silEmin=1;$('sil').textContent='Emin misin? Kaldır';return}change(cur,{silindi:true});location.hash=''};
+$('yeni').onclick=()=>{const id='k-'+Date.now().toString(36);change(id,{ad:'Yeni karakter',rol:'',grup:$('suz').value||'Diğer',durum:'Yaşıyor',yazi:'',sir:'',yeni:1});location.hash=id;setTimeout(()=>$('ad').select(),50)};
+$('resimSec').onchange=async e=>{const f=e.target.files[0],id=cur;e.target.value='';if(!f||!assets)return;say('Resim yükleniyor…');try{const a=await assets.upload(f);change(id,{resim:a.id});if(cur===id)fill()}catch(x){say('Resim yüklenemedi: '+(x.message||''))}};
+$('ara').oninput=grid;$('suz').onchange=grid;addEventListener('hashchange',route);addEventListener('resize',()=>{if(cur){grow($('yazi'));grow($('sir'))}});
+async function start(){
+  try{base=await(await fetch('karakterler.json')).json()}catch(e){say('Karakterler açılamadı, sayfayı yenile');return}
+  route();
+  const use=n=>window.claude?.use?window.claude.use(n).catch(()=>null):Promise.resolve(null);
+  use('assets').then(a=>{assets=a;$('resimDugme').hidden=!a});
+  const t=setTimeout(()=>say('Kayıtlara ulaşılamıyor, yazdıkların bu cihazda tutuluyor'),10000);
+  const db=await use('db');
+  if(!db){clearTimeout(t);say('Kayıt kapalı, yazdıkların bu cihazda tutuluyor');return}
+  col=db.collection('karakterler');
+  col.limit(1000).onSnapshot(s=>{
+    const n={};for(const d of s.docs)n[d.id]={...d.data()};srv=n;
+    if(!s.metadata.fromCache&&!ready){ready=true;clearTimeout(t);say('Yazdıkların kendiliğinden kaydedilir');Object.keys(pend).forEach(save);route();return}
+    if(cur)fill();else if(!s.metadata.hasPendingWrites)grid();
+  },()=>{clearTimeout(t);col=null;say('Kayıt bağlantısı koptu, sayfayı yenile')});
+}
+start();
+}
+</script></body></html>
